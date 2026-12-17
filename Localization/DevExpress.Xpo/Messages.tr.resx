@@ -151,7 +151,7 @@
   </data>
   <data name="InMemoryFull_DifferentColumnListLengths" xml:space="preserve">
     <value>İç hata: PKey ve FKey sütun sayısı uyuşmuyor.</value>
-    <comment>Community:Dahili hata: PKey ve FKey sütun sayıları uyuşmuyor.</comment>
+    <comment>Community:İç hata: PKey ve FKey sütun sayıları uyuşmuyor.</comment>
   </data>
   <data name="InMemoryFull_UseDataSetDataStoreOrCtor" xml:space="preserve">
     <value>.Ctor DataSet ile kullanmak yerine, DataSetDataStore sınıf veya veri kümesi olmadan .ctor kullanın.</value>
@@ -255,7 +255,7 @@
   </data>
   <data name="Session_InternalXPOError" xml:space="preserve">
     <value>İç XPO hata.</value>
-    <comment>Community:Dahili XPO hatası.</comment>
+    <comment>Community:İç XPO hatası.</comment>
   </data>
   <data name="Session_TranSequenceBegin" xml:space="preserve">
     <value>Bir oturumda birden fazla işlem başlatılamıyor.</value>
@@ -291,29 +291,11 @@
   </data>
   <data name="ConnectionProvider_KeysAutogenerationNonSupportedTypeException" xml:space="preserve">
     <value>Anahtar otomatik üretimi, sınıf türü için '{0}' desteklenmiyor. Yalnızca Int32, Int64 ve GUID veri türleri için desteklenir.</value>
-    <comment>Community:'{0}' sınıf türü için otomatik anahtar oluşturma desteklenmiyor. Yalnızca 32 bit tam sayı, 64 bit tam sayı ve genel benzersiz tanımlayıcı veri türleri için destekleniyor.</comment>
+    <comment>Community:'{0}' sınıf türü için otomatik anahtar oluşturma desteklenmiyor. Yalnızca Int32, Int64 ve Guid veri türleri için destekleniyor.</comment>
   </data>
   <data name="ConnectionProvider_UnableToFillRefType" xml:space="preserve">
     <value>Üye '{1}' türündeki '{0}' veritabanı şemasını garanti edemez. Hata: {2}.</value>
     <comment>Community:'{0}' türünün '{1}' üyesi için veritabanı şeması sağlanamıyor. Hata: {2}.</comment>
-  </data>
-  <data name="CriteriaAnalizer_ClassesAreNotAssignable" xml:space="preserve">
-    <value>'{0}' Sınıflar ve '{1}' değil karşılıklı olarak devredilemez.</value>
-  </data>
-  <data name="CriteriaAnalizer_EmptyJoinOperandId" xml:space="preserve">
-    <value>JoinOperandId boş.</value>
-  </data>
-  <data name="CriteriaAnalizer_NullJoinClassInfo" xml:space="preserve">
-    <value>JoinClassInfo boş.</value>
-  </data>
-  <data name="CriteriaAnalizer_NullTransitionMemberInfo" xml:space="preserve">
-    <value>Geçiş MemberInfo null.</value>
-  </data>
-  <data name="CriteriaAnalizer_PathNotFound" xml:space="preserve">
-    <value>Bulma yolu {0} {1} -&gt; olamaz.</value>
-  </data>
-  <data name="CriteriaAnalizer_TopLevelAggregateNotSupported" xml:space="preserve">
-    <value>Üst düzey toplamları koşullarında kullanılan.</value>
   </data>
   <data name="DirectSQL_CollectionMembersAreNotSupported" xml:space="preserve">
     <value>Koleksiyon üye desteklenmez.</value>
@@ -349,7 +331,7 @@
   </data>
   <data name="InMemoryFull_WrongIndexInfo" xml:space="preserve">
     <value>İç hatası: hatalı biçimlendirilmiş dizin bilgisini.</value>
-    <comment>Community:Dahili hata: Hatalı biçimlendirilmiş dizin bilgileri.</comment>
+    <comment>Community:İç hata: Hatalı biçimlendirilmiş dizin bilgileri.</comment>
   </data>
   <data name="InMemorySet_ConstraintConflict" xml:space="preserve">
     <value>Kısıtlaması ihlal tablosunda '{0}' için FKey sütunlar üzerinde '{1}'.</value>
@@ -491,9 +473,6 @@
     <value>Kalıcı özel işlem kalıcı bir sınıf ile ' {0}' gerçekleştirilir</value>
     <comment>Community:Kalıcılığa özgü işlem, kalıcı olmayan '{0}' sınıfıyla gerçekleştiriliyor</comment>
   </data>
-  <data name="Metadata_NonpesistentKey" xml:space="preserve">
-    <value>Kalıcı olmayan anahtar ' {0}.{1}' bulundu.</value>
-  </data>
   <data name="Metadata_NullSessionProvider" xml:space="preserve">
     <value>İç hatası: oturum erişemiyor.</value>
     <comment>Community:İç hata: Oturuma erişilemiyor.</comment>
@@ -545,9 +524,6 @@
   <data name="Metadata_TypeNotFound" xml:space="preserve">
     <value>'{0}' Bulunamadı yazın.</value>
     <comment>Community:'{0}' türü bulunamadı.</comment>
-  </data>
-  <data name="NestedSession_NotClonable" xml:space="preserve">
-    <value>Nesne hiyerarşisini çünkü klonlanmış cant üye ' {0}.{1}' işlemi sırasında değişti.</value>
   </data>
   <data name="Object_CorrectPIinUOW" xml:space="preserve">
     <value>Kalıcı arayüzleri oturumlarda tam olarak desteklenmez. İş birimlerinin kullanın.</value>
@@ -612,9 +588,6 @@
   <data name="Security_TheCommitOperationWasProhibitedByTheRules" xml:space="preserve">
     <value>Yürütme işlemi doğrulama kuralları tarafından yasak.</value>
     <comment>Community:Kesinleştirme işlemi güvenlik kuralları tarafından yasaklanmıştır.</comment>
-  </data>
-  <data name="ServerModeGridSource_GroupAndAddOrRemoveIsNotAllwed" xml:space="preserve">
-    <value>Aynı anda grup ve Ekle/Kaldır maddelere yasak.</value>
   </data>
   <data name="ServerModeGridSource_SummaryItemTypeNotSupported" xml:space="preserve">
     <value>İç hatası: belirtilen SummaryItemType.{0} desteklenmiyor.</value>
@@ -687,9 +660,6 @@
   <data name="InMemorySet_XMLException_XSsimpleTypeExpected" xml:space="preserve">
     <value>XML yükleyici: xs:simpleType bekleniyor.</value>
     <comment>Approved</comment>
-  </data>
-  <data name="ConnectionProvider_TheAutoIncrementedKeyWithX0TypeIsNotSuppor" xml:space="preserve">
-    <value>AutoIncremented tuşu ile ' {0}' türü ' {1}' desteklenmiyor</value>
   </data>
   <data name="Filtering_TheTypeNameArgumentOfTheX0FunctionIsNotFound" xml:space="preserve">
     <value>'TypeName' bağımsız fonksiyonu '{0}' bulunamadı.</value>
@@ -786,9 +756,6 @@
   <data name="Session_WrongConnectionString" xml:space="preserve">
     <value>Belirtilen geçersiz bağlantı dizesi: '{0}'.</value>
     <comment>Community:Geçersiz bağlantı dizesi belirtildi: '{0}'.</comment>
-  </data>
-  <data name="View_AtLeastOneFetchProperptyShouldBeDefined" xml:space="preserve">
-    <value>En az bir özelliği alma için tanımlı.</value>
   </data>
   <data name="View_PropertyNotFetched" xml:space="preserve">
     <value>Özelliği '{0}' getirilen değil.</value>
@@ -1003,7 +970,7 @@
     <comment>AI</comment>
   </data>
   <data name="Session_UnexpectedPersistentCriteriaEvaluationBehavior" xml:space="preserve">
-    <value>Dahili hata: Belirtilen PersistentCriteriaEvaluationBehavior.{0} desteklenmiyor.</value>
+    <value>İç hata: Belirtilen PersistentCriteriaEvaluationBehavior.{0} desteklenmiyor.</value>
     <comment>AI</comment>
   </data>
   <data name="JsonConverter_ODataType_Mismatch" xml:space="preserve">

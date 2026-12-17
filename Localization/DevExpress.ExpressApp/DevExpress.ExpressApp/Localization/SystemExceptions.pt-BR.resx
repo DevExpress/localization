@@ -169,10 +169,6 @@
     <value>O updatingReadOnlyDataStore.AutoCreateOption é {0}</value>
     <comment>Community:O valor de updatingReadOnlyDataStore.AutoCreateOption é {0}</comment>
   </data>
-  <data name="CannotAccessCollectionCollectionSourceIsBeingIntialized" xml:space="preserve">
-    <value>Você não pode acessar a propriedade coleção porque a Source coleção está sendo inicializado agora. Este erro pode ocorrer, por exemplo, quando você tenta acessar a propriedade coleção no método OnActivated de um ViewController. Para evitar este erro é necessário acessar a propriedade coleção em um momento posterior, quando o Source de coleta já está inicializado. A melhor maneira de fazer isso é manipular o evento CollectionChanged. Por favor, consulte a documentação do produto para obter informações mais detalhadas sobre estas classes e métodos. Se isso não ajudar, por favor contacte a nossa Equipa de Suporte em https://supportcenter.devexpress.com/</value>
-    <comment>Community:Você não pode acessar a propriedade Collection porque a origem da coleção está sendo inicializada no momento. Esse erro pode ocorrer, por exemplo, quando você tenta acessar a propriedade Collection no método OnActivated de um ViewController. Para evitar esse erro, é necessário acessar a propriedade Collection posteriormente, quando a origem da coleção já estiver inicializada. A melhor maneira de fazer isso é tratar o evento CollectionChanged. Consulte a documentação do produto para obter informações mais detalhadas sobre essas classes e métodos. Se isso não ajudar, entre em contato com nossa equipe de suporte em https://supportcenter.devexpress.com/</comment>
-  </data>
   <data name="CannotAddCollectionProperty" xml:space="preserve">
     <value>Não é possível adicionar a coleção '{0}'</value>
     <comment>Approved</comment>
@@ -336,7 +332,7 @@ Para um aplicativo ASP.NET, essa(s) pasta(s) deve(m) conter o assembly que cont�
   </data>
   <data name="InvalidParametrizedActionValueType" xml:space="preserve">
     <value>Tipo valor inválido é atribuído à ação '{0}' parametrizada. Definir o tipo String Int, ou o tipo DateTime.</value>
-    <comment>Community:Um tipo de valor inválido foi atribuído à ação parametrizada '{0}'. Defina o tipo como número inteiro, texto ou data/hora.</comment>
+    <comment>Community:Um tipo de valor inválido foi atribuído à ação parametrizada '{0}'. Defina o tipo Int, String ou DateTime.</comment>
   </data>
   <data name="InvalidValueOfEnumProperty" xml:space="preserve">
     <value>O objeto {0} de propriedade {1} tem um valor incorreto de {2}. Inicializar a propriedade com um valor correta {3} de enumeração no {4} classe empresarial AfterConstruction método.</value>
@@ -369,10 +365,6 @@ Para um aplicativo ASP.NET, essa(s) pasta(s) deve(m) conter o assembly que cont�
   <data name="NameAndValueCollectionsShouldHaveEqualLengths" xml:space="preserve">
     <value>Nomes e valores coleções devem ter comprimentos iguais</value>
     <comment>Community:As coleções de nomes e de valores devem ter o mesmo tamanho</comment>
-  </data>
-  <data name="NodeContainsDuplicatedChildNodes" xml:space="preserve">
-    <value>O nó '{0}' contém dois nós filho com o '{1}' valor no chave de atributo. \r\n Node1: '{2}'\r\n Node2: '{3}'</value>
-    <comment>Community:O nó '{0}' contém dois nós filhos com o valor '{1}' no atributo de chave. \r\n  Nó1: '{2}'\r\n  Nó2: '{3}'</comment>
   </data>
   <data name="NodeWasNotFound" xml:space="preserve">
     <value>O nó '{0}' não foi encontrado</value>
@@ -604,12 +596,34 @@ Para um aplicativo ASP.NET, essa(s) pasta(s) deve(m) conter o assembly que cont�
   </data>
   <data name="CannotFindTheMemberWithinTheClass" xml:space="preserve">
     <value>Não é possível encontrar o membro '{0}' dentro do '{1}' classe</value>
+    <comment>Community:Não é possível localizar o membro '{0}' na classe '{1}'</comment>
   </data>
   <data name="ValidationCannotFindTheAssociatedMemberInTargetClassForCollectionProperty" xml:space="preserve">
     <value>O {0} propriedade de coleção do {1} classe não tem um membro associado no objeto da classe alvo {2}</value>
+    <comment>Community:A propriedade de coleção {0} da classe {1} não tem um membro associado na classe {2} do objeto de destino</comment>
   </data>
   <data name="DuplicatedVisibleInDashboardsClassCaption" xml:space="preserve">
     <value>O tipo '{0}' e o tipo '{1}' ambos têm a mesma legenda de '{2}' e portanto não podem ser usados no módulo de painéis. Todos os tipos decorados com o atributo VisibleInDashboards devem ter legendas originais.</value>
     <comment>Community:O tipo '{0}' e o tipo '{1}' têm o mesmo rótulo '{2}' e, por isso, não podem ser usados no módulo de dashboards. Todos os tipos marcados com o atributo VisibleInDashboards devem ter rótulos exclusivos.</comment>
+  </data>
+  <data name="SharedPartIncorrectRegistration" xml:space="preserve">
+    <value>A interface '{0}' está registrada como uma parte compartilhada. Ela deve ter pelo menos uma interface herdada registrada como uma entidade.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="TenantNotFound" xml:space="preserve">
+    <value>O locatário '{0}' não existe.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="InfiniteRecursionDetectedInGenerateColumns" xml:space="preserve">
+    <value>Recursão infinita detectada ao gerar colunas para a visualização de lista da classe '{0}'. A contagem de aninhamentos excede o limite de {1} (especificado por meio da propriedade MaxRecursionDepth). Verifique a estrutura do modelo de dados.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="InvalidStreamDataException" xml:space="preserve">
+    <value>Erro ao carregar o cache. Entre em contato com seu administrador para obter mais detalhes.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="CustomPersistentPropertiesAreNotSupported" xml:space="preserve">
+    <value>Propriedades persistentes personalizadas (definidas diretamente no Modelo da Aplicação ou no sistema TypesInfo) não são compatíveis com o tipo '{0}'.</value>
+    <comment>AI</comment>
   </data>
 </root>

@@ -169,24 +169,6 @@
     <value>Llaves auto generadas deben ser del tipo Int32 o Guid. Class Type: '{0}'.</value>
     <comment>Community:No se admite la generación automática de claves para el tipo de clase '{0}'. Solo se admite para los tipos de datos de número entero de 32 bits, número entero de 64 bits e identificador único global.</comment>
   </data>
-  <data name="CriteriaAnalizer_ClassesAreNotAssignable" xml:space="preserve">
-    <value>Las Classes '{0}' y '{1}' no son mutualmente asignables.</value>
-  </data>
-  <data name="CriteriaAnalizer_PathNotFound" xml:space="preserve">
-    <value>No se encuentra el camino {0}-&gt;{1}.</value>
-  </data>
-  <data name="CriteriaAnalizer_TopLevelAggregateNotSupported" xml:space="preserve">
-    <value>Agregaciones de Alto-nivel no se pueden usar en condiciones.</value>
-  </data>
-  <data name="CriteriaAnalizer_NullTransitionMemberInfo" xml:space="preserve">
-    <value>Transicional MemberInfo es nulo.</value>
-  </data>
-  <data name="CriteriaAnalizer_EmptyJoinOperandId" xml:space="preserve">
-    <value>JoinOperandId está vacío.</value>
-  </data>
-  <data name="CriteriaAnalizer_NullJoinClassInfo" xml:space="preserve">
-    <value>JoinClassInfo es nulo.</value>
-  </data>
   <data name="DirectSQL_WrongColumnCount" xml:space="preserve">
     <value>El número de columnas en el conjunto de resultados y el destino no coinciden.</value>
     <comment>Community:El número de columnas de una fila del conjunto de resultados no coincide con el de la fila de destino.</comment>
@@ -234,9 +216,6 @@
   <data name="InMemory_MalformedAggregate" xml:space="preserve">
     <value>Interrogación mal formado o error interno del XPO.</value>
     <comment>Community:Agregado con formato incorrecto o error interno de XPO.</comment>
-  </data>
-  <data name="InMemory_DataSetUncommited" xml:space="preserve">
-    <value>El parámetro 'data' contiene un DataSet con cambios pendientes. Llame al método DataSet.AcceptChanges antes de crear una nueva instancia de la class DataSetDataStore.</value>
   </data>
   <data name="InMemoryFull_DifferentColumnListLengths" xml:space="preserve">
     <value>Error interno: Incongruencia en recuento de columnas PKey y FKey.</value>
@@ -610,9 +589,6 @@
     <value>Mapeo de la columna '{0}' duplicado en class '{1}'.</value>
     <comment>Community:Asignación duplicada a la columna '{0}' en la clase '{1}'.</comment>
   </data>
-  <data name="Metadata_NonpesistentKey" xml:space="preserve">
-    <value>Clave no persistente encontrado: '{0}.{1}'.</value>
-  </data>
   <data name="Metadata_ConverterOnKeyOrReference" xml:space="preserve">
     <value>El atributo ValueConverter no puede aplicarse a la propiedad '{0}.{1}' que representa un objeto clave o una referencia a otro objeto.</value>
     <comment>Community:El atributo ValueConverter no se puede aplicar a la propiedad '{0}.{1}', que representa una clave de objeto o una referencia a otro objeto.</comment>
@@ -648,9 +624,6 @@
   <data name="MsSql_RootIsNotInsertStatement" xml:space="preserve">
     <value>Error interno: Root no es un comando de Insert.</value>
     <comment>Community:Error interno: Root no es un InsertStatement.</comment>
-  </data>
-  <data name="NestedSession_NotClonable" xml:space="preserve">
-    <value>La jerarquía del objeto no puede ser clonado porque el miembro '{0}.{1}' ha cambiado durante la operación.</value>
   </data>
   <data name="Object_ReferencePropertyViaCollectionAccessor" xml:space="preserve">
     <value>Se intentó establecer una propiedad de referencia por su accesor de colección.</value>
@@ -748,9 +721,6 @@
     <value>ClassInfo '{0}' no tiene definido el campo OptimisticLockFieldInDataLayer.</value>
     <comment>Community:ClassInfo '{0}' no tiene definido OptimisticLockFieldInDataLayer.</comment>
   </data>
-  <data name="SerializableObjectLayer_OLDoesNotImplementptISerializableObjectLayerEx" xml:space="preserve">
-    <value>La capa del objeto no implanta ISerializableObjectLayerEx.</value>
-  </data>
   <data name="SerOLHelpers_NestedParentMapIsNull" xml:space="preserve">
     <value>Error interno: NestedParentMap y ParentNestedMap son nulos.</value>
     <comment>Community:Error interno: NestedParentMap y ParentNestedMap tienen el valor null.</comment>
@@ -762,9 +732,6 @@
   <data name="ServerModeGridSource_SummaryItemTypeNotSupported" xml:space="preserve">
     <value>Error interno: SummaryItemType.{0} no soportado.</value>
     <comment>Community:Error interno: No se admite el valor especificado de SummaryItemType.{0}.</comment>
-  </data>
-  <data name="ServerModeGridSource_GroupAndAddOrRemoveIsNotAllwed" xml:space="preserve">
-    <value>No se permite agrupar y añadir/eliminar elementos simultáneamente.</value>
   </data>
   <data name="Session_TypeNotFound" xml:space="preserve">
     <value>No se encontró un tipo con id = '{0}'.</value>
@@ -863,9 +830,6 @@ Objeto(s) solicitado(s): {0}.</value>
     <value>Lo sentimos, pero no se puede modificar el diccionario mientras esta en uso por ThreadSafeDataLayer. Por favor, llame al método Session.CreateObjectTypeRecords en la aplicación de administración antes de usar ThreadSafeDataLayer: '{0}'.</value>
     <comment>Community:No se puede modificar Dictionary porque ThreadSafeDataLayer lo utiliza. ClassInfo modificado o creado: '{0}'. Para evitar esta excepción, siga estas recomendaciones: https://www.devexpress.com/kb=T901732</comment>
   </data>
-  <data name="View_AtLeastOneFetchProperptyShouldBeDefined" xml:space="preserve">
-    <value>Como mínimo debería haber una propiedad a recoger.</value>
-  </data>
   <data name="View_PropertyNotFetched" xml:space="preserve">
     <value>'La propiedad {0}' no se recuperó.</value>
     <comment>Community:No se ha obtenido la propiedad '{0}'.</comment>
@@ -902,15 +866,9 @@ Objeto(s) solicitado(s): {0}.</value>
     <value>Escritura No Soportada</value>
     <comment>Community:Escritura no admitida.</comment>
   </data>
-  <data name="Session_DictConstractor" xml:space="preserve">
-    <value>Al utilizar el constructor Session(XPDictionary dictionary), es preciso especificar una propiedad Seccion.ConnectionString válida antes de llamar al método Session.Connect.</value>
-  </data>
   <data name="MetaData_PropertyIsDuplicatedInIndexDeclaration" xml:space="preserve">
     <value>La propiedad '{0}' esta duplicado en la declaración del índice '{1}{2}{3}' {4}.</value>
     <comment>Community:La propiedad '{0}' está duplicada en la declaración de índice de '{1}{2}{3}' ({4}).</comment>
-  </data>
-  <data name="ConnectionProvider_TheAutoIncrementedKeyWithX0TypeIsNotSuppor" xml:space="preserve">
-    <value>La llave AutoIncremented con el tipo ‘{0}’ no está soportado para ‘{1}’</value>
   </data>
   <data name="Filtering_TheIifFunctionOperatorRequiresThree" xml:space="preserve">
     <value>La funcción 'Iif' requiere tres o más argumentos. El número de argumentos debe ser impar.</value>
@@ -932,22 +890,13 @@ Objeto(s) solicitado(s): {0}.</value>
     <value>No puede confirmar los cambios porque no se configura la conexión de base de datos (actualmente se utiliza el proveedor de base de datos de código auxiliar). Por favor conectarse al almacén de datos como se describe en https://help.devexpress.com/#CoreLibraries/CustomDocument2123</value>
     <comment>Community:No se pueden confirmar los cambios porque la conexión a la base de datos no está configurada (actualmente se utiliza el proveedor de base de datos de código auxiliar). Conéctese al almacén de datos tal como se describe en https://docs.devexpress.com/XPO/2123/connect-to-a-data-store</comment>
   </data>
-  <data name="LinqToXpo_DoesnTSupportNestedJoinsWithLevel" xml:space="preserve">
-    <value>LinqToXpo no es compatible con más de dos uniones anidadas. No afecta a la cuenta común de une en la consulta.</value>
-  </data>
   <data name="LinqToXpo_SkipOperationIsNotSupportedWithoutSorting" xml:space="preserve">
     <value>El Skip no soportan sin clasificación.</value>
     <comment>Community:No se admite la operación Skip sin ordenación.</comment>
   </data>
-  <data name="LinqToXpo_SortingIsNotSupportedForSelectManyOperatio" xml:space="preserve">
-    <value>Clasificación no admite operación de SelectMany sobre colecciones de muchos a muchos.</value>
-  </data>
   <data name="LinqToXpo_SpecifiedJoinKeySelectorsNotCompatibleX0X1" xml:space="preserve">
     <value>'{0}' y '{1}' unir selectores clave no son compatibles.</value>
     <comment>Community:Los selectores de claves de combinación '{0}' y '{1}' no son compatibles.</comment>
-  </data>
-  <data name="LinqToXpo_TheDeclaringTypeAssemblyNamePropertyIsEmpt" xml:space="preserve">
-    <value>DeclaringTypeAssemblyName la propiedad está vacía.</value>
   </data>
   <data name="LinqToXpo_TheDeclaringTypeNamePropertyIsEmpty" xml:space="preserve">
     <value>DeclaringTypeName la propiedad está vacía.</value>

@@ -277,7 +277,7 @@
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ReportDesignAnalyzer_SelectedChangesCount" xml:space="preserve">
-    <value>נבחרו {0} שינויים</value>
+    <value>שינויים שנבחרו: {0}</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ReportDesignAnalyzer_PropertyUnavailable" xml:space="preserve">
@@ -346,10 +346,6 @@
     <value>ניתוח בעיות...</value>
     <comment>AI</comment>
   </data>
-  <data name="AIIntegrationStringId.ReportDesignAnalyzer_BadgeApplied" xml:space="preserve">
-    <value>הוחל</value>
-    <comment>AI</comment>
-  </data>
   <data name="AIIntegrationStringId.ReportDesignAnalyzer_ApplyFixesTransaction" xml:space="preserve">
     <value>החל תיקונים שהוצעו על ידי בינה מלאכותית</value>
     <comment>AI</comment>
@@ -391,7 +387,7 @@
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ToneStyleConfident" xml:space="preserve">
-    <value>בוטח</value>
+    <value>בטוח בעצמו</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.WritingStyleConversational" xml:space="preserve">
@@ -490,10 +486,6 @@ FIELD מזהה{1}ערך
     <value>החלת '{0}' נכשלה: {1}</value>
     <comment>AI</comment>
   </data>
-  <data name="AIIntegrationStringId.ReportDesignAnalyzer_FailedToApplyBatch" xml:space="preserve">
-    <value>החלת האצווה שאושרה נכשלה: {0}</value>
-    <comment>AI</comment>
-  </data>
   <data name="AIIntegrationStringId.ReportDesignAnalyzer_FailedToPrepareChange" xml:space="preserve">
     <value>הכנת שינוי ב-'{0}' נכשלה: {1}</value>
     <comment>AI</comment>
@@ -511,11 +503,11 @@ FIELD מזהה{1}ערך
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.PromptToExpressionSystemPrompt" xml:space="preserve">
-    <value>צור מחרוזת ביטוי על סמך הנחיית המשתמש. השתמש בתחביר שפת הקריטריונים של DevExpress. כתוב רק את מחרוזת הביטוי, אין להוסיף הערות טקסט. דוגמה: `Log([Length Cm]) + 2`. הפונקציות הבאות זמינות: {0}; העמודות הבאות זמינות: {1}; הקבועים הבאים זמינים: {2}; הפרמטרים הבאים זמינים: {3}; הביטוי הנוכחי הוא `{4}`; באפשרותך ליצור ביטוי חדש או לשנות את הביטוי הנוכחי;</value>
+    <value>צור מחרוזת ביטוי על סמך הנחיית המשתמש. השתמש בתחביר של DevExpress Criteria Language. כתוב רק את מחרוזת הביטוי, ללא הערות טקסט. דוגמה: `Log([Length Cm]) + 2`. כדי לבצע צבירה בעמודת אוסף, השתמש ב-`[Collection][Condition].Aggregate(Expression)`; התנאי יכול להיות ריק, לדוגמה: `[Items][].Sum([Amount]) &gt; 100` או `[Items][[Status] = 'Shipped'].Count() &gt; 2`. `[Collection][Condition]` ללא פעולת צבירה בודק אם קיים פריט תואם. הפונקציות הבאות זמינות: {0}; העמודות הבאות זמינות: {1}; הקבועים הבאים זמינים: {2}; הפרמטרים הבאים זמינים: {3}; הביטוי הנוכחי הוא `{4}`; באפשרותך ליצור ביטוי חדש או לשנות את הביטוי הנוכחי;</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.PromptToFilterSystemPrompt" xml:space="preserve">
-    <value>צור מחרוזת מסנן על סמך הנחיית המשתמש. השתמש בתחביר שפת הקריטריונים של DevExpress. כתוב רק את מחרוזת המסנן, אין להוסיף הערות טקסט. דוגמה: `Log([Length Cm]) Between (10, 20) And [Hirsch Index] &gt;= 30`. הפונקציות הבאות זמינות: {0}; העמודות הבאות זמינות: {1}; הקבועים הבאים זמינים: {2}; הפרמטרים הבאים זמינים: {3}; מחרוזת המסנן הנוכחית היא `{4}`; באפשרותך ליצור ביטוי חדש או לשנות את הביטוי הנוכחי;</value>
+    <value>צור מחרוזת סינון על סמך הנחיית המשתמש. השתמש בתחביר של DevExpress Criteria Language. כתוב רק את מחרוזת הסינון, ללא הערות טקסט. דוגמה: `Log([Length Cm]) Between (10, 20) And [Hirsch Index] &gt;= 30`. כדי לבצע צבירה בעמודת אוסף, השתמש ב-`[Collection][Condition].Aggregate(Expression)`; התנאי יכול להיות ריק, לדוגמה: `[Items][].Sum([Amount]) &gt; 100` או `[Items][[Status] = 'Shipped'].Count() &gt; 2`. `[Collection][Condition]` ללא פעולת צבירה בודק אם קיים פריט תואם. הפונקציות הבאות זמינות: {0}; העמודות הבאות זמינות: {1}; הקבועים הבאים זמינים: {2}; הפרמטרים הבאים זמינים: {3}; מחרוזת הסינון הנוכחית היא `{4}`; באפשרותך ליצור ביטוי חדש או לשנות את הביטוי הנוכחי;</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ToolsGetTargetsToolName" xml:space="preserve">
@@ -815,6 +807,266 @@ FIELD מזהה{1}ערך
   </data>
   <data name="AIIntegrationStringId.ReportWizard_AIGeneratedLabel" xml:space="preserve">
     <value>נוצר באמצעות AI</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ChangeKindConvert" xml:space="preserve">
+    <value>המרה</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertStructureLabel" xml:space="preserve">
+    <value>מבנה</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertLocationLabel" xml:space="preserve">
+    <value>מיקום</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertSizeLabel" xml:space="preserve">
+    <value>גודל</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertCellMappingLabel" xml:space="preserve">
+    <value>מיפוי תאים</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertOldStructureFormat" xml:space="preserve">
+    <value>{0} פקדים</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertNewStructureFormat" xml:space="preserve">
+    <value>שורות: {0} × עמודות: {1}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertRowLabelFormat" xml:space="preserve">
+    <value>שורה {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertColumnLabelFormat" xml:space="preserve">
+    <value>עמודה {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertCellConvertedTooltip" xml:space="preserve">
+    <value>הפקד מוחלף בתא זה: הטקסט והמראה שלו מועתקים לתא.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertCellMovedTooltip" xml:space="preserve">
+    <value>הפקד מועבר לתוך תא זה ללא שינויים.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_UnsupportedControlType" xml:space="preserve">
+    <value>סוג פקד לא נתמך: '{0}'.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_ContainerNotFound" xml:space="preserve">
+    <value>הגורם המכיל המיועד '{0}' לא נמצא.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_EmptyRemovedPath" xml:space="preserve">
+    <value>RemovedObjectPaths אינו יכול להכיל נתיבים ריקים.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_TooFewControls" xml:space="preserve">
+    <value>נדרשים לפחות שני פקדים כדי לבנות טבלה.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_ControlNameRequired" xml:space="preserve">
+    <value>ControlName נדרש.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_ControlNameExists" xml:space="preserve">
+    <value>פקד בשם '{0}' כבר קיים.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_CellNameExists" xml:space="preserve">
+    <value>פקד בשם '{0}' כבר קיים, והטבלה זקוקה לשם זה עבור אחד מתאיה.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_SourceNotFound" xml:space="preserve">
+    <value>'{0}' לא נמצא או אינו צאצא ישיר של '{1}'.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_DuplicateRemovedPath" xml:space="preserve">
+    <value>'{0}' מופיע ב-RemovedObjectPaths יותר מפעם אחת.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_NestedNotRemoved" xml:space="preserve">
+    <value>'{0}' משמש כפקד מקונן אך אינו מופיע ב-RemovedObjectPaths.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_NestedPlacedTwice" xml:space="preserve">
+    <value>'{0}' מוצב ביותר מתא אחד.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_SourceControlInvalid" xml:space="preserve">
+    <value>ניתן להעתיק את המאפיינים של תא רק מתווית מומרת המשמשת תא יחיד ואינה מועברת לתוך תא: '{0}'.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_CellControlRequired" xml:space="preserve">
+    <value>תא יכול להפנות לפקד מומר אחד בלבד: להעברה (NestedControlObjectPath) או להחלפה (SourceControlObjectPath). תא שאינו מפנה לאף אחד מהם נשאר ריק.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_RowsRequired" xml:space="preserve">
+    <value>Rows נדרש וחייב להכיל לפחות שורה אחת.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_RowNotDefined" xml:space="preserve">
+    <value>כל שורה חייבת להיות מוגדרת ולהכיל לפחות תא אחד.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_CellNotDefined" xml:space="preserve">
+    <value>כל תא חייב להיות מוגדר.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_RowsNotUniform" xml:space="preserve">
+    <value>סכום רוחבי התאים בכל שורה חייב להיות שווה לרוחב הטבלה.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_CellCountMismatch" xml:space="preserve">
+    <value>מספר התאים המפנים לפקד מומר חייב להתאים למספר הפריטים ב-RemovedObjectPaths.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_SizesInvalid" xml:space="preserve">
+    <value>לכל שורה חייב להיות ערך HeightF חיובי ולכל תא ערך WidthF חיובי, וסכום גובהי השורות חייב להיות שווה לגובה הטבלה.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_RowSpanInvalid" xml:space="preserve">
+    <value>תא המשתרע על כמה שורות (RowSpan גדול מ-1) חייב להחליף תווית (SourceControlObjectPath), להתאים לגבולות הטבלה, ובכל שורה שעליה הוא משתרע חייב להיות תא ריק באותו מיקום ובאותו רוחב.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_BoundsInvalid" xml:space="preserve">
+    <value>Properties חייב להכיל ערכים מספריים עבור X, Y, WidthF ו-HeightF.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_StyleError_StyleNotFound" xml:space="preserve">
+    <value>הסגנון '{0}' לא נמצא.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_StyleError_StylesNotSupported" xml:space="preserve">
+    <value>'{0}' אינו תומך בסגנונות.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_StyleError_NotStylePriorityFlag" xml:space="preserve">
+    <value>'{0}' אינו דגל של StylePriority.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_StyleError_NotAppearanceProperty" xml:space="preserve">
+    <value>'{0}' אינו מאפיין מראה של '{1}'.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_StyleError_NameReferenced" xml:space="preserve">
+    <value>פקדי דוח כבר מפנים לסגנון בשם '{0}'.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_ValueNone" xml:space="preserve">
+    <value>(ללא)</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_ValueInherited" xml:space="preserve">
+    <value>(בירושה)</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_WouldChangeAppearanceFormat" xml:space="preserve">
+    <value>לא הוחל: הוא היה משנה את מראה הדוח ({0}).</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_NotAppliedRequirementFormat" xml:space="preserve">
+    <value>לא הוחל משום ש־"{0}", שבו הוא תלוי, לא הוחל.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_NotAppliedBatchFailedFormat" xml:space="preserve">
+    <value>לא הוחל משום ששינוי אחר באותו שלב נכשל: {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardApplyStyleFormat" xml:space="preserve">
+    <value>החל סגנון: {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardMoveToContainerFormat" xml:space="preserve">
+    <value>העבר עיצוב משותף אל {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardRemoveOwnValuesFormat" xml:space="preserve">
+    <value>הסר ערכים מקומיים של {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardStyleControlsFormat" xml:space="preserve">
+    <value>אפשר לסגנונות לקבוע את {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardControlsLabelFormat" xml:space="preserve">
+    <value>פקדים ({0})</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardMoreFormat" xml:space="preserve">
+    <value>{0} ועוד {1}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardRelyOnStyleFormat" xml:space="preserve">
+    <value>הסתמך על סגנון: {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardApplyStyleDescriptionFormat" xml:space="preserve">
+    <value>מקצה את הסגנון {0} לפקדים אלה: העיצוב שהסגנון מספק מגיע כעת ממנו. הדוח נראה אותו הדבר.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CleanupExplanationFormat" xml:space="preserve">
+    <value>מסיר מפקדים אלה ערכים מקומיים או הגדרות עדיפות סגנון שאינם משפיעים על הפלט המודפס, כך שעריכת הסגנון {0} משנה אותם. הדוח נראה אותו הדבר.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_SmartTagDisplayName" xml:space="preserve">
+    <value>מטב באמצעות בינה מלאכותית</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CategoryConvertLabelsToTables" xml:space="preserve">
+    <value>המר פקדים סמוכים לטבלאות</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_SelectCategories" xml:space="preserve">
+    <value>בחר מיטובים</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_AnalyzingReport" xml:space="preserve">
+    <value>מתבצע ניתוח של הדוח שלך...</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_OptimizationFailed" xml:space="preserve">
+    <value>מיטוב הדוח נכשל. אנא נסה שנית.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_ReviewWindowTitle" xml:space="preserve">
+    <value>סקירת שינויים</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CategoryFixDataAlignment" xml:space="preserve">
+    <value>השתמש ביישור כללי של טקסט לפי סוג בעמודות טבלה</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CategoryCreateStyles" xml:space="preserve">
+    <value>סדר את עיצוב פקדי הדוח</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_ResultTitle" xml:space="preserve">
+    <value>תוצאת המיטוב</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_NoSuggestionsFound" xml:space="preserve">
+    <value>אין הצעות למיטוב</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_NoSuggestionsFoundDescription" xml:space="preserve">
+    <value>ניתוח הדוח המבוסס על בינה מלאכותית אינו מציע שינויים על סמך תצורת הדוח הנוכחית ותחומי המיטוב שבחרת.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_AIGeneratedContent" xml:space="preserve">
+    <value>מכיל תוכן שנוצר באמצעות בינה מלאכותית</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_UnnamedControl" xml:space="preserve">
+    <value>(פקד ללא שם)</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_NotProposedRowsFormat" xml:space="preserve">
+    <value>{0} מושפעים: {1}.</value>
     <comment>AI</comment>
   </data>
 </root>

@@ -178,7 +178,7 @@ Vrací náhodné číslo, které je menší než 1, ale větší nebo rovno nule
   <data name="ExpressionEditorStringId.Function_Len" xml:space="preserve">
     <value>Len(Value)
 Vrátí celé číslo obsahující buď počet znaků v řetězci nebo jmenovitý počet bajtů potřebných k uložení proměnné.</value>
-    <comment>Community:Len(Hodnota)
+    <comment>Community:Len(Value)
 
 Vrací celé číslo udávající buď počet znaků v řetězci, nebo nominální počet bajtů potřebných k uložení proměnné.</comment>
   </data>
@@ -490,115 +490,115 @@ Připraví tabulku z hodnot několika zadaných parametrů s více hodnotami.</v
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateDiffDay" xml:space="preserve">
-    <value>DateDiffDay(PočátečníDatum, KoncovéDatum)
+    <value>DateDiffDay(StartDate, EndDate)
 
 Rozdíl ve dnech mezi dvěma zadanými hodnotami data a času nebo samotného data.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateDiffHour" xml:space="preserve">
-    <value>DateDiffHour(PočátečníČas, KoncovýČas)
+    <value>DateDiffHour(StartTime, EndTime)
 
 Rozdíl v hodinách mezi dvěma zadanými hodnotami data a času nebo samotného času. Minuty se nezohledňují.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateDiffMilliSecond" xml:space="preserve">
-    <value>DateDiffMilliSecond(PočátečníČas, KoncovýČas)
+    <value>DateDiffMilliSecond(StartTime, EndTime)
 
 Vrací počet přechodů mezi milisekundami mezi dvěma hodnotami data a času nebo samotného času, které nepřipouštějí hodnotu null.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateDiffMinute" xml:space="preserve">
-    <value>DateDiffMinute(PočátečníČas, KoncovýČas)
+    <value>DateDiffMinute(StartTime, EndTime)
 
 Vrací počet přechodů mezi minutami mezi dvěma hodnotami data a času nebo samotného času, které nepřipouštějí hodnotu null.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateDiffMonth" xml:space="preserve">
-    <value>DateDiffMonth(PočátečníDatum, KoncovéDatum)
+    <value>DateDiffMonth(StartDate, EndDate)
 
 Vrací počet přechodů mezi měsíci mezi dvěma hodnotami data a času nebo samotného data, které nepřipouštějí hodnotu null.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateDiffSecond" xml:space="preserve">
-    <value>DateDiffSecond(PočátečníČas, KoncovýČas)
+    <value>DateDiffSecond(StartTime, EndTime)
 
 Vrací počet přechodů mezi sekundami mezi dvěma hodnotami data a času nebo samotného času, které nepřipouštějí hodnotu null.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateDiffTick" xml:space="preserve">
-    <value>DateDiffTick(PočátečníDatum, KoncovéDatum)
+    <value>DateDiffTick(StartDate, EndDate)
 
 Vrací počet přechodů mezi časovými tiky mezi dvěma daty, která nepřipouštějí hodnotu null.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateDiffYear" xml:space="preserve">
-    <value>DateDiffYear(PočátečníDatum, KoncovéDatum)
+    <value>DateDiffYear(StartDate, EndDate)
 
 Vrací počet přechodů mezi roky mezi dvěma hodnotami data a času nebo samotného data, které nepřipouštějí hodnotu null.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateOnlyFromParts" xml:space="preserve">
-    <value>DateOnlyFromParts(Rok, Měsíc, Den)
+    <value>DateOnlyFromParts(Year, Month, Day)
 
 Vrací hodnotu samotného data sestavenou ze zadaného roku, měsíce a dne.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateTimeFromParts3" xml:space="preserve">
-    <value>DateTimeFromParts(Rok, Měsíc, Den)
+    <value>DateTimeFromParts(Year, Month, Day)
 
 Vrací hodnotu data sestavenou ze zadaného roku, měsíce a dne.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateTimeFromParts4" xml:space="preserve">
-    <value>DateTimeFromParts(Rok, Měsíc, Den, Hodina)
+    <value>DateTimeFromParts(Year, Month, Day, Hour)
 
 Vrací hodnotu data sestavenou ze zadaného roku, měsíce, dne a hodiny.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateTimeFromParts5" xml:space="preserve">
-    <value>DateTimeFromParts(Rok, Měsíc, Den, Hodina, Minuta)
+    <value>DateTimeFromParts(Year, Month, Day, Hour, Minute)
 
 Vrací hodnotu data sestavenou ze zadaného roku, měsíce, dne, hodiny a minuty.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateTimeFromParts6" xml:space="preserve">
-    <value>DateTimeFromParts(Rok, Měsíc, Den, Hodina, Minuta, Sekunda)
+    <value>DateTimeFromParts(Year, Month, Day, Hour, Minute, Second)
 
 Vrací hodnotu data sestavenou ze zadaného roku, měsíce, dne, hodiny, minuty a sekundy.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateTimeOffsetFromParts8" xml:space="preserve">
-    <value>DateTimeOffsetFromParts(Rok, Měsíc, Den, Hodina, Minuta, Sekunda, Milisekunda, Posun)
+    <value>DateTimeOffsetFromParts(Year, Month, Day, Hour, Minute, Second, Millisecond, Offset)
 
 Vrací hodnotu data a času s časovým posunem sestavenou ze zadaného roku, měsíce, dne, hodiny, minuty, sekundy, milisekundy a posunu.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateTimeOffsetFromParts7" xml:space="preserve">
-    <value>DateTimeOffsetFromParts(Rok, Měsíc, Den, Hodina, Minuta, Sekunda, Posun)
+    <value>DateTimeOffsetFromParts(Year, Month, Day, Hour, Minute, Second, Offset)
 
 Vrací hodnotu data a času s časovým posunem sestavenou ze zadaného roku, měsíce, dne, hodiny, minuty, sekundy a posunu.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_EndsWith" xml:space="preserve">
-    <value>EndsWith(Řetězec, KoncovýŘetězec)
+    <value>EndsWith(String, EndString)
 
-Vrací hodnotu pravda, pokud konec řetězce Řetězec odpovídá řetězci KoncovýŘetězec; jinak vrací hodnotu nepravda.</value>
+Vrací hodnotu pravda, pokud konec řetězce String odpovídá řetězci EndString; jinak vrací hodnotu nepravda.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_Exp" xml:space="preserve">
-    <value>Exp(Hodnota)
+    <value>Exp(Value)
 
 Vrací exponenciální hodnotu zadaného výrazu s plovoucí desetinnou čárkou.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_Floor" xml:space="preserve">
-    <value>Floor(Hodnota)
+    <value>Floor(Value)
 
 Vrací největší celé číslo menší nebo rovné zadanému číselnému výrazu.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_FormatString" xml:space="preserve">
-    <value>FormatString(Formát, Hodnota1, ... , HodnotaN)
+    <value>FormatString(Format, Value1, ... , ValueN)
 
 Vrací zadaný řetězec s formátovanými hodnotami polí.
 Tato funkce může přijmout libovolný počet argumentů.
@@ -609,97 +609,97 @@ FormatString('{0} - {1:c}', [Column1], [Column2])</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetDate" xml:space="preserve">
-    <value>GetDate(Datum)
+    <value>GetDate(Date)
 
 Získá datum ze zadané hodnoty data a času nebo samotného data.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetDay" xml:space="preserve">
-    <value>GetDay(Datum)
+    <value>GetDay(Date)
 
 Získá den ze zadané hodnoty data a času nebo samotného data.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetDayOfWeek" xml:space="preserve">
-    <value>GetDayOfWeek(Datum)
+    <value>GetDayOfWeek(Date)
 
 Získá den v týdnu ze zadané hodnoty data a času nebo samotného data.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetDayOfYear" xml:space="preserve">
-    <value>GetDayOfYear(Datum)
+    <value>GetDayOfYear(Date)
 
 Získá den v roce ze zadané hodnoty data a času nebo samotného data.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetHour" xml:space="preserve">
-    <value>GetHour(Čas)
+    <value>GetHour(Time)
 
 Získá hodinu ze zadané hodnoty data a času nebo samotného času.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetMilliSecond" xml:space="preserve">
-    <value>GetMilliSecond(Čas)
+    <value>GetMilliSecond(Time)
 
 Získá milisekundy ze zadané hodnoty data a času nebo samotného času.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetMinute" xml:space="preserve">
-    <value>GetMinute(Čas)
+    <value>GetMinute(Time)
 
 Získá minuty ze zadané hodnoty data a času nebo samotného času.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetMonth" xml:space="preserve">
-    <value>GetMonth(Datum)
+    <value>GetMonth(Date)
 
 Získá měsíc ze zadané hodnoty data a času nebo samotného data.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetOffset" xml:space="preserve">
-    <value>GetOffset(DatumČasSPosunem)
+    <value>GetOffset(DateTimeOffset)
 
 Získá posun oproti času UTC v minutách ze zadané hodnoty data a času s časovým posunem nebo z řetězce.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetOffsetTimeSpan" xml:space="preserve">
-    <value>GetOffsetTimeSpan(DatumČasSPosunem)
+    <value>GetOffsetTimeSpan(DateTimeOffset)
 
 Získá posun oproti času UTC jako časový interval ze zadané hodnoty data a času s časovým posunem nebo z řetězce.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetOffsetTimeSpan2" xml:space="preserve">
-    <value>GetOffsetTimeSpan(Hodiny, Minuty)
+    <value>GetOffsetTimeSpan(Hours, Minutes)
 
 Vrací posun oproti času UTC jako časový interval sestavený ze zadaných hodin a minut.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetSecond" xml:space="preserve">
-    <value>GetSecond(Čas)
+    <value>GetSecond(Time)
 
 Získá sekundy ze zadané hodnoty data a času nebo samotného času.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetTime" xml:space="preserve">
-    <value>GetTime(Datum)
+    <value>GetTime(Date)
 
 Získá čas ze zadané hodnoty data a času nebo samotného času.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetTimeOfDay" xml:space="preserve">
-    <value>GetTimeOfDay(DatumČas)
+    <value>GetTimeOfDay(DateTime)
 
 Získá čas v rámci dne ze zadané hodnoty data a času v časových ticích.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetYear" xml:space="preserve">
-    <value>GetYear(Datum)
+    <value>GetYear(Date)
 
 Získá rok ze zadané hodnoty data a času nebo samotného data</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_Iif" xml:space="preserve">
-    <value>Iif(PrvníPodmínka, HodnotaPrvníPravdivéPodmínky, ..., PosledníPodmínka, HodnotaPosledníPravdivéPodmínky, HodnotaPřiNepravdě)
+    <value>Iif(FirstClause, FirstClauseTrueValue, ..., LastClause, LastClauseTrueValue, FalseValue)
 
 Vrací buď hodnotu definovanou pro první logickou podmínku, která je pravdivá, nebo poslední hodnotu, pokud žádná z těchto podmínek není pravdivá.
 
@@ -707,21 +707,21 @@ Tato funkce může přijmout libovolný počet argumentů.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_InDateRange" xml:space="preserve">
-    <value>InDateRange(Datum, PočátečníDatum, KoncovéDatum)
+    <value>InDateRange(Date, FromDate, ToDate)
 
-Vrací hodnotu pravda, pokud zadané datum leží v intervalu mezi argumenty PočátečníDatum a KoncovéDatum.</value>
+Vrací hodnotu pravda, pokud zadané datum leží v intervalu mezi argumenty FromDate a ToDate.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_InRange" xml:space="preserve">
-    <value>InRange(Hodnota, PočátečníHodnota, KoncováHodnota)
+    <value>InRange(Value, FromValue, ToValue)
 
-Vrací hodnotu pravda, pokud zadaná hodnota leží v intervalu mezi argumenty PočátečníHodnota a KoncováHodnota.</value>
+Vrací hodnotu pravda, pokud zadaná hodnota leží v intervalu mezi argumenty FromValue a ToValue.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_InTimeRange" xml:space="preserve">
-    <value>InTimeRange(Čas, PočátečníČas, KoncovýČas)
+    <value>InTimeRange(Time, FromTime, ToTime)
 
-Vrací hodnotu pravda, pokud zadaný čas leží v intervalu mezi argumenty PočátečníČas a KoncovýČas, včetně případů, kdy interval přechází přes půlnoc.</value>
+Vrací hodnotu pravda, pokud zadaný čas leží v intervalu mezi argumenty FromTime a ToTime, včetně případů, kdy interval přechází přes půlnoc.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Exception_InvalidDateTimeLiteral" xml:space="preserve">
@@ -733,229 +733,229 @@ Vrací hodnotu pravda, pokud zadaný čas leží v intervalu mezi argumenty Poč
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsAfternoon" xml:space="preserve">
-    <value>IsAfternoon(Čas)
+    <value>IsAfternoon(Time)
 
 Vrací True, pokud zadaný čas z hodnoty typu datum a čas nebo čas spadá do intervalu mezi 12:00 a 18:00.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsApril" xml:space="preserve">
-    <value>IsApril(Datum)
+    <value>IsApril(Date)
 
 Vrací True, pokud zadaná hodnota typu datum a čas nebo datum spadá do dubna.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsAugust" xml:space="preserve">
-    <value>IsAugust(Datum)
+    <value>IsAugust(Date)
 
 Vrací True, pokud zadaná hodnota typu datum a čas nebo datum spadá do srpna.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsDecember" xml:space="preserve">
-    <value>IsDecember(Datum)
+    <value>IsDecember(Date)
 
 Vrací True, pokud zadaná hodnota typu datum a čas nebo datum spadá do prosince.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsEvening" xml:space="preserve">
-    <value>IsEvening(Čas)
+    <value>IsEvening(Time)
 
 Vrací True, pokud zadaný čas z hodnoty typu datum a čas nebo čas spadá do intervalu mezi 18:00 a 21:00.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsFebruary" xml:space="preserve">
-    <value>IsFebruary(Datum)
+    <value>IsFebruary(Date)
 
 Vrací True, pokud zadaná hodnota typu datum a čas nebo datum spadá do února.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsFreeTime" xml:space="preserve">
-    <value>IsFreeTime(Čas)
+    <value>IsFreeTime(Time)
 
 Vrací True, pokud zadaný čas z hodnoty typu datum a čas nebo čas spadá do volného času.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsJanuary" xml:space="preserve">
-    <value>IsJanuary(Datum)
+    <value>IsJanuary(Date)
 
 Vrací True, pokud zadaná hodnota typu datum a čas nebo datum spadá do ledna.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsJuly" xml:space="preserve">
-    <value>IsJuly(Datum)
+    <value>IsJuly(Date)
 
 Vrací True, pokud zadaná hodnota typu datum a čas nebo datum spadá do července.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsJune" xml:space="preserve">
-    <value>IsJune(Datum)
+    <value>IsJune(Date)
 
 Vrací True, pokud zadaná hodnota typu datum a čas nebo datum spadá do června.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsLastHour" xml:space="preserve">
-    <value>IsLastHour(Čas)
+    <value>IsLastHour(Time)
 
 Vrací True, pokud zadaný čas z hodnoty typu datum a čas nebo čas spadá do předchozí hodiny.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsLastMonth" xml:space="preserve">
-    <value>IsLastMonth(Datum)
+    <value>IsLastMonth(Date)
 
 Vrací True, pokud zadaná hodnota typu datum a čas nebo datum spadá do předchozího měsíce.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsLastYear" xml:space="preserve">
-    <value>IsLastYear(Datum)
+    <value>IsLastYear(Date)
 
 Vrací True, pokud zadaná hodnota typu datum a čas nebo datum spadá do předchozího roku.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsLunchTime" xml:space="preserve">
-    <value>IsLunchTime(Čas)
+    <value>IsLunchTime(Time)
 
 Vrací True, pokud zadaný čas z hodnoty typu datum a čas nebo čas spadá do doby oběda.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsMarch" xml:space="preserve">
-    <value>IsMarch(Datum)
+    <value>IsMarch(Date)
 
 Vrací True, pokud zadaná hodnota typu datum a čas nebo datum spadá do března.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsMay" xml:space="preserve">
-    <value>IsMay(Datum)
+    <value>IsMay(Date)
 
 Vrací True, pokud zadaná hodnota typu datum a čas nebo datum spadá do května.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsMorning" xml:space="preserve">
-    <value>IsMorning(Čas)
+    <value>IsMorning(Time)
 
 Vrací True, pokud zadaný čas z hodnoty typu datum a čas nebo čas spadá do intervalu mezi 6:00 a 12:00.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsNextHour" xml:space="preserve">
-    <value>IsNextHour(Čas)
+    <value>IsNextHour(Time)
 
 Vrací True, pokud zadaný čas z hodnoty typu datum a čas nebo čas spadá do následující hodiny.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsNextMonth" xml:space="preserve">
-    <value>IsNextMonth(Datum)
+    <value>IsNextMonth(Date)
 
 Vrací True, pokud zadaná hodnota typu datum a čas nebo datum spadá do následujícího měsíce.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsNextYear" xml:space="preserve">
-    <value>IsNextYear(Datum)
+    <value>IsNextYear(Date)
 
 Vrací True, pokud zadaná hodnota typu datum a čas nebo datum spadá do následujícího roku.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsNight" xml:space="preserve">
-    <value>IsNight(Čas)
+    <value>IsNight(Time)
 
 Vrací True, pokud zadaný čas z hodnoty typu datum a čas nebo čas spadá do intervalu mezi 21:00 a 9:00.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsNovember" xml:space="preserve">
-    <value>IsNovember(Datum)
+    <value>IsNovember(Date)
 
 Vrací True, pokud zadaná hodnota typu datum a čas nebo datum spadá do listopadu.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsNull" xml:space="preserve">
-    <value>IsNull(Hodnota)
+    <value>IsNull(Value)
 
 Vrací True, pokud je zadaná hodnota NULL.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsNull_2" xml:space="preserve">
-    <value>IsNull(Hodnota1, Hodnota2)
+    <value>IsNull(Value1, Value2)
 
 Vrací druhý operand, pokud je první operand null; jinak vrací první operand.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsNullOrEmpty" xml:space="preserve">
-    <value>IsNullOrEmpty(Řetězec)
+    <value>IsNullOrEmpty(String)
 
 Vrací True, pokud je zadaný objekt typu řetězec NULL nebo prázdný řetězec; jinak vrací False.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsOctober" xml:space="preserve">
-    <value>IsOctober(Datum)
+    <value>IsOctober(Date)
 
 Vrací True, pokud zadaná hodnota typu datum a čas nebo datum spadá do října.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsSameDay" xml:space="preserve">
-    <value>IsSameDay(Datum, Datum)
+    <value>IsSameDay(Date, Date)
 
 Vrací True, pokud zadané hodnoty typu datum a čas nebo datum spadají do stejného dne.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsSameHour" xml:space="preserve">
-    <value>IsSameHour(Čas)
+    <value>IsSameHour(Time)
 
 Vrací True, pokud zadaný čas z hodnoty typu datum a čas nebo čas spadá do stejné hodiny.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsSameTime" xml:space="preserve">
-    <value>IsSameTime(Čas)
+    <value>IsSameTime(Time)
 
 Vrací True, pokud zadaný čas z hodnoty typu datum a čas nebo čas připadá na stejný čas dne (hodinu a minutu).</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsSeptember" xml:space="preserve">
-    <value>IsSeptember(Datum)
+    <value>IsSeptember(Date)
 
 Vrací True, pokud zadaná hodnota typu datum a čas nebo datum spadá do září.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsThisHour" xml:space="preserve">
-    <value>IsThisHour(Čas)
+    <value>IsThisHour(Time)
 
 Vrací True, pokud zadaný čas z hodnoty typu datum a čas nebo čas spadá do této hodiny.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsThisMonth" xml:space="preserve">
-    <value>IsThisMonth(Datum)
+    <value>IsThisMonth(Date)
 
 Vrací True, pokud zadaná hodnota typu datum a čas nebo datum spadá do aktuálního měsíce.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsThisWeek" xml:space="preserve">
-    <value>IsThisWeek(Datum)
+    <value>IsThisWeek(Date)
 
 Vrací True, pokud zadaná hodnota typu datum a čas nebo datum spadá do aktuálního týdne.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsThisYear" xml:space="preserve">
-    <value>IsThisYear(Datum)
+    <value>IsThisYear(Date)
 
 Vrací True, pokud zadaná hodnota typu datum a čas nebo datum spadá do aktuálního roku.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsWorkTime" xml:space="preserve">
-    <value>IsWorkTime(Čas)
+    <value>IsWorkTime(Time)
 
 Vrací True, pokud zadaný čas z hodnoty typu datum a čas nebo čas spadá do pracovní doby.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsYearToDate" xml:space="preserve">
-    <value>IsYearToDate(Datum)
+    <value>IsYearToDate(Date)
 
 Vrací True, pokud zadaná hodnota typu datum a čas nebo datum spadá do období od začátku roku do dnešního data (od prvního dne aktuálního roku až do aktuálního data).</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_Join" xml:space="preserve">
-    <value>Join(Kolekce)
+    <value>Join(Collection)
 
 Zřetězí prvky zadané kolekce a mezi jednotlivé prvky vloží čárku.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_Join_2" xml:space="preserve">
-    <value>Join(Kolekce, Oddělovač)
+    <value>Join(Collection, Separator)
 
 Zřetězí prvky zadané kolekce a mezi jednotlivými prvky použije zadaný oddělovač.</value>
     <comment>AI</comment>
@@ -1173,7 +1173,7 @@ Vrátí řetězec String převedený na malá písmena.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Exception_MalformedGuidLiteral" xml:space="preserve">
-    <value>Chybný literál globálně jedinečného identifikátoru: chybí uzavírací "{0}".</value>
+    <value>Chybný literál GUID: chybí uzavírací "{0}".</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Exception_MalformedProperty" xml:space="preserve">
@@ -1263,9 +1263,9 @@ Vrací kopii řetězce String1, v níž byl podřetězec SubString2 nahrazen ře
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_Insert" xml:space="preserve">
-    <value>Insert(Řetězec1, PočátečníPozice, Řetězec2)
+    <value>Insert(String1, StartPosition, String2)
 
-Vloží Řetězec2 do řetězce Řetězec1 na pozici určenou argumentem PočátečníPozice.</value>
+Vloží String2 do řetězce String1 na pozici určenou argumentem StartPosition.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_Round" xml:space="preserve">

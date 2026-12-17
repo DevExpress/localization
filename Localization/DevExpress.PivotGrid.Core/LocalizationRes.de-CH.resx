@@ -251,7 +251,7 @@
   </data>
   <data name="PivotGridStringId.PrintDesignerUsePrintAppearance" xml:space="preserve">
     <value>Benutze Druckdarstellung</value>
-    <comment>Community:Verwendung der Druckdarstellung</comment>
+    <comment>Community:Druckdarstellung verwenden</comment>
   </data>
   <data name="PivotGridStringId.PopupMenuRefreshData" xml:space="preserve">
     <value>Daten aktualisieren</value>
@@ -407,11 +407,11 @@
   </data>
   <data name="PivotGridStringId.PrintDesignerMergeColumnFieldValues" xml:space="preserve">
     <value>Spaltenwerte verbinden</value>
-    <comment>Community:Verbindung von Spaltenfeldwerten</comment>
+    <comment>Community:Spaltenfeldwerte verbinden</comment>
   </data>
   <data name="PivotGridStringId.PrintDesignerMergeRowFieldValues" xml:space="preserve">
     <value>Zeilenwerte verbinden</value>
-    <comment>Community:Verbindung von Zeilenfeldwerten</comment>
+    <comment>Community:Zeilenfeldwerte verbinden</comment>
   </data>
   <data name="PivotGridStringId.PopupMenuSortFieldByColumn" xml:space="preserve">
     <value>Sortiere "{0}" nach dieser Spalte</value>
@@ -643,7 +643,7 @@
   </data>
   <data name="PivotGridStringId.PopupMenuSummaryType" xml:space="preserve">
     <value>Zusammenfassung Typ</value>
-    <comment>Community:Aggregationsart</comment>
+    <comment>Community:Zusammenfassungsfunktion</comment>
   </data>
   <data name="PivotGridStringId.DateTimeGroupIntervalDay" xml:space="preserve">
     <value>Tag</value>
@@ -854,12 +854,12 @@ Extrahiert den Datumsteil zusammen mit dem Stundenwert aus dem angegebenen Datum
     <comment>AI</comment>
   </data>
   <data name="PivotGridStringId.FunctionDescriptionGetDateHourMinute" xml:space="preserve">
-    <value>GetDateHourMinute(Datum/Uhrzeit)
+    <value>GetDateHourMinute(DateTime)
 Extrahiert den Datumsteil mit den Stunden- und Minutenwerten aus dem angegebenen Datum/Uhrzeit-Wert.</value>
     <comment>AI</comment>
   </data>
   <data name="PivotGridStringId.FunctionDescriptionGetDateHourMinuteSecond" xml:space="preserve">
-    <value>GetDateHourMinuteSecond(Datum/Uhrzeit)
+    <value>GetDateHourMinuteSecond(DateTime)
 Extrahiert den Datumsteil mit den Stunden-, Minuten- und Sekundenwerten aus dem angegebenen Datum/Uhrzeit-Wert.</value>
     <comment>AI</comment>
   </data>
@@ -918,22 +918,22 @@ Gibt den Wert des Ausdrucks an einer Zielposition zurück, die als relativer Ver
     <comment>AI</comment>
   </data>
   <data name="PivotGridStringId.FunctionDescriptionMakeDateTime3" xml:space="preserve">
-    <value>MakeDateTime(Jahr, Monat, Tag)
+    <value>MakeDateTime(Year, Month, Day)
 Gibt einen aus den angegebenen Werten für Jahr, Monat und Tag gebildeten Datumswert zurück.</value>
     <comment>AI</comment>
   </data>
   <data name="PivotGridStringId.FunctionDescriptionMakeDateTime4" xml:space="preserve">
-    <value>MakeDateTime(Jahr, Monat, Tag, Stunde)
+    <value>MakeDateTime(Year, Month, Day, Hour)
 Gibt einen aus den angegebenen Werten für Jahr, Monat, Tag und Stunde gebildeten Datumswert zurück.</value>
     <comment>AI</comment>
   </data>
   <data name="PivotGridStringId.FunctionDescriptionMakeDateTime5" xml:space="preserve">
-    <value>MakeDateTime(Jahr, Monat, Tag, Stunde, Minute)
+    <value>MakeDateTime(Year, Month, Day, Hour, Minute)
 Gibt einen aus den angegebenen Werten für Jahr, Monat, Tag, Stunde und Minute gebildeten Datumswert zurück.</value>
     <comment>AI</comment>
   </data>
   <data name="PivotGridStringId.FunctionDescriptionMakeDateTime6" xml:space="preserve">
-    <value>MakeDateTime(Jahr, Monat, Tag, Stunde, Minute, Sekunde)
+    <value>MakeDateTime(Year, Month, Day, Hour, Minute, Second)
 Gibt einen aus den angegebenen Werten für Jahr, Monat, Tag, Stunde, Minute und Sekunde gebildeten Datumswert zurück.</value>
     <comment>AI</comment>
   </data>
@@ -1069,17 +1069,17 @@ Gibt die Standardabweichung einer Grundgesamtheit zurück, wobei die Grundgesamt
     <comment>AI</comment>
   </data>
   <data name="PivotGridStringId.FunctionDescriptionToBoolean" xml:space="preserve">
-    <value>ToBoolean(Wert)
+    <value>ToBoolean(Value)
 Konvertiert den Wert in einen entsprechenden logischen Wert.</value>
     <comment>AI</comment>
   </data>
   <data name="PivotGridStringId.FunctionDescriptionToDate" xml:space="preserve">
-    <value>ToDate(Wert)
+    <value>ToDate(Value)
 Konvertiert den Wert in einen Datumswert ohne Uhrzeit.</value>
     <comment>AI</comment>
   </data>
   <data name="PivotGridStringId.FunctionDescriptionToDateTime" xml:space="preserve">
-    <value>ToDateTime(Wert)
+    <value>ToDateTime(Value)
 Konvertiert den Wert in einen Datum/Uhrzeit-Wert.</value>
     <comment>AI</comment>
   </data>
@@ -1089,7 +1089,7 @@ Gibt das Gesamtergebnis für den angegebenen Ausdruck in einem Tabellenberechnun
     <comment>AI</comment>
   </data>
   <data name="PivotGridStringId.FunctionDescriptionToTime" xml:space="preserve">
-    <value>ToTime(Wert)
+    <value>ToTime(Value)
 Konvertiert den Wert in einen Uhrzeitwert ohne Datum.</value>
     <comment>AI</comment>
   </data>
@@ -1223,7 +1223,7 @@ Aggregiert die zugrunde liegenden Daten anhand der Detailstufe und der Aggregati
     <comment>AI</comment>
   </data>
   <data name="PivotGridStringId.PrefilterInvalidCriteria" xml:space="preserve">
-    <value>In den Vorfilterkriterien tritt ein Fehler auf. Bitte suchen Sie in den Kriterienoperanden nach ungültigen Eigenschaftsbezeichnungen und korrigieren oder entfernen Sie diese.</value>
+    <value>In den Vorfilterkriterien tritt ein Fehler auf. Bitte suchen Sie in den Kriterienoperanden nach ungültigen Eigenschaftsbeschriftungen und korrigieren oder entfernen Sie diese.</value>
     <comment>AI</comment>
   </data>
   <data name="PivotGridStringId.PopupMenuFormatRulesIntersectionOnly" xml:space="preserve">

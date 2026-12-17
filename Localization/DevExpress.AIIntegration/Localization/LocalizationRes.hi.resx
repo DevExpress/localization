@@ -81,7 +81,7 @@
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ReportWizard_SelectDataSourceOption_AddDataSource" xml:space="preserve">
-    <value>डेटा स्रोत का समावेश</value>
+    <value>डेटा स्रोत जोड़ें</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.DocumentDialogSelectSourceSelection" xml:space="preserve">
@@ -173,7 +173,7 @@
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ReportChat_DockPanel_Text" xml:space="preserve">
-    <value>AI कंपेनियन</value>
+    <value>AI सहायक</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.AIInputSuggestExpression" xml:space="preserve">
@@ -277,7 +277,7 @@
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ReportDesignAnalyzer_SelectedChangesCount" xml:space="preserve">
-    <value>{0} परिवर्तन चयनित</value>
+    <value>चयनित परिवर्तन: {0}</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ReportDesignAnalyzer_PropertyUnavailable" xml:space="preserve">
@@ -344,10 +344,6 @@
   </data>
   <data name="AIIntegrationStringId.ReportErrorsAnalyzer_AnalyzingErrors" xml:space="preserve">
     <value>समस्याओं का विश्लेषण हो रहा है...</value>
-    <comment>AI</comment>
-  </data>
-  <data name="AIIntegrationStringId.ReportDesignAnalyzer_BadgeApplied" xml:space="preserve">
-    <value>लागू किया गया</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ReportDesignAnalyzer_ApplyFixesTransaction" xml:space="preserve">
@@ -490,10 +486,6 @@ identifier{0}value
     <value>'{0}' लागू करने में विफल: {1}</value>
     <comment>AI</comment>
   </data>
-  <data name="AIIntegrationStringId.ReportDesignAnalyzer_FailedToApplyBatch" xml:space="preserve">
-    <value>स्वीकृत बैच लागू करने में विफल: {0}</value>
-    <comment>AI</comment>
-  </data>
   <data name="AIIntegrationStringId.ReportDesignAnalyzer_FailedToPrepareChange" xml:space="preserve">
     <value>'{0}' पर परिवर्तन तैयार करने में विफल: {1}</value>
     <comment>AI</comment>
@@ -511,11 +503,11 @@ identifier{0}value
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.PromptToExpressionSystemPrompt" xml:space="preserve">
-    <value>उपयोगकर्ता के प्रॉम्प्ट के आधार पर व्यंजक स्ट्रिंग जनरेट करें। DevExpress Criteria Language सिंटैक्स का उपयोग करें। केवल व्यंजक स्ट्रिंग लिखें, पाठ टिप्पणियों की अनुमति नहीं है। उदाहरण: `Log([Length Cm]) + 2`। निम्नलिखित फ़ंक्शन उपलब्ध हैं: {0}; निम्नलिखित स्तंभ उपलब्ध हैं: {1}; निम्नलिखित स्थिरांक उपलब्ध हैं: {2}; निम्नलिखित पैरामीटर उपलब्ध हैं: {3}; वर्तमान व्यंजक `{4}` है; आप नया व्यंजक बना सकते हैं या वर्तमान व्यंजक को संशोधित कर सकते हैं;</value>
+    <value>उपयोगकर्ता के प्रॉम्प्ट के आधार पर व्यंजक स्ट्रिंग जनरेट करें। DevExpress Criteria Language सिंटैक्स का उपयोग करें। केवल व्यंजक स्ट्रिंग लिखें, पाठ टिप्पणियों की अनुमति नहीं है। उदाहरण: `Log([Length Cm]) + 2`। किसी संग्रह कॉलम को समेकित करने के लिए, `[Collection][Condition].Aggregate(Expression)` का उपयोग करें; शर्त खाली हो सकती है, उदाहरण के लिए: `[Items][].Sum([Amount]) &gt; 100` या `[Items][[Status] = 'Shipped'].Count() &gt; 2`। समेकन के बिना `[Collection][Condition]` यह जाँचता है कि कोई मेल खाने वाला आइटम मौजूद है या नहीं। निम्नलिखित फ़ंक्शन उपलब्ध हैं: {0}; निम्नलिखित कॉलम उपलब्ध हैं: {1}; निम्नलिखित स्थिरांक उपलब्ध हैं: {2}; निम्नलिखित पैरामीटर उपलब्ध हैं: {3}; वर्तमान व्यंजक `{4}` है; आप नया व्यंजक बना सकते हैं या वर्तमान व्यंजक को संशोधित कर सकते हैं;</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.PromptToFilterSystemPrompt" xml:space="preserve">
-    <value>उपयोगकर्ता के प्रॉम्प्ट के आधार पर फ़िल्टर स्ट्रिंग जनरेट करें। DevExpress Criteria Language सिंटैक्स का उपयोग करें। केवल फ़िल्टर स्ट्रिंग लिखें, पाठ टिप्पणियों की अनुमति नहीं है। उदाहरण: `Log([Length Cm]) Between (10, 20) And [Hirsch Index] &gt;= 30`। निम्नलिखित फ़ंक्शन उपलब्ध हैं: {0}; निम्नलिखित स्तंभ उपलब्ध हैं: {1}; निम्नलिखित स्थिरांक उपलब्ध हैं: {2}; निम्नलिखित पैरामीटर उपलब्ध हैं: {3}; वर्तमान फ़िल्टर स्ट्रिंग `{4}` है; आप नया व्यंजक बना सकते हैं या वर्तमान व्यंजक को संशोधित कर सकते हैं;</value>
+    <value>उपयोगकर्ता के प्रॉम्प्ट के आधार पर फ़िल्टर स्ट्रिंग जनरेट करें। DevExpress Criteria Language सिंटैक्स का उपयोग करें। केवल फ़िल्टर स्ट्रिंग लिखें, पाठ टिप्पणियों की अनुमति नहीं है। उदाहरण: `Log([Length Cm]) Between (10, 20) And [Hirsch Index] &gt;= 30`। किसी संग्रह कॉलम को समेकित करने के लिए, `[Collection][Condition].Aggregate(Expression)` का उपयोग करें; शर्त खाली हो सकती है, उदाहरण के लिए: `[Items][].Sum([Amount]) &gt; 100` या `[Items][[Status] = 'Shipped'].Count() &gt; 2`। समेकन के बिना `[Collection][Condition]` यह जाँचता है कि कोई मेल खाने वाला आइटम मौजूद है या नहीं। निम्नलिखित फ़ंक्शन उपलब्ध हैं: {0}; निम्नलिखित कॉलम उपलब्ध हैं: {1}; निम्नलिखित स्थिरांक उपलब्ध हैं: {2}; निम्नलिखित पैरामीटर उपलब्ध हैं: {3}; वर्तमान फ़िल्टर स्ट्रिंग `{4}` है; आप नया व्यंजक बना सकते हैं या वर्तमान व्यंजक को संशोधित कर सकते हैं;</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ToolsGetTargetsToolName" xml:space="preserve">
@@ -667,11 +659,11 @@ identifier{0}value
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ChangeToneSystemPrompt" xml:space="preserve">
-    <value>निम्नलिखित पाठ को दोबारा जनरेट करें ताकि उसका मूल अर्थ बना रहे, लेकिन उसका लहजा {0} हो जाए। बिना किसी टिप्पणी या स्वरूपण के केवल दोबारा जनरेट किया गया पाठ सादा पाठ के रूप में दें।</value>
+    <value>निम्नलिखित पाठ को दोबारा लिखें ताकि उसका मूल अर्थ बना रहे, लेकिन उसका लहजा {0} हो जाए। बिना किसी टिप्पणी या स्वरूपण के केवल दोबारा लिखा गया पाठ सादा पाठ के रूप में दें।</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ChangeStyleSystemPrompt" xml:space="preserve">
-    <value>दिए गए पाठ को {0} लेखन शैली के अनुरूप दोबारा जनरेट करें। सुनिश्चित करें कि दोबारा जनरेट किया गया पाठ निर्दिष्ट शैली के व्याकरण संबंधी नियमों और शैलीगत परंपराओं का पालन करता हो। मूल अर्थ और संदर्भ बनाए रखें। पूर्ण वाक्यों और पेशेवर लहजे का उपयोग करें। बिना Markdown स्वरूपण के उत्तर दें।</value>
+    <value>दिए गए पाठ को {0} लेखन शैली के अनुरूप दोबारा लिखें। सुनिश्चित करें कि दोबारा लिखा गया पाठ निर्दिष्ट शैली के व्याकरण संबंधी नियमों और शैलीगत परंपराओं का पालन करता हो। मूल अर्थ और संदर्भ बनाए रखें। पूर्ण वाक्यों और पेशेवर लहजे का उपयोग करें। बिना Markdown स्वरूपण के उत्तर दें।</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.SmartSearchUserPrompt" xml:space="preserve">
@@ -815,6 +807,266 @@ identifier{0}value
   </data>
   <data name="AIIntegrationStringId.ReportWizard_AIGeneratedLabel" xml:space="preserve">
     <value>AI द्वारा जनित</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ChangeKindConvert" xml:space="preserve">
+    <value>रूपांतरण</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertStructureLabel" xml:space="preserve">
+    <value>संरचना</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertLocationLabel" xml:space="preserve">
+    <value>स्थान</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertSizeLabel" xml:space="preserve">
+    <value>आकार</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertCellMappingLabel" xml:space="preserve">
+    <value>कक्ष मैपिंग</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertOldStructureFormat" xml:space="preserve">
+    <value>{0} नियंत्रण</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertNewStructureFormat" xml:space="preserve">
+    <value>पंक्तियाँ: {0} × स्तंभ: {1}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertRowLabelFormat" xml:space="preserve">
+    <value>पंक्ति {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertColumnLabelFormat" xml:space="preserve">
+    <value>स्तंभ {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertCellConvertedTooltip" xml:space="preserve">
+    <value>नियंत्रण को इस कक्ष से प्रतिस्थापित किया जाता है: उसका पाठ और स्वरूप कक्ष में कॉपी किए जाते हैं।</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertCellMovedTooltip" xml:space="preserve">
+    <value>नियंत्रण को बिना किसी बदलाव के इस कक्ष में ले जाया जाता है।</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_UnsupportedControlType" xml:space="preserve">
+    <value>असमर्थित नियंत्रण प्रकार '{0}'।</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_ContainerNotFound" xml:space="preserve">
+    <value>लक्ष्य कंटेनर '{0}' नहीं मिला।</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_EmptyRemovedPath" xml:space="preserve">
+    <value>RemovedObjectPaths में खाली पथ नहीं होने चाहिए।</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_TooFewControls" xml:space="preserve">
+    <value>तालिका बनाने के लिए कम से कम दो नियंत्रण आवश्यक हैं।</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_ControlNameRequired" xml:space="preserve">
+    <value>ControlName आवश्यक है।</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_ControlNameExists" xml:space="preserve">
+    <value>'{0}' नाम का नियंत्रण पहले से मौजूद है।</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_CellNameExists" xml:space="preserve">
+    <value>'{0}' नाम का नियंत्रण पहले से मौजूद है, और तालिका को अपने एक कक्ष के लिए इस नाम की आवश्यकता है।</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_SourceNotFound" xml:space="preserve">
+    <value>'{0}' नहीं मिला या सीधे '{1}' के अंतर्गत नहीं है।</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_DuplicateRemovedPath" xml:space="preserve">
+    <value>'{0}' को RemovedObjectPaths में एक से अधिक बार सूचीबद्ध किया गया है।</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_NestedNotRemoved" xml:space="preserve">
+    <value>'{0}' का उपयोग नेस्टेड नियंत्रण के रूप में किया जाता है, लेकिन यह RemovedObjectPaths में सूचीबद्ध नहीं है।</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_NestedPlacedTwice" xml:space="preserve">
+    <value>'{0}' को एक से अधिक कक्षों में रखा गया है।</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_SourceControlInvalid" xml:space="preserve">
+    <value>कक्ष के गुण केवल ऐसे रूपांतरित लेबल से कॉपी किए जा सकते हैं जिसका उपयोग केवल एक कक्ष करता है और जिसे किसी कक्ष में नहीं ले जाया जाता: '{0}'।</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_CellControlRequired" xml:space="preserve">
+    <value>एक कक्ष केवल एक रूपांतरित नियंत्रण को संदर्भित कर सकता है: या तो उसे स्थानांतरित करने के लिए (NestedControlObjectPath) या उसे प्रतिस्थापित करने के लिए (SourceControlObjectPath)। जो कक्ष किसी को भी संदर्भित नहीं करता, वह खाली रहता है।</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_RowsRequired" xml:space="preserve">
+    <value>Rows आवश्यक है और उसमें कम से कम एक पंक्ति होनी चाहिए।</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_RowNotDefined" xml:space="preserve">
+    <value>प्रत्येक पंक्ति परिभाषित होनी चाहिए और उसमें कम से कम एक कक्ष होना चाहिए।</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_CellNotDefined" xml:space="preserve">
+    <value>प्रत्येक कक्ष परिभाषित होना चाहिए।</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_RowsNotUniform" xml:space="preserve">
+    <value>प्रत्येक पंक्ति के कक्षों की चौड़ाइयों का योग तालिका की चौड़ाई के बराबर होना चाहिए।</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_CellCountMismatch" xml:space="preserve">
+    <value>रूपांतरित नियंत्रण को संदर्भित करने वाले कक्षों की संख्या RemovedObjectPaths की संख्या से मेल खानी चाहिए।</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_SizesInvalid" xml:space="preserve">
+    <value>प्रत्येक पंक्ति का HeightF और प्रत्येक कक्ष का WidthF धनात्मक होना चाहिए, और पंक्तियों की ऊँचाइयों का योग तालिका की ऊँचाई के बराबर होना चाहिए।</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_RowSpanInvalid" xml:space="preserve">
+    <value>कई पंक्तियों में फैले कक्ष (RowSpan का मान 1 से अधिक) को किसी लेबल का स्थान लेना चाहिए (SourceControlObjectPath), तालिका के भीतर समाना चाहिए, और जिन पंक्तियों में वह फैला है उनमें से प्रत्येक में उसी स्थान और चौड़ाई का एक खाली कक्ष होना चाहिए।</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_BoundsInvalid" xml:space="preserve">
+    <value>Properties में X, Y, WidthF और HeightF के संख्यात्मक मान होने चाहिए।</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_StyleError_StyleNotFound" xml:space="preserve">
+    <value>शैली '{0}' नहीं मिली।</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_StyleError_StylesNotSupported" xml:space="preserve">
+    <value>'{0}' शैलियों का समर्थन नहीं करता है।</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_StyleError_NotStylePriorityFlag" xml:space="preserve">
+    <value>'{0}' एक StylePriority ध्वज नहीं है।</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_StyleError_NotAppearanceProperty" xml:space="preserve">
+    <value>'{0}', '{1}' का प्रकटन गुण नहीं है।</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_StyleError_NameReferenced" xml:space="preserve">
+    <value>रिपोर्ट नियंत्रण पहले से ही '{0}' नाम की शैली को संदर्भित करते हैं।</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_ValueNone" xml:space="preserve">
+    <value>(कोई नहीं)</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_ValueInherited" xml:space="preserve">
+    <value>(इनहेरिट किया गया)</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_WouldChangeAppearanceFormat" xml:space="preserve">
+    <value>लागू नहीं किया गया: इससे रिपोर्ट का स्वरूप बदल जाएगा ({0})।</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_NotAppliedRequirementFormat" xml:space="preserve">
+    <value>लागू नहीं किया गया क्योंकि "{0}", जिस पर यह निर्भर है, लागू नहीं किया गया था।</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_NotAppliedBatchFailedFormat" xml:space="preserve">
+    <value>लागू नहीं किया गया क्योंकि उसी चरण में कोई अन्य बदलाव विफल हो गया: {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardApplyStyleFormat" xml:space="preserve">
+    <value>शैली लागू करें: {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardMoveToContainerFormat" xml:space="preserve">
+    <value>साझा स्वरूपण को {0} में ले जाएँ</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardRemoveOwnValuesFormat" xml:space="preserve">
+    <value>स्थानीय {0} हटाएँ</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardStyleControlsFormat" xml:space="preserve">
+    <value>शैलियों को {0} सेट करने दें</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardControlsLabelFormat" xml:space="preserve">
+    <value>नियंत्रण ({0})</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardMoreFormat" xml:space="preserve">
+    <value>{0} और {1} अन्य</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardRelyOnStyleFormat" xml:space="preserve">
+    <value>शैली पर निर्भर रहें: {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardApplyStyleDescriptionFormat" xml:space="preserve">
+    <value>इन नियंत्रणों को शैली {0} असाइन करता है: शैली द्वारा प्रदान किया जाने वाला स्वरूपण अब उसी से मिलता है। रिपोर्ट पहले जैसी ही दिखती है।</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CleanupExplanationFormat" xml:space="preserve">
+    <value>इन नियंत्रणों के स्थानीय मान या शैली प्राथमिकता सेटिंग्स हटाता है जिनका प्रिंट पर कोई प्रभाव नहीं पड़ता, ताकि शैली {0} संपादित करने पर इन नियंत्रणों में बदलाव हो। रिपोर्ट पहले जैसी ही दिखती है।</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_SmartTagDisplayName" xml:space="preserve">
+    <value>AI से अनुकूलित करें</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CategoryConvertLabelsToTables" xml:space="preserve">
+    <value>पास-पास के नियंत्रणों को तालिकाओं में बदलें</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_SelectCategories" xml:space="preserve">
+    <value>अनुकूलन चुनें</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_AnalyzingReport" xml:space="preserve">
+    <value>आपकी रिपोर्ट का विश्लेषण हो रहा है...</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_OptimizationFailed" xml:space="preserve">
+    <value>रिपोर्ट अनुकूलन विफल हो गया। कृपया फिर से प्रयास करें।</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_ReviewWindowTitle" xml:space="preserve">
+    <value>परिवर्तनों की समीक्षा</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CategoryFixDataAlignment" xml:space="preserve">
+    <value>तालिका स्तंभों में प्रकार-आधारित पाठ संरेखण का उपयोग करें</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CategoryCreateStyles" xml:space="preserve">
+    <value>रिपोर्ट नियंत्रणों का स्वरूपण सुव्यवस्थित करें</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_ResultTitle" xml:space="preserve">
+    <value>अनुकूलन परिणाम</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_NoSuggestionsFound" xml:space="preserve">
+    <value>अनुकूलन का कोई सुझाव नहीं</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_NoSuggestionsFoundDescription" xml:space="preserve">
+    <value>AI-चालित रिपोर्ट विश्लेषण वर्तमान रिपोर्ट कॉन्फ़िगरेशन और आपके चुने हुए अनुकूलन क्षेत्रों के आधार पर कोई बदलाव नहीं सुझाता है।</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_AIGeneratedContent" xml:space="preserve">
+    <value>इसमें AI-जनित सामग्री है</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_UnnamedControl" xml:space="preserve">
+    <value>(अनाम नियंत्रण)</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_NotProposedRowsFormat" xml:space="preserve">
+    <value>{0} प्रभावित: {1}।</value>
     <comment>AI</comment>
   </data>
 </root>

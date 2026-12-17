@@ -69,8 +69,8 @@
   <data name="Replace.Description" xml:space="preserve">
     <value>Replace(String, SubString2, String3)
 Returnerar en kopia av String1, där SubString2 har ersatts med String3.</value>
-    <comment>Community:Replace(Sträng, Delsträng2, Sträng3)
-Returnerar en kopia av Sträng1 där Delsträng2 har ersatts med Sträng3.</comment>
+    <comment>Community:Replace(String, SubString2, String3)
+Returnerar en kopia av String1 där SubString2 har ersatts med String3.</comment>
   </data>
   <data name="Condition.Caption" xml:space="preserve">
     <value>Tillståndsuttryck</value>
@@ -79,7 +79,7 @@ Returnerar en kopia av Sträng1 där Delsträng2 har ersatts med Sträng3.</comm
   <data name="Len.Description" xml:space="preserve">
     <value>Len(Value)
 Antingen returneras ett antalet tecken i strängen, eller antalet bytes som krävs för att lagra en variabel.</value>
-    <comment>Community:Len(Värde)
+    <comment>Community:Len(Value)
 Returnerar ett heltal som innehåller antingen antalet tecken i en sträng eller det nominella antalet byte som krävs för att lagra en variabel.</comment>
   </data>
   <data name="Plus.Description" xml:space="preserve">
@@ -89,19 +89,19 @@ Returnerar ett heltal som innehåller antingen antalet tecken i en sträng eller
   <data name="AddTimeSpan.Description" xml:space="preserve">
     <value>AddTimeSpan(DateTime, TimeSpan)
 Returnerar summan av de angivna datum-tid värdet och tidsintervallet.</value>
-    <comment>Community:AddTimeSpan(Datum/tid, Tidsintervall)
+    <comment>Community:AddTimeSpan(DateTime, TimeSpan)
 Returnerar ett datum-/tidsvärde som är förskjutet det angivna tidsintervallet från det angivna datum-/tidsvärdet.</comment>
   </data>
   <data name="Rnd.Description" xml:space="preserve">
     <value>Rnd()
 Returnerar ett slumptal som är mindre än 1, men större än eller lika med noll.</value>
-    <comment>Community:SLUMP()
+    <comment>Community:Rnd()
 Returnerar ett slumptal som är mindre än 1 men större än eller lika med noll.</comment>
   </data>
   <data name="AddMilliSeconds.Description" xml:space="preserve">
     <value>AddMilliSeconds(DateTime, MilliSecondsCount)
 Returnerar summan av det angivna datum-tid värdet och antalet millisekunder.</value>
-    <comment>Community:AddMilliSeconds(Datum/tid, Antal millisekunder)
+    <comment>Community:AddMilliSeconds(DateTime, MilliSecondsCount)
 Returnerar ett datum-/tidsvärde som är förskjutet det angivna antalet millisekunder från det angivna datum-/tidsvärdet.</comment>
   </data>
   <data name="GetHour.Description" xml:space="preserve">
@@ -113,7 +113,7 @@ Extraherar timmen ur det angivna datum- och tidsvärdet.</comment>
   <data name="PadLeft.Description" xml:space="preserve">
     <value>PadLeft(String, Length)
 Vänsterjusterar tecknen i den definierade strängen, flyller ut dess vänstra sida med blanksteg upp till den angivna totallängd.</value>
-    <comment>Community:PadLeft(Sträng, Längd)
+    <comment>Community:PadLeft(String, Length)
 Vänsterjusterar tecknen i den angivna strängen och fyller ut dess vänstra sida med blanktecken upp till en angiven total längd.</comment>
   </data>
   <data name="Tanh.Description" xml:space="preserve">
@@ -145,7 +145,7 @@ Returnerar det största heltal som är mindre än eller lika med det angivna num
   <data name="Cosh.Description" xml:space="preserve">
     <value>Cosh(Value)
 Returnerar hyperbolisk cosinus för vinkeln som anges i radianer.</value>
-    <comment>Community:Cosh(Värde)
+    <comment>Community:Cosh(Value)
 Returnerar hyperbolisk cosinus för vinkeln angiven i radianer.</comment>
   </data>
   <data name="Not.Description" xml:space="preserve">
@@ -161,8 +161,8 @@ Returnerar antalet millisekundgränser mellan två datum som inte kan vara null.
   <data name="StartsWith.Description" xml:space="preserve">
     <value>StartsWith (String, StartString)
 Returnerar True om början av String matcher StartString, annars False.</value>
-    <comment>Community:StartsWith(Sträng, Startsträng)
-Returnerar sant om början av Sträng matchar Startsträng; annars returneras falskt.</comment>
+    <comment>Community:StartsWith(String, StartString)
+Returnerar sant om början av String matchar StartString; annars returneras falskt.</comment>
   </data>
   <data name="ToStr.Description" xml:space="preserve">
     <value>ToStr(Värde)
@@ -173,8 +173,8 @@ Returnerar en strängrepresentation av ett objekt.</comment>
   <data name="Substring2param.Description" xml:space="preserve">
     <value>Substring(String, StartPosition)
 Hämtar en delsträng från String. Delsträngen börjar på StartPosition.</value>
-    <comment>Community:Substring(Sträng, Startposition)
-Hämtar en delsträng från Sträng. Delsträngen börjar vid Startposition.</comment>
+    <comment>Community:Substring(String, StartPosition)
+Hämtar en delsträng från String. Delsträngen börjar vid StartPosition.</comment>
   </data>
   <data name="EndsWith.Description" xml:space="preserve">
     <value>EndsWith(String, EndString)
@@ -189,8 +189,7 @@ Returnerar sant om slutet av String matchar EndString; annars returneras falskt.
   <data name="Abs.Description" xml:space="preserve">
     <value>Abs(Value)
 Returnerar det absoluta, positiva värdet av det angivna numeriska uttrycket.</value>
-    <comment>Community:Abs(Värde)
-Returnerar det absoluta, positiva värdet av det angivna numeriska uttrycket.</comment>
+    <comment>Approved</comment>
   </data>
   <data name="functionsTypes.Properties.MathItems" xml:space="preserve">
     <value>Matematik</value>
@@ -199,8 +198,8 @@ Returnerar det absoluta, positiva värdet av det angivna numeriska uttrycket.</c
   <data name="Contains.Description" xml:space="preserve">
     <value>Contains(String, SubString)
 Returnerar True om SubString finns i String, annars  returneras False.</value>
-    <comment>Community:Contains(Sträng, Delsträng)
-Returnerar sant om Delsträng förekommer i Sträng; annars returneras falskt.</comment>
+    <comment>Community:Contains(String, SubString)
+Returnerar sant om SubString förekommer i String; annars returneras falskt.</comment>
   </data>
   <data name="DateDiffHour.Description" xml:space="preserve">
     <value>DateDiffHour(startDate, endDate)
@@ -211,7 +210,7 @@ Returnerar antalet timgränser mellan två datum som inte kan vara null.</commen
   <data name="Sign.Description" xml:space="preserve">
     <value>Sign(Value)
 Returnerar positiv (+1), noll (0) eller negativ (-1) tecken från det givna uttrycket</value>
-    <comment>Community:TECKEN(Värde)
+    <comment>Community:Sign(Value)
 Returnerar det angivna uttryckets tecken: positivt (+1), noll (0) eller negativt (-1).</comment>
   </data>
   <data name="LessOrEqual.Description" xml:space="preserve">
@@ -229,7 +228,7 @@ Fältets datatyp är: {2}</comment>
   <data name="Power.Description" xml:space="preserve">
     <value>Power(Value, Power)
 Returnerar ett angivet tal upphöjt till den angivna exponenten.</value>
-    <comment>Community:UPPHÖJT.TILL(Värde, Exponent)
+    <comment>Community:Power(Value, Power)
 Returnerar ett angivet tal upphöjt till en angiven exponent.</comment>
   </data>
   <data name="Fields.Text" xml:space="preserve">
@@ -251,13 +250,13 @@ Extraherar millisekunderna ur det angivna datum- och tidsvärdet.</comment>
   <data name="Cos.Description" xml:space="preserve">
     <value>Cos(Value)
 Returnerar cosinus för vinkeln som anges i radianer.</value>
-    <comment>Community:Cos(Värde)
+    <comment>Community:Cos(Value)
 Returnerar cosinus för vinkeln angiven i radianer.</comment>
   </data>
   <data name="Min.Description" xml:space="preserve">
     <value>Min(Value1, Value2)
 Returnerar det minsta värdet från de angivna värdena.</value>
-    <comment>Community:MIN(Värde1, Värde2)
+    <comment>Community:Min(Value1, Value2)
 Returnerar det minsta värdet av de angivna värdena.</comment>
   </data>
   <data name="UnboundColumn.Caption" xml:space="preserve">
@@ -273,13 +272,13 @@ Extraherar minuterna ur det angivna datum- och tidsvärdet.</comment>
   <data name="PadRight3Param.Description" xml:space="preserve">
     <value>PadRight(String, Length, Char)
 Höger-justerar tecknen i definierade strängen, fyller ut vänster sida med det angivna tecknet upp till den angivna totallängden.</value>
-    <comment>Community:PadRight(Sträng, Längd, Tecken)
-Högerjusterar tecknen i den angivna strängen och fyller ut dess vänstra sida med angivet Tecken upp till en angiven total längd.</comment>
+    <comment>Community:PadRight(String, Length, Char)
+Högerjusterar tecknen i den angivna strängen och fyller ut dess vänstra sida med angivet Char upp till en angiven total längd.</comment>
   </data>
   <data name="Asin.Description" xml:space="preserve">
     <value>Asin(Value)
 Returnerar arcsinus för ett tal (vinkeln i radianer, vars sinus är det givna flyttalsuttrycket).</value>
-    <comment>Community:Asin(Värde)
+    <comment>Community:Asin(Value)
 Returnerar arcsinus för ett tal (vinkeln i radianer vars sinus är det angivna flyttalsuttrycket).</comment>
   </data>
   <data name="Variables.Text" xml:space="preserve">
@@ -316,12 +315,12 @@ Extraherar veckodagen ur det angivna datum- och tidsvärdet.</comment>
   </data>
   <data name="True.Description" xml:space="preserve">
     <value>Representerar det Boolska True värdet.</value>
-    <comment>Community:Representerar det booleska värdet SANT.</comment>
+    <comment>Community:Representerar det booleska värdet sant.</comment>
   </data>
   <data name="Atn.Description" xml:space="preserve">
     <value>Atn(Value)
 Returnerar arctangent för ett tal (vinkeln i radianer, vars tangent är det givna flyttalsuttrycket).</value>
-    <comment>Community:Atn(Värde)
+    <comment>Community:Atn(Value)
 Returnerar arctangens för ett tal (vinkeln i radianer vars tangens är det angivna flyttalsuttrycket).</comment>
   </data>
   <data name="Like.Description" xml:space="preserve">
@@ -353,7 +352,7 @@ Returnerar antalet sekundgränser mellan två datum som inte kan vara null.</com
   <data name="Tan.Description" xml:space="preserve">
     <value>Tan(Value)
 Returnerar tangent för vinkeln som anges i radianer.</value>
-    <comment>Community:Tan(Värde)
+    <comment>Community:Tan(Value)
 Returnerar tangens för vinkeln som anges i radianer.</comment>
   </data>
   <data name="Operators.Text" xml:space="preserve">
@@ -363,7 +362,7 @@ Returnerar tangens för vinkeln som anges i radianer.</comment>
   <data name="Log2Param.Description" xml:space="preserve">
     <value>Log(Value, Base)
 Returnerar logaritmen av ett angivet nummer i den angivna Base.</value>
-    <comment>Community:Log(Värde, Bas)
+    <comment>Community:Log(Value, Base)
 Returnerar logaritmen med en angiven bas för ett angivet tal.</comment>
   </data>
   <data name="DateDiffMinute.Description" xml:space="preserve">
@@ -379,14 +378,14 @@ Returnerar antalet minutgränser mellan två datum som inte kan vara null.</comm
   <data name="IsNull.Description" xml:space="preserve">
     <value>IsNull(Value)
 Returnerar True om det angivna värdet är Null.</value>
-    <comment>Community:IsNull(Värde)
+    <comment>Community:IsNull(Value)
 Returnerar sant om det angivna värdet är NULL.</comment>
   </data>
   <data name="PadLeft3Param.Description" xml:space="preserve">
     <value>PadLeft(String, Length, Char)
 Vänsterjusterar tecknen i den definierade strängen, fyller ut vänster sida med det angivna tecknet upp till den angivna totallängden.</value>
-    <comment>Community:PadLeft(Sträng, Längd, Tecken)
-Vänsterjusterar tecknen i den angivna strängen och fyller ut dess vänstra sida med angivet Tecken upp till en angiven total längd.</comment>
+    <comment>Community:PadLeft(String, Length, Char)
+Vänsterjusterar tecknen i den angivna strängen och fyller ut dess vänstra sida med angivet Char upp till en angiven total längd.</comment>
   </data>
   <data name="GetMonth.Description" xml:space="preserve">
     <value>GetMonth(DateTime)
@@ -401,7 +400,7 @@ Extraherar månaden ur det angivna datum- och tidsvärdet.</comment>
   <data name="Ascii.Description" xml:space="preserve">
     <value>Ascii(String)
 Returnerar första tecknets ASCII kodvärde i den angivna strängen.</value>
-    <comment>Community:Ascii(Sträng)
+    <comment>Community:Ascii(String)
 Returnerar ASCII-kodvärdet för tecknet längst till vänster i ett teckenuttryck.</comment>
   </data>
   <data name="Today.Description" xml:space="preserve">
@@ -413,13 +412,13 @@ Returnerar dagens datum. Oavsett det faktiska klockslaget returnerar den här fu
   <data name="Reverse.Description" xml:space="preserve">
     <value>Reverse(String)
 Vänder ordningen på tecknen i srängen.</value>
-    <comment>Community:Reverse(Sträng)
+    <comment>Community:Reverse(String)
 Vänder ordningen på elementen i en sträng.</comment>
   </data>
   <data name="BigMul.Description" xml:space="preserve">
     <value>BigMul(Value1, Value2)
 Returnerar ett Int64 som innehåller den fullständiga produkten av två angivna 32-bitars nummer.</value>
-    <comment>Community:BigMul(Värde1, Värde2)
+    <comment>Community:BigMul(Value1, Value2)
 Returnerar ett 64-bitars heltal som innehåller den fullständiga produkten av två angivna 32-bitars tal.</comment>
   </data>
   <data name="Minus.Description" xml:space="preserve">
@@ -451,19 +450,19 @@ Anger ett intervall att testa. Returnerar sant om ett värde är större än ell
   <data name="Exp.Description" xml:space="preserve">
     <value>Exp(Value)
 Returnerar exponentiella värdet av flyttalsuttrycket.</value>
-    <comment>Community:Exp(Värde)
+    <comment>Community:Exp(Value)
 Returnerar exponentialvärdet för det angivna flyttalsuttrycket.</comment>
   </data>
   <data name="Round2Param.Description" xml:space="preserve">
     <value>Round(Value, Precision)
 Avrundar det givna värdet till närmaste heltal eller till ett angivet antal decimaler.</value>
-    <comment>Community:AVRUNDA(Värde, Precision)
+    <comment>Community:Round(Value, Precision)
 Avrundar det angivna värdet till närmaste heltal eller till ett angivet antal decimaler.</comment>
   </data>
   <data name="Ceiling.Description" xml:space="preserve">
     <value>Ceiling(Value)
 Returnerar det minsta heltalet som är större än eller lika med den givna numeriskt uttrycket.</value>
-    <comment>Community:Ceiling(Värde)
+    <comment>Community:Ceiling(Value)
 Returnerar det minsta heltal som är större än eller lika med det angivna numeriska uttrycket.</comment>
   </data>
   <data name="CurrentRowIndex.Description" xml:space="preserve">
@@ -473,19 +472,19 @@ Returnerar det minsta heltal som är större än eller lika med det angivna nume
   <data name="Round.Description" xml:space="preserve">
     <value>Round(Value)
 Avrundar det givna värdet till närmaste heltal.</value>
-    <comment>Community:AVRUNDA(Värde)
+    <comment>Community:Round(Value)
 Avrundar det angivna värdet till närmaste heltal.</comment>
   </data>
   <data name="CharIndex3Param.Description" xml:space="preserve">
     <value>CharIndex(String1, String2, StartLocation)
 Returnerar startpositionen för Sträng1 inom String2, med början från StartLocation teckenpositionen till slutet av en sträng.</value>
-    <comment>Community:CharIndex(Sträng1, Sträng2, Startposition)
-Returnerar startpositionen för Sträng1 i Sträng2, med sökning från teckenpositionen Startposition till slutet av en sträng.</comment>
+    <comment>Community:CharIndex(String1, String2, StartLocation)
+Returnerar startpositionen för String1 i String2, med sökning från teckenpositionen StartLocation till slutet av en sträng.</comment>
   </data>
   <data name="AddMinutes.Description" xml:space="preserve">
     <value>AddMinutes(DateTime, MinutesCount)
 Returnerar summan av det angivna datum-tid värdet och antalet minuter.</value>
-    <comment>Community:AddMinutes(Datum/tid, Antal minuter)
+    <comment>Community:AddMinutes(DateTime, MinutesCount)
 Returnerar ett datum-/tidsvärde som är förskjutet det angivna antalet minuter från det angivna datum-/tidsvärdet.</comment>
   </data>
   <data name="GetDate.Description" xml:space="preserve">
@@ -501,7 +500,7 @@ Extraherar datumet ur det angivna datum- och tidsvärdet.</comment>
   <data name="AddYears.Description" xml:space="preserve">
     <value>AddYears(DateTime, YearsCount)
 Returnerar summan av det angivna datum-tid värdet och antalet år.</value>
-    <comment>Community:AddYears(Datum/tid, Antal år)
+    <comment>Community:AddYears(DateTime, YearsCount)
 Returnerar ett datum-/tidsvärde som är förskjutet det angivna antalet år från det angivna datum-/tidsvärdet.</comment>
   </data>
   <data name="BitwiseXor.Description" xml:space="preserve">
@@ -519,13 +518,13 @@ Returnerar ett datum-/tidsvärde som är förskjutet det angivna antalet år fr�
   <data name="Trim.Description" xml:space="preserve">
     <value>Trim(String)
 Tar bort alla inledande och avslutande blanksteg från String.</value>
-    <comment>Community:Trim(Sträng)
-Rensar Sträng från alla inledande och avslutande BLANKSTEG.</comment>
+    <comment>Community:Trim(String)
+Rensar String från alla inledande och avslutande BLANKSTEG.</comment>
   </data>
   <data name="Concat.Description" xml:space="preserve">
     <value>Concat(String1, ... , StringN)
 Returnerar en sammanslagning av de angivna strängarna.</value>
-    <comment>Community:Concat(Sträng1, ... , SträngN)
+    <comment>Community:Concat(String1, ... , StringN)
 Returnerar ett strängvärde som innehåller sammanfogningen av den aktuella strängen med eventuella ytterligare strängar.</comment>
   </data>
   <data name="DateDiffTick.Description" xml:space="preserve">
@@ -537,7 +536,7 @@ Returnerar antalet tickgränser mellan två datum som inte kan vara null.</comme
   <data name="Acos.Description" xml:space="preserve">
     <value>Acos(Value)
 Returnerar arccosinus för ett tal (vinkeln i radianer, vars cosinus är det givna flyttalsuttrycket).</value>
-    <comment>Community:Acos(Värde)
+    <comment>Community:Acos(Value)
 Returnerar arccosinus för ett tal (vinkeln i radianer vars cosinus är det angivna flyttalsuttrycket).</comment>
   </data>
   <data name="GetYear.Description" xml:space="preserve">
@@ -557,7 +556,7 @@ Extraherar året ur det angivna datum- och tidsvärdet.</comment>
   <data name="Max.Description" xml:space="preserve">
     <value>Max(Value1, Value2)
 Returnerar det största värdet från de angivna värdena.</value>
-    <comment>Community:MAX(Värde1, Värde2)
+    <comment>Community:Max(Value1, Value2)
 Returnerar det största värdet av de angivna värdena.</comment>
   </data>
   <data name="Equal.Description" xml:space="preserve">
@@ -567,13 +566,13 @@ Returnerar det största värdet av de angivna värdena.</comment>
   <data name="PadRight.Description" xml:space="preserve">
     <value>PadRight(String, Length)
 Högerjusterar tecknen i den definierade strängen, fyller ut dess vänstra sida med blanksteg upp till den anginva totallängd.</value>
-    <comment>Community:PadRight(Sträng, Längd)
+    <comment>Community:PadRight(String, Length)
 Högerjusterar tecknen i den angivna strängen och fyller ut dess vänstra sida med blanktecken upp till en angiven total längd.</comment>
   </data>
   <data name="Atn2.Description" xml:space="preserve">
     <value>Atn2(Value1, Value2)
 Returnerar vinkeln vars tangent är kvoten av två angivna tal, i radianer.</value>
-    <comment>Community:Atn2(Värde1, Värde2)
+    <comment>Community:Atn2(Value1, Value2)
 Returnerar vinkeln i radianer vars tangens är kvoten av två angivna tal.</comment>
   </data>
   <data name="Constants.Text" xml:space="preserve">
@@ -583,31 +582,31 @@ Returnerar vinkeln i radianer vars tangens är kvoten av två angivna tal.</comm
   <data name="IsNullOrEmpty.Description" xml:space="preserve">
     <value>IsNullOrEmpty(String)
 Returnerar True om specificerade strängen är NULL eller tom, annars False.</value>
-    <comment>Community:IsNullOrEmpty(Sträng)
+    <comment>Community:IsNullOrEmpty(String)
 Returnerar sant om det angivna strängobjektet är NULL eller en tom sträng; annars returneras falskt.</comment>
   </data>
   <data name="Sin.Description" xml:space="preserve">
     <value>Sin(Value)
 Returnerar sinus för vinkeln, som definieras i radianer.</value>
-    <comment>Community:SIN(Värde)
+    <comment>Community:Sin(Value)
 Returnerar sinus för vinkeln, angiven i radianer.</comment>
   </data>
   <data name="Lower.Description" xml:space="preserve">
     <value>Lower(String)
 Returnerar String i gemener.</value>
-    <comment>Community:Lower(Sträng)
+    <comment>Community:Lower(String)
 Returnerar strängen med gemener.</comment>
   </data>
   <data name="AddHours.Description" xml:space="preserve">
     <value>AddHours(DateTime, HoursCount)
 Returnerar summan av det angivna datum-tid värdet och antalet timmar.</value>
-    <comment>Community:AddHours(Datum/tid, Antal timmar)
+    <comment>Community:AddHours(DateTime, HoursCount)
 Returnerar ett datum-/tidsvärde som är förskjutet det angivna antalet timmar från det angivna datum-/tidsvärdet.</comment>
   </data>
   <data name="Log10.Description" xml:space="preserve">
     <value>Log10(Value)
 Returnerar 10-logaritmen av ett angivet nummer.</value>
-    <comment>Community:Log10(Värde)
+    <comment>Community:Log10(Value)
 Returnerar logaritmen med basen 10 för ett angivet tal.</comment>
   </data>
   <data name="functionsTypes.Properties.StringItems" xml:space="preserve">
@@ -617,13 +616,13 @@ Returnerar logaritmen med basen 10 för ett angivet tal.</comment>
   <data name="Sqr.Description" xml:space="preserve">
     <value>Sqr(Value)
 Returnerar kvadratroten av ett givet tal.</value>
-    <comment>Community:ROT(Värde)
+    <comment>Community:Sqr(Value)
 Returnerar kvadratroten ur ett angivet tal.</comment>
   </data>
   <data name="Log.Description" xml:space="preserve">
     <value>Log(Value)
 Returnerar den naturliga logaritmen av ett angivet nummer.</value>
-    <comment>Community:Log(Värde)
+    <comment>Community:Log(Value)
 Returnerar den naturliga logaritmen för ett angivet tal.</comment>
   </data>
   <data name="functionsTypes.Properties.DateTimeItems" xml:space="preserve">
@@ -645,7 +644,7 @@ Returnerar antalet årsgränser mellan två datum som inte kan vara null.</comme
   <data name="Sinh.Description" xml:space="preserve">
     <value>Sinh(Value)
 Returnerar hyperbolisk sinus för vinkeln som anges i radianer</value>
-    <comment>Community:SINH(Värde)
+    <comment>Community:Sinh(Value)
 Returnerar hyperbolisk sinus för vinkeln, angiven i radianer.</comment>
   </data>
   <data name="RowCount.Description" xml:space="preserve">
@@ -655,14 +654,14 @@ Returnerar hyperbolisk sinus för vinkeln, angiven i radianer.</comment>
   <data name="AddSeconds.Description" xml:space="preserve">
     <value>AddSeconds(DateTime, SecondsCount)
 Returnerar summan av det angivna datum-tid värdet och antalet sekunder.</value>
-    <comment>Community:AddSeconds(Datum/tid, Antal sekunder)
+    <comment>Community:AddSeconds(DateTime, SecondsCount)
 Returnerar ett datum-/tidsvärde som är förskjutet det angivna antalet sekunder från det angivna datum-/tidsvärdet.</comment>
   </data>
   <data name="CharIndex.Description" xml:space="preserve">
     <value>CharIndex(String1, String2)
 Returnerar startpositionen för Sträng1 inom String2, med början från position 0 till slutet av en sträng.</value>
-    <comment>Community:CharIndex(Sträng1, Sträng2)
-Returnerar startpositionen för Sträng1 i Sträng2, med sökning från teckenposition noll till slutet av en sträng.</comment>
+    <comment>Community:CharIndex(String1, String2)
+Returnerar startpositionen för String1 i String2, med sökning från teckenposition noll till slutet av en sträng.</comment>
   </data>
   <data name="In.Description" xml:space="preserve">
     <value>In (,,,)
@@ -689,7 +688,7 @@ Returnerar systemets aktuella datum och tid, uttryckta i koordinerad universell 
   <data name="Char.Description" xml:space="preserve">
     <value>Char(Number)
 Konverterar en integer ASCIICode till ett tecken.</value>
-    <comment>Community:Char(Tal)
+    <comment>Community:Char(Number)
 Omvandlar en ASCII-kod i heltalsform till ett tecken.</comment>
   </data>
   <data name="Functions.Text" xml:space="preserve">
@@ -705,31 +704,31 @@ Infogar String2 i String1 på den position som anges av StartPosition</comment>
   <data name="AddDays.Description" xml:space="preserve">
     <value>AddDays(DateTime, DaysCount)
 Returnerar summan av det angivna datum-tid värdet och antalet dagar.</value>
-    <comment>Community:AddDays(Datum/tid, Antal dagar)
+    <comment>Community:AddDays(DateTime, DaysCount)
 Returnerar ett datum-/tidsvärde som är förskjutet det angivna antalet dagar från det angivna datum-/tidsvärdet.</comment>
   </data>
   <data name="Substring3param.Description" xml:space="preserve">
     <value>Substring(String, StartPosition, Length)
 Hämtar en delsträng från String. Delsträngen börjar på StartPosition och har angiven Length.</value>
-    <comment>Community:Substring(Sträng, Startposition, Längd)
-Hämtar en delsträng från Sträng. Delsträngen börjar vid Startposition och har den angivna längden Längd.</comment>
+    <comment>Community:Substring(String, StartPosition, Length)
+Hämtar en delsträng från String. Delsträngen börjar vid StartPosition och har den angivna längden Length.</comment>
   </data>
   <data name="AddTicks.Description" xml:space="preserve">
     <value>AddTicks(DateTime, TicksCount)
 Returnerar summan av det angivna datum-tid värdet och antalet ticks.</value>
-    <comment>Community:AddTicks(Datum/tid, Antal tick)
+    <comment>Community:AddTicks(DateTime, TicksCount)
 Returnerar ett datum-/tidsvärde som är förskjutet det angivna antalet tick från det angivna datum-/tidsvärdet.</comment>
   </data>
   <data name="AddMonths.Description" xml:space="preserve">
     <value>AddMonths(DateTime, MonthsCount)
 Returnerar summan av det angivna datum-tid värdet och antalet månader.</value>
-    <comment>Community:AddMonths(Datum/tid, Antal månader)
+    <comment>Community:AddMonths(DateTime, MonthsCount)
 Returnerar ett datum-/tidsvärde som är förskjutet det angivna antalet månader från det angivna datum-/tidsvärdet.</comment>
   </data>
   <data name="AvgAggregate.Description" xml:space="preserve">
     <value>Avg(Value)
 Returnerar medelvärdet av värdena i samlingen.</value>
-    <comment>Community:Avg(Värde)
+    <comment>Community:Avg(Value)
 Beräknar medelvärdet av värdena i samlingen.</comment>
   </data>
   <data name="buttonOK.Text" xml:space="preserve">
@@ -757,20 +756,18 @@ Avgör om objektet finns i samlingen.</value>
   <data name="IsThisMonth.Description" xml:space="preserve">
     <value>IsThisMonth(DateTime)
 Returnerar sant om det angivna datumet infaller under den aktuella månaden.</value>
-    <comment>Community:IsThisMonth(datum/tid)
-Returnerar sant om det angivna datumet infaller under den aktuella månaden.</comment>
+    <comment>Approved</comment>
   </data>
   <data name="IsThisWeek.Description" xml:space="preserve">
     <value>IsThisWeek(DateTime)
 Returnerar sant om det angivna datumet infaller under innevarande vecka.</value>
-    <comment>Community:IsThisWeek(datum/tid)
+    <comment>Community:IsThisWeek(DateTime)
 Returnerar sant om det angivna datumet infaller under den aktuella veckan.</comment>
   </data>
   <data name="IsThisYear.Description" xml:space="preserve">
     <value>IsThisYear(DateTime)
 Returnerar sant om det angivna datumet infaller under det aktuella året.</value>
-    <comment>Community:IsThisYear(datum/tid)
-Returnerar sant om det angivna datumet infaller under det aktuella året.</comment>
+    <comment>Approved</comment>
   </data>
   <data name="LocalDateTimeDayAfterTomorrow.Description" xml:space="preserve">
     <value>LocalDateTimeDayAfterTomorrow()
@@ -853,13 +850,13 @@ Returnerar ett datum- och tidsvärde som motsvarar gårdagen.</comment>
   <data name="MaxAggregate.Description" xml:space="preserve">
     <value>Max(Value)
 Returnerar det högsta uttryck värdet i en samling.</value>
-    <comment>Community:MAX(Värde)
+    <comment>Community:Max(Value)
 Returnerar det största uttrycksvärdet i en samling.</comment>
   </data>
   <data name="MinAggregate.Description" xml:space="preserve">
     <value>Min(Value)
 Returnerar minsta uttryck för en samling.</value>
-    <comment>Community:MIN(Värde)
+    <comment>Community:Min(Value)
 Returnerar det minsta uttrycksvärdet i en samling.</comment>
   </data>
   <data name="SingleAggregate.Description" xml:space="preserve">
@@ -871,20 +868,20 @@ Returnerar ett enda objekt från samlingen.</comment>
   <data name="SumAggregate.Description" xml:space="preserve">
     <value>Sum(Value)
 Returnerar summan av alla uttryck som i samlingen.</value>
-    <comment>Community:SUMMA(Värde)
+    <comment>Community:Sum(Value)
 Returnerar summan av alla uttrycksvärden i samlingen.</comment>
   </data>
   <data name="ToDecimal.Description" xml:space="preserve">
     <value>ToDecimal(Value)
 Konverterar värde till en motsvarande decimaltal.</value>
-    <comment>Community:ToDecimal(Värde)
-Konverterar Värde till ett motsvarande decimaltal.</comment>
+    <comment>Community:ToDecimal(Value)
+Konverterar Value till ett motsvarande decimaltal.</comment>
   </data>
   <data name="ToDouble.Description" xml:space="preserve">
     <value>ToDouble(Value)
 Konverterar värde till en motsvarande 64-bitars dubbel precision flyttal.</value>
-    <comment>Community:ToDouble(Värde)
-Konverterar Värde till ett motsvarande 64-bitars flyttal med dubbel precision.</comment>
+    <comment>Community:ToDouble(Value)
+Konverterar Value till ett motsvarande 64-bitars flyttal med dubbel precision.</comment>
   </data>
   <data name="ToFloat.Description" xml:space="preserve">
     <value>ToFloat(Value)
@@ -895,14 +892,14 @@ Konverterar Value till ett motsvarande 32-bitars flyttal med enkel precision.</c
   <data name="ToInt.Description" xml:space="preserve">
     <value>ToInt(Value)
 Konverterar värde till en motsvarande 32-bitars heltal.</value>
-    <comment>Community:ToInt(Värde)
-Konverterar Värde till ett motsvarande 32-bitars heltal med tecken.</comment>
+    <comment>Community:ToInt(Value)
+Konverterar Value till ett motsvarande 32-bitars heltal med tecken.</comment>
   </data>
   <data name="ToLong.Description" xml:space="preserve">
     <value>ToLong(Value)
 Konverterar värde till en motsvarande 64-bitars heltal.</value>
-    <comment>Community:ToLong(Värde)
-Konverterar Värde till ett motsvarande 64-bitars heltal med tecken.</comment>
+    <comment>Community:ToLong(Value)
+Konverterar Value till ett motsvarande 64-bitars heltal med tecken.</comment>
   </data>
   <data name="$this.Text" xml:space="preserve">
     <value>Uttrycksredigeraren</value>
@@ -919,17 +916,17 @@ Konverterar Värde till ett motsvarande 64-bitars heltal med tecken.</comment>
   <data name="Remove2Param.Description" xml:space="preserve">
     <value>Ta bort (sträng, StartPosition)
 Tar bort alla tecken från denna instans, början på en angiven position.</value>
-    <comment>Community:Remove(Sträng, Startposition)
+    <comment>Community:Remove(String, StartPosition)
 Tar bort alla tecken från den här instansen med början vid en angiven position.</comment>
   </data>
   <data name="Remove3Param.Description" xml:space="preserve">
     <value>Ta bort (sträng, StartPosition, längd)
 Tar bort ett angivet antal tecken från denna instans, början på en angiven position.</value>
-    <comment>Community:Remove(Sträng, Startposition, Längd)
+    <comment>Community:Remove(String, StartPosition, Length)
 Tar bort ett angivet antal tecken från den här instansen med början vid en angiven position.</comment>
   </data>
   <data name="ConvertToTimeZone.Description" xml:space="preserve">
-    <value>ConvertToTimeZone(Datum/tid med tidsförskjutning, Sträng)
+    <value>ConvertToTimeZone(DateTimeOffset, String)
 Omvandlar ett datum-/tidsvärde med tidsförskjutning till motsvarande värde i den angivna tidszonen.</value>
     <comment>AI</comment>
   </data>
@@ -954,17 +951,17 @@ Returnerar ett datum-/tidsvärde som skapats av de angivna värdena Year, Month,
     <comment>AI</comment>
   </data>
   <data name="DateTimeFromParts7.Description" xml:space="preserve">
-    <value>DateTimeFromParts(År, Månad, Dag, Timme, Minut, Sekund, Millisekund)
+    <value>DateTimeFromParts(Year, Month, Day, Hour, Minute, Second, Millisecond)
 Returnerar ett datum-/tidsvärde som skapats av angivet år, angiven månad, angiven dag, angiven timme, angiven minut, angiven sekund och angiven millisekund.</value>
     <comment>AI</comment>
   </data>
   <data name="DateTimeOffsetFromParts8.Description" xml:space="preserve">
-    <value>DateTimeOffsetFromParts(År, Månad, Dag, Timme, Minut, Sekund, Millisekund, Tidsförskjutning)
+    <value>DateTimeOffsetFromParts(Year, Month, Day, Hour, Minute, Second, Millisecond, Offset)
 Returnerar ett datum-/tidsvärde med tidsförskjutning som skapats av angivet år, angiven månad, angiven dag, angiven timme, angiven minut, angiven sekund, angiven millisekund och angiven tidsförskjutning.</value>
     <comment>AI</comment>
   </data>
   <data name="DateTimeOffsetFromParts7.Description" xml:space="preserve">
-    <value>DateTimeOffsetFromParts(År, Månad, Dag, Timme, Minut, Sekund, Tidsförskjutning)
+    <value>DateTimeOffsetFromParts(Year, Month, Day, Hour, Minute, Second, Offset)
 Returnerar ett datum-/tidsvärde med tidsförskjutning som skapats av angivet år, angiven månad, angiven dag, angiven timme, angiven minut, angiven sekund och angiven tidsförskjutning.</value>
     <comment>AI</comment>
   </data>
@@ -1008,92 +1005,92 @@ Returnerar True om den angivna tiden ligger i intervallet mellan argumenten From
     <comment>AI</comment>
   </data>
   <data name="IsApril.Description" xml:space="preserve">
-    <value>IsApril(datum/tid)
+    <value>IsApril(DateTime)
 Returnerar sant om det angivna datumet infaller i april.</value>
     <comment>AI</comment>
   </data>
   <data name="IsAugust.Description" xml:space="preserve">
-    <value>IsAugust(datum/tid)
+    <value>IsAugust(DateTime)
 Returnerar sant om det angivna datumet infaller i augusti.</value>
     <comment>AI</comment>
   </data>
   <data name="IsDecember.Description" xml:space="preserve">
-    <value>IsDecember(datum/tid)
+    <value>IsDecember(DateTime)
 Returnerar sant om det angivna datumet infaller i december.</value>
     <comment>AI</comment>
   </data>
   <data name="IsFebruary.Description" xml:space="preserve">
-    <value>IsFebruary(datum/tid)
+    <value>IsFebruary(DateTime)
 Returnerar sant om det angivna datumet infaller i februari.</value>
     <comment>AI</comment>
   </data>
   <data name="IsJanuary.Description" xml:space="preserve">
-    <value>IsJanuary(datum/tid)
+    <value>IsJanuary(DateTime)
 Returnerar sant om det angivna datumet infaller i januari.</value>
     <comment>AI</comment>
   </data>
   <data name="IsJuly.Description" xml:space="preserve">
-    <value>IsJuly(datum/tid)
+    <value>IsJuly(DateTime)
 Returnerar sant om det angivna datumet infaller i juli.</value>
     <comment>AI</comment>
   </data>
   <data name="IsJune.Description" xml:space="preserve">
-    <value>IsJune(datum/tid)
+    <value>IsJune(DateTime)
 Returnerar sant om det angivna datumet infaller i juni.</value>
     <comment>AI</comment>
   </data>
   <data name="IsLastMonth.Description" xml:space="preserve">
-    <value>IsLastMonth(datum/tid)
+    <value>IsLastMonth(DateTime)
 Returnerar sant om det angivna datumet infaller under föregående månad.</value>
     <comment>AI</comment>
   </data>
   <data name="IsLastYear.Description" xml:space="preserve">
-    <value>IsLastYear(datum/tid)
+    <value>IsLastYear(DateTime)
 Returnerar sant om det angivna datumet infaller under föregående år.</value>
     <comment>AI</comment>
   </data>
   <data name="IsMarch.Description" xml:space="preserve">
-    <value>IsMarch(datum/tid)
+    <value>IsMarch(DateTime)
 Returnerar sant om det angivna datumet infaller i mars.</value>
     <comment>AI</comment>
   </data>
   <data name="IsMay.Description" xml:space="preserve">
-    <value>IsMay(datum/tid)
+    <value>IsMay(DateTime)
 Returnerar sant om det angivna datumet infaller i maj.</value>
     <comment>AI</comment>
   </data>
   <data name="IsNextMonth.Description" xml:space="preserve">
-    <value>IsNextMonth(datum/tid)
+    <value>IsNextMonth(DateTime)
 Returnerar sant om det angivna datumet infaller under nästa månad.</value>
     <comment>AI</comment>
   </data>
   <data name="IsNextYear.Description" xml:space="preserve">
-    <value>IsNextYear(datum/tid)
+    <value>IsNextYear(DateTime)
 Returnerar sant om det angivna datumet infaller under nästa år.</value>
     <comment>AI</comment>
   </data>
   <data name="IsNovember.Description" xml:space="preserve">
-    <value>IsNovember(datum/tid)
+    <value>IsNovember(DateTime)
 Returnerar sant om det angivna datumet infaller i november.</value>
     <comment>AI</comment>
   </data>
   <data name="IsOctober.Description" xml:space="preserve">
-    <value>IsOctober(datum/tid)
+    <value>IsOctober(DateTime)
 Returnerar sant om det angivna datumet infaller i oktober.</value>
     <comment>AI</comment>
   </data>
   <data name="IsSameDay.Description" xml:space="preserve">
-    <value>IsSameDay(datum/tid, datum/tid)
+    <value>IsSameDay(DateTime, DateTime)
 Returnerar sant om de angivna datum- och tidsvärdena infaller under samma dag.</value>
     <comment>AI</comment>
   </data>
   <data name="IsSeptember.Description" xml:space="preserve">
-    <value>IsSeptember(datum/tid)
+    <value>IsSeptember(DateTime)
 Returnerar sant om det angivna datumet infaller i september.</value>
     <comment>AI</comment>
   </data>
   <data name="IsYearToDate.Description" xml:space="preserve">
-    <value>IsYearToDate(datum/tid)
+    <value>IsYearToDate(DateTime)
 Returnerar sant om det angivna datumet infaller under perioden hittills i år (från det aktuella årets första dag fram till dagens datum).</value>
     <comment>AI</comment>
   </data>
@@ -1213,23 +1210,23 @@ Returnerar ett datum- och tidsvärde som motsvarar dagen för ett år sedan.</va
     <comment>AI</comment>
   </data>
   <data name="OutOfTimeRange.Description" xml:space="preserve">
-    <value>OutOfTimeRange(Tid, Fråntid, Tilltid)
-Returnerar sant om den angivna tiden ligger utanför intervallet mellan argumenten Fråntid och Tilltid, även när intervallet sträcker sig över midnatt.</value>
+    <value>OutOfTimeRange(Time, FromTime, ToTime)
+Returnerar sant om den angivna tiden ligger utanför intervallet mellan argumenten FromTime och ToTime, även när intervallet sträcker sig över midnatt.</value>
     <comment>AI</comment>
   </data>
   <data name="SwitchOffset.Description" xml:space="preserve">
-    <value>SwitchOffset(Datum/tid med tidszonsförskjutning, Förskjutning)
+    <value>SwitchOffset(DateTimeOffset, Offset)
 Returnerar ett datum-/tidsvärde med tidszonsförskjutning som ändrats från den lagrade tidszonsförskjutningen till en angiven ny tidszonsförskjutning.</value>
     <comment>AI</comment>
   </data>
   <data name="ToDateTime.Description" xml:space="preserve">
-    <value>ToDateTime(Värde)
-Konverterar Värde till ett motsvarande värde för datum och tid.</value>
+    <value>ToDateTime(Value)
+Konverterar Value till ett motsvarande värde för datum och tid.</value>
     <comment>AI</comment>
   </data>
   <data name="ToDateTimeOffset.Description" xml:space="preserve">
-    <value>ToDateTimeOffset(Värde, Tidsförskjutning)
-Konvertera ett värde för datum och tid till ett värde för datum och tid med tidsförskjutning. Ange ursprungligt datum och klockslag som Värde. Ange Tidsförskjutning som ett heltal (i minuter) eller en sträng (till exempel '+04:00'). Använd SwitchOffset() eller ConvertToTimeZone() för att bevara tidpunkten när tidsförskjutningen eller tidszonen ändras.</value>
+    <value>ToDateTimeOffset(Value, Offset)
+Konvertera ett värde för datum och tid till ett värde för datum och tid med tidsförskjutning. Ange ursprungligt datum och klockslag som Value. Ange Offset som ett heltal (i minuter) eller en sträng (till exempel '+04:00'). Använd SwitchOffset() eller ConvertToTimeZone() för att bevara tidpunkten när tidsförskjutningen eller tidszonen ändras.</value>
     <comment>AI</comment>
   </data>
 </root>

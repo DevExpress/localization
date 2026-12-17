@@ -110,10 +110,6 @@
     <value>updatingReadOnlyDataStore.AutoCreateOption {0} olan</value>
     <comment>Community:updatingReadOnlyDataStore.AutoCreateOption değeri {0}</comment>
   </data>
-  <data name="CannotAccessCollectionCollectionSourceIsBeingIntialized" xml:space="preserve">
-    <value>toplama kaynak şimdi başlatılır çünkü koleksiyon özelliğine erişemiyor. OnActivated yöntemi bir ViewController koleksiyonu özelliğinde erişmeye çalıştığınızda bu hata, oluşabilir. Bu hatanın oluşmaması için ne zaman toplama kaynak zaten başlatılmış olan daha sonraki bir zamanda koleksiyon özelliğine erişmek gereklidir. CollectionChanged olayını işlemek için bunu yapmak için en iyi yoldur. Bu sınıflar ve yöntemler hakkında daha fazla bilgi için ürün belgelerine bakın. Bu yardımcı olmazsa, lütfen https://supportcenter.devexpress.com/ de destek ekibimize ulaşın</value>
-    <comment>Community:Koleksiyon Kaynağı şu anda başlatılmakta olduğundan Collection özelliğine erişemezsiniz. Bu hata, örneğin bir ViewController'ın OnActivated yönteminde Collection özelliğine erişmeye çalıştığınızda oluşabilir. Bu hatayı önlemek için Collection özelliğine daha sonra, Koleksiyon Kaynağı başlatıldığında erişmeniz gerekir. Bunu yapmanın en iyi yolu CollectionChanged olayını işlemektir. Bu sınıflar ve yöntemler hakkında daha ayrıntılı bilgi için lütfen ürün belgelerine başvurun. Bu işlem sorunu çözmezse lütfen https://supportcenter.devexpress.com/ adresinden Destek Ekibimizle iletişime geçin.</comment>
-  </data>
   <data name="CannotAddCollectionProperty" xml:space="preserve">
     <value>' {0}' Koleksiyon ekleyemezsiniz</value>
     <comment>Community:'{0}' koleksiyonu eklenemiyor</comment>
@@ -178,7 +174,7 @@ ASP.NET uygulamalarında bu klasörler WebApplication'dan türetilmiş sınıfı
   </data>
   <data name="CannotReadDictionaryFromResource" xml:space="preserve">
     <value>Kaynak ' {0}' ' {1}' derleme sözlüğü okunamıyor</value>
-    <comment>Community:'{0}' derlemesinin '{1}' kaynağından sözlük okunamıyor</comment>
+    <comment>Community:'{1}' derlemesinin '{0}' kaynağından sözlük okunamıyor</comment>
   </data>
   <data name="CannotSetEditValueAvailableValues" xml:space="preserve">
     <value>EditValue ' {0}' metin, kullanılabilir değerler: \r\n ' {1} tarafından ayarlanamaz</value>
@@ -307,10 +303,6 @@ ASP.NET uygulamalarında bu klasörler WebApplication'dan türetilmiş sınıfı
   <data name="NameAndValueCollectionsShouldHaveEqualLengths" xml:space="preserve">
     <value>Adları ve değerleri koleksiyonlarını eşit uzunlukta olması</value>
     <comment>Community:Ad ve değer koleksiyonları eşit uzunlukta olmalıdır</comment>
-  </data>
-  <data name="NodeContainsDuplicatedChildNodes" xml:space="preserve">
-    <value>İki alt düğümleri Düğüm1 anahtar özniteliği. \r\n değer '{1}' '{0}' düğüm içeriyor: '{2}' \r\n Düğüm2: '{3}'</value>
-    <comment>Community:'{0}' düğümü, anahtar özniteliğinde '{1}' değeri bulunan iki alt düğüm içeriyor. \r\n  Düğüm1: '{2}'\r\n  Düğüm2: '{3}'</comment>
   </data>
   <data name="NodeWasNotFound" xml:space="preserve">
     <value>' {0}' Düğümü bulunamadı</value>
@@ -546,6 +538,34 @@ ASP.NET uygulamalarında bu klasörler WebApplication'dan türetilmiş sınıfı
   </data>
   <data name="PassedObjectBelongsToAnotherObjectSpace" xml:space="preserve">
     <value>İletilen nesne başka bir ObjectSpace'e ait. Bu hata, nesneleriniz üzerinde ait olmadıkları bir ObjectSpace aracılığıyla işlem yaptığınızda oluşabilir. Örneğin, XafApplication.CreateDetailView metodunu kullanırken, bu metoda parametre olarak verilen ObjectSpace'ten farklı bir ObjectSpace'ten alınmış bir nesne ilettiğinizde bu hatayla karşılaşabilirsiniz. Bu hatayı düzeltmek için işlem yaptığınız tüm nesnelerin tek bir ObjectSpace'e ait olduğundan emin olmalısınız.\r\nÇoğu durumda, bu hatayı önlemek için iletilen nesneyi hedef ObjectSpace içinde almak üzere ObjectSpace.GetObject/GetObjectByKey metotlarını çağırmak yeterlidir.\r\nBu çözüm işe yaramazsa lütfen https://supportcenter.devexpress.com/ adresinden Destek Ekibimizle iletişime geçin</value>
+    <comment>AI</comment>
+  </data>
+  <data name="CannotFindTheMemberWithinTheClass" xml:space="preserve">
+    <value>'{1}' sınıfında '{0}' üyesi bulunamıyor</value>
+    <comment>AI</comment>
+  </data>
+  <data name="SharedPartIncorrectRegistration" xml:space="preserve">
+    <value>'{0}' arabirimi, Paylaşılan Parça olarak kaydedilmiş. Kendisinden türeyen en az bir arabirim varlık olarak kaydedilmiş olmalıdır.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="TenantNotFound" xml:space="preserve">
+    <value>'{0}' kiracısı mevcut değil.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="ValidationCannotFindTheAssociatedMemberInTargetClassForCollectionProperty" xml:space="preserve">
+    <value>{1} sınıfının {0} koleksiyon özelliğinin, {2} hedef nesne sınıfında ilişkili bir üyesi yok</value>
+    <comment>AI</comment>
+  </data>
+  <data name="InfiniteRecursionDetectedInGenerateColumns" xml:space="preserve">
+    <value>'{0}' sınıfının Liste Görünümü için sütunlar oluşturulurken sonsuz özyineleme algılandı. İç içe yerleştirme sayısı, MaxRecursionDepth özelliği kullanılarak belirtilen {1} sınırını aşıyor. Lütfen veri modeli yapısını kontrol edin.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="InvalidStreamDataException" xml:space="preserve">
+    <value>Önbellek yükleme hatası. Daha fazla bilgi için yöneticinize başvurun.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="CustomPersistentPropertiesAreNotSupported" xml:space="preserve">
+    <value>Özel kalıcı özellikler (Uygulama Modelinde veya doğrudan TypesInfo sisteminde tanımlanan), '{0}' türü için desteklenmiyor.</value>
     <comment>AI</comment>
   </data>
 </root>

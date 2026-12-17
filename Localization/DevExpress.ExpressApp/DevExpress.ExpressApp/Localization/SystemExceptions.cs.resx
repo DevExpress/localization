@@ -169,10 +169,6 @@
     <value>UpdatingReadOnlyDataStore.AutoCreateOption je {0}</value>
     <comment>Community:Hodnota updatingReadOnlyDataStore.AutoCreateOption je {0}</comment>
   </data>
-  <data name="CannotAccessCollectionCollectionSourceIsBeingIntialized" xml:space="preserve">
-    <value>Nelze získat přístup kolekce majetek, protože kolekce zdroj je inicializovat nyní. K této chybě může dojít například při pokusu o přístup k majetku v kolekce OnActivated způsobu ViewController. Aby k této chybě je nutné pro přístup k nemovitosti kolekce později, kdy je sbírka zdroj již inicializován. Nejlepší způsob, jak to udělat, je zacházet s CollectionChanged událost. Další informace naleznete v dokumentaci k výrobku Podrobnější informace o těchto tříd a metod. Pokud toto nepomůže, obraťte se prosím na naši podporu na https://supportcenter.devexpress.com/</value>
-    <comment>Community:K vlastnosti Collection nelze přistupovat, protože právě probíhá inicializace zdroje kolekce. K této chybě může například dojít, když se pokusíte přistupovat k vlastnosti Collection v metodě OnActivated objektu ViewController. Abyste této chybě předešli, je nutné k vlastnosti Collection přistupovat později, až bude zdroj kolekce inicializován. Nejlepší je obsloužit událost CollectionChanged. Podrobnější informace o těchto třídách a metodách naleznete v dokumentaci produktu. Pokud to nepomůže, obraťte se na náš tým podpory na adrese https://supportcenter.devexpress.com/</comment>
-  </data>
   <data name="CannotAddCollectionProperty" xml:space="preserve">
     <value>Nemůže být přidána '{0}' kolekce</value>
     <comment>Community:Nelze přidat kolekci '{0}'</comment>
@@ -234,7 +230,7 @@ U aplikace ASP.NET musí tyto složky obsahovat sestavení obsahující vaši t�
   </data>
   <data name="CannotReadDictionaryFromResource" xml:space="preserve">
     <value>Není možné načíst slovník od zdroje '{0}' sestavení '{1}' </value>
-    <comment>Community:Nelze načíst slovník z prostředku '{1}' sestavení '{0}'</comment>
+    <comment>Community:Nelze načíst slovník z prostředku '{0}' sestavení '{1}'</comment>
   </data>
   <data name="CannotSetEditValueAvailableValues" xml:space="preserve">
     <value>Není možné nastavit EditValue textem '{0}', nejsou k dispozici hodnoty: \r\n{1}</value>
@@ -246,7 +242,7 @@ U aplikace ASP.NET musí tyto složky obsahovat sestavení obsahující vaši t�
   </data>
   <data name="CannotShowViewUnknownContext" xml:space="preserve">
     <value>Není možné ukázat náhled, neznámý obsah: '{0}'</value>
-    <comment>Community:Nelze zobrazit zobrazení, neznámý kontext: '{0}'</comment>
+    <comment>Community:Nelze zobrazit pohled, neznámý kontext: '{0}'</comment>
   </data>
   <data name="CannotShowViewUnknownTarget" xml:space="preserve">
     <value>Není možné ukázat náhled, neznámý cíl: '{0}'</value>
@@ -372,10 +368,6 @@ U aplikace ASP.NET musí tyto složky obsahovat sestavení obsahující vaši t�
     <value>Názvy a hodnoty kolekcí musí mít shodnou délku</value>
     <comment>Community:Kolekce názvů a kolekce hodnot by měly mít stejnou délku</comment>
   </data>
-  <data name="NodeContainsDuplicatedChildNodes" xml:space="preserve">
-    <value>Uzel '{0}' obsahuje podřízené uzly s hodnotu '{1}' v klíčovém atributu. \r\n Uzel1: '{2}'\r\n  Uzel2: '{3}'</value>
-    <comment>Community:Uzel '{0}' obsahuje dva podřízené uzly s hodnotou '{1}' v klíčovém atributu. \r\n  Uzel1: '{2}'\r\n  Uzel2: '{3}'</comment>
-  </data>
   <data name="NodeWasNotFound" xml:space="preserve">
     <value>Uzel '{0}' nebyl nalezen</value>
     <comment>Approved</comment>
@@ -475,9 +467,6 @@ U aplikace ASP.NET musí tyto složky obsahovat sestavení obsahující vaši t�
   <data name="ThereIsAlreadyRegisteredCreatorForFormat" xml:space="preserve">
     <value>Konstruktor pro format '{0}' je již registrován</value>
     <comment>Community:Pro formát '{0}' je již zaregistrován tvůrce</comment>
-  </data>
-  <data name="TheSourceNodeCannotAddressToSeveralNodes" xml:space="preserve">
-    <value>SourceNode='{0}\\{1}' nemůže adresovar několik '{1}' uzlů (více než 1)</value>
   </data>
   <data name="TheTypeAttributeCannotBeEmpty" xml:space="preserve">
     <value>Atribut 'Type' není prázdný</value>
@@ -605,6 +594,34 @@ U aplikace ASP.NET musí tyto složky obsahovat sestavení obsahující vaši t�
   </data>
   <data name="DuplicatedVisibleInDashboardsClassCaption" xml:space="preserve">
     <value>Typ '{0}' a typ '{1}' mají stejný popisek '{2}', a proto je nelze použít v modulu řídicích panelů. Všechny typy označené atributem VisibleInDashboards musí mít jedinečné popisky.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="CannotFindTheMemberWithinTheClass" xml:space="preserve">
+    <value>Nelze nalézt člen '{0}' ve třídě '{1}'</value>
+    <comment>AI</comment>
+  </data>
+  <data name="SharedPartIncorrectRegistration" xml:space="preserve">
+    <value>Rozhraní '{0}' je registrováno jako sdílená část. Musí mít alespoň jedno rozhraní, které z něj dědí a je registrováno jako entita.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="TenantNotFound" xml:space="preserve">
+    <value>Tenant '{0}' neexistuje.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="ValidationCannotFindTheAssociatedMemberInTargetClassForCollectionProperty" xml:space="preserve">
+    <value>Kolekční vlastnost {0} třídy {1} nemá přidružený člen ve třídě cílového objektu {2}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="InfiniteRecursionDetectedInGenerateColumns" xml:space="preserve">
+    <value>Byla zjištěna nekonečná rekurze při generování sloupců zobrazení seznamu třídy '{0}'. Počet vnoření překračuje limit {1} (určený pomocí vlastnosti MaxRecursionDepth). Zkontrolujte prosím strukturu datového modelu.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="InvalidStreamDataException" xml:space="preserve">
+    <value>Chyba při načítání mezipaměti. Další podrobnosti získáte od svého správce.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="CustomPersistentPropertiesAreNotSupported" xml:space="preserve">
+    <value>Vlastní perzistentní vlastnosti (definované v modelu aplikace nebo přímo v systému TypesInfo) nejsou pro typ '{0}' podporovány.</value>
     <comment>AI</comment>
   </data>
 </root>

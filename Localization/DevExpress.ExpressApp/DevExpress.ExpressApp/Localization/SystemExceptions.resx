@@ -171,6 +171,9 @@
   <data name="CannotFindThePropertyWithinTheClass" xml:space="preserve">
     <value>Cannot find the '{0}' property within the '{1}' class</value>
   </data>
+  <data name="CannotFindTheMemberWithinTheClass" xml:space="preserve">
+    <value>Cannot find the '{0}' member within the '{1}' class</value>
+  </data>
   <data name="CannotGenerateContent" xml:space="preserve">
     <value>Cannot generate content: the 'ClassName' attribute is empty</value>
   </data>
@@ -272,9 +275,6 @@
   </data>
   <data name="NameAndValueCollectionsShouldHaveEqualLengths" xml:space="preserve">
     <value>Names and values collections should have equal lengths</value>
-  </data>
-  <data name="NodeContainsDuplicatedChildNodes" xml:space="preserve">
-    <value>The '{0}' node contains two child nodes with the '{1}' value in the key attribute. \r\n  Node1: '{2}'\r\n  Node2: '{3}'</value>
   </data>
   <data name="NodeWasNotFound" xml:space="preserve">
     <value>The '{0}' node was not found</value>
@@ -465,9 +465,6 @@
   <data name="InvalidValueOfEnumProperty" xml:space="preserve">
     <value>The {0} object's {1} property has an incorrect value of {2}. Initialize the property with a correct {3} enumeration value in the {4} business class' AfterConstruction method.</value>
   </data>
-  <data name="CannotAccessCollectionCollectionSourceIsBeingIntialized" xml:space="preserve">
-    <value>You cannot access the Collection property because the Collection Source is being initialized now. This error may occur, for example, when you try to access the Collection property in the OnActivated method of a ViewController. To avoid this error it's necessary to access the Collection property at a later time, when the Collection Source is already initialized. The best way to do this is to handle the CollectionChanged event. Please refer to the product's documentation for more detailed information on these classes and methods. If this doesn't help, please contact our Support Team at https://supportcenter.devexpress.com/</value>
-  </data>
   <data name="ValidationCannotFindThePropertyWithinTheClass" xml:space="preserve">
     <value>Cannot check the '{0}' validation rule that is using the '{1}' property because this property doesn't exist in the target '{2}' class</value>
   </data>
@@ -477,10 +474,28 @@
   <data name="DuplicatedVisibleInDashboardsClassCaption" xml:space="preserve">
     <value>The type '{0}' and the type '{1}' both have the same caption of '{2}' and so cannot be used in the Dashboards Module. All types decorated with the VisibleInDashboards attribute must have unique captions.</value>
   </data>
+  <data name="SharedPartIncorrectRegistration" xml:space="preserve">
+    <value>The '{0}' interface is registered as a Shared Part. It should have at least one inherited interface registered as an entity.</value>
+  </data>
+  <data name="TenantNotFound" xml:space="preserve">
+    <value>The '{0}' tenant does not exist.</value>
+  </data>
   <data name="CannotFindDescendantOfXafApplicationClass" xml:space="preserve">
     <value>Cannot find a descendant of the XafApplication class to detect settings of your application in the following folder(s):
 {0}
 For a Windows Forms application, this folder(s) must contain your application executable file.
 For an ASP.NET application, this folder(s) must contain the assembly continaing your WebApplication descendant.</value>
+  </data>
+  <data name="ValidationCannotFindTheAssociatedMemberInTargetClassForCollectionProperty" xml:space="preserve">
+    <value>The {0} collection property of the {1} class does not have an associated member in the target object class {2}</value>
+  </data>
+  <data name="InfiniteRecursionDetectedInGenerateColumns" xml:space="preserve">
+    <value>Infinite recursion detected when generating columns for the '{0}' class List View. Nesting count exceeds the limit of {1} (specified using the MaxRecursionDepth property). Please check the data model structure.</value>
+  </data>
+  <data name="InvalidStreamDataException" xml:space="preserve">
+    <value>Cache loading error. Contact your administrator for more details.</value>
+  </data>
+  <data name="CustomPersistentPropertiesAreNotSupported" xml:space="preserve">
+    <value>Custom persistent properties (defined in the Application Model or TypesInfo system directly) are not supported for the '{0}' type.</value>
   </data>
 </root>

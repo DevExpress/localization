@@ -60,629 +60,1125 @@
   </resheader>
   <data name="Generator_OneOfBinaryOperatorsOperandsIsNull" xml:space="preserve">
     <value>BinaryOperator のオペランドの一つは Null です。</value>
+    <comment>Community:BinaryOperator のオペランドのいずれかが null です。</comment>
   </data>
   <data name="ConnectionProvider_UnableToFillRefType" xml:space="preserve">
     <value>'{1}' メンバーの '{0}' タイプのデータベース スキーマを確認できませんでした。エラー: {2}</value>
+    <comment>Community:型 '{0}' のメンバー '{1}' のデータベース スキーマを確保できません。エラー：{2}。</comment>
   </data>
   <data name="Collections_InvalidCastOnAdd" xml:space="preserve">
     <value>アイテムをコレクションに追加できません。 '{0}' オブジェクト は、'{1}' のインスタンスではありません。</value>
+    <comment>Community:コレクションに項目を追加できません。オブジェクト '{0}' は型 '{1}' のインスタンスではありません。</comment>
   </data>
   <data name="ConnectionProvider_KeysAutogenerationNonSupportedTypeException" xml:space="preserve">
     <value>キーの自動生成は、 Int32 および Guid データ タイプのみにサポートされています。クラス タイプ: '{0}'</value>
+    <comment>Community:クラス型 '{0}' ではキーの自動生成はサポートされていません。サポートされているデータ型は Int32、Int64、Guid のみです。</comment>
   </data>
   <data name="Metadata_AssociationInvalid_NoAssociationListInAssociation" xml:space="preserve">
     <value>'{1}.{2}' と '{3}.{4}'との間で不正形式の関連付け '{0}' があります。関連付けの片側でリストが必要です。</value>
+    <comment>Community:'{1}.{2}' と '{3}.{4}' の間の関連付け '{0}' が不正です。関連付けの一方の側にはリストまたはコレクションが必要です。</comment>
   </data>
   <data name="Metadata_PersistentAliasCircular" xml:space="preserve">
     <value>'{0}' クラスの '{1}' プロパティは正しくない '{2}' 式を持つ PersistentAlias の特徴があります。それ自身を参照しているため、循環参照になっています。</value>
+    <comment>Community:クラス '{0}' のプロパティ '{1}' には、式 '{2}' を使用する PersistentAlias 属性が付与されています。この式は無限循環を引き起こします。</comment>
   </data>
   <data name="MetaData_XMLLoadErrorModelTagAbsent" xml:space="preserve">
     <value>無効なXML: &lt;Model&gt; タグが見つからないか名前空間が正しくありません。</value>
+    <comment>Community:XML の形式に誤りがあります：&lt;Model&gt; タグが見つからなかったか、誤った名前空間が指定されました。</comment>
   </data>
   <data name="Metadata_DictionaryMixing" xml:space="preserve">
     <value>'{0}' クラス情報は別の辞書に帰属します。</value>
+    <comment>Community:ClassInfo '{0}' は別のディクショナリに属しています。</comment>
   </data>
   <data name="ThreadSafeDataLayer_DictionaryModified" xml:space="preserve">
     <value>辞書が ThreadSafeDataLayer に使用されている間は変更できません。インストール / 管理アプリケーションを ThreadSafeDataLayer で使用する前に、Session.CreateObjectTypeRecords メソッドを呼び出してください。
 変更 / 作成されたクラス情報は '{0}' です。</value>
+    <comment>Community:ThreadSafeDataLayer が使用しているため、Dictionary を変更できません。変更または作成された ClassInfo：'{0}'。この例外を回避するには、次の推奨事項に従ってください：https://www.devexpress.com/kb=T901732</comment>
   </data>
   <data name="MetaData_ReferenceTooComplex" xml:space="preserve">
     <value>参照 '{0}.{1}' はあまりに複雑です。</value>
+    <comment>Community:参照メンバー '{0}.{1}' が複雑すぎます。</comment>
   </data>
   <data name="Session_TranSequenceBegin" xml:space="preserve">
     <value>1セッションで2つ以上のトランザクションを開始できません。</value>
+    <comment>Community:1 つのセッションで複数のトランザクションを開始できません。</comment>
   </data>
   <data name="MetaData_NonPersistentReferenceFound" xml:space="preserve">
     <value>非永続タイプ '{0}' への参照が見つかりました。</value>
+    <comment>Community:非永続クラス '{0}' に対して、永続クラス専用の操作が実行されています</comment>
   </data>
   <data name="MetaData_PropertyMissing" xml:space="preserve">
     <value>'{1}' タイプ内に '{0}' プロパティが存在しません。</value>
+    <comment>Community:型 '{1}' 内にプロパティ '{0}' が存在しません。</comment>
   </data>
   <data name="MetaData_XMLLoadErrorCannotResolveClassinfoInstanceType" xml:space="preserve">
     <value>無効なXML: クラス情報タイプを解決できません。</value>
+    <comment>Community:XML の形式に誤りがあります：ClassInfo 型を解決できません。</comment>
   </data>
   <data name="Session_DifferentObjectsWithSameKey" xml:space="preserve">
     <value>同じキーを持つ別々のオブジェクト</value>
+    <comment>Community:キーが重複するオブジェクトが見つかりました。</comment>
   </data>
   <data name="MetaData_XMLLoadErrorCannotFindClassinfoType" xml:space="preserve">
     <value>無効なXML: クラス タイプが見つかりません。</value>
+    <comment>Community:XML の形式に誤りがあります：クラス型が見つかりません。</comment>
   </data>
   <data name="MetaData_IncorrectPathNonPersistentMember" xml:space="preserve">
     <value>'{2}.{3}' メンバーが永続的なメンバーでないため、'{0}' タイプの '{1}' プロパティ パスが正しくありません。</value>
+    <comment>Community:メンバー '{2}.{3}' が永続メンバーではないため、型 '{0}' のプロパティパス '{1}' が正しくありません。</comment>
   </data>
   <data name="Metadata_CustomProperties_ReferenceOrCollectionInSessionStore" xml:space="preserve">
     <value>'{0}' クラスが '{2}' インターフェースを実装しないため、参照または収集タイプのカスタム メンバー '{1}' を作成できません。 </value>
+    <comment>Community:クラス '{0}' がインターフェイス '{2}' を実装していないため、オブジェクト参照型またはコレクション型のカスタムメンバー '{1}' を作成できません。</comment>
   </data>
   <data name="Session_TypeNotFound" xml:space="preserve">
     <value> ID = '{0}' のタイプが見つかりません</value>
+    <comment>Community:ID = '{0}' の型が見つかりません。</comment>
   </data>
   <data name="Session_CannotReloadPurgedObject" xml:space="preserve">
     <value>データストアにオブジェクトがないため、オブジェクトを読み込みできません。このオブジェクトが既に削除 / パージされている可能性があります。同じオブジェクトを含むリストでこの例外が再度発見された場合、データストアの参照整合性が失われている可能性があります。この場合はシステム管理者に連絡ください。 ({0})</value>
+    <comment>Community:要求されたオブジェクトはデータ ストアに存在しないため、読み込めません。これらのオブジェクトは既に削除／完全削除されている可能性があります。同じオブジェクトがリストに含まれた状態でこの例外が再び発生する場合、データ ストアの参照整合性が損なわれている可能性があることに注意してください。この場合は、システム管理者に連絡してください。要求されたオブジェクト：{0}。</comment>
   </data>
   <data name="Session_AssociationCollectionWithDisabledLoading" xml:space="preserve">
     <value>関連コレクションが壊れている状態です。（LoadingEnabled が true でなければなりません。）</value>
+    <comment>Community:関連付けコレクションの状態が不正です：LoadingEnabled は true である必要があります。</comment>
   </data>
   <data name="MetaData_PropertyTypeMismatch" xml:space="preserve">
     <value> '{3}' と '{4}' の関連付け '{1}' が無効です。クラス '{3}' は、'{4}'を参照するプロパティ '{2}' を含み、クラス '{4}' はプロパティ '{0}' を含みます。プロパティ '{0}' はクラス '{3}' を参照すべきですが、不適切にクラス '{5}' を参照しています。</value>
+    <comment>Community:クラス '{3}' と '{4}' の間の関連付け '{1}' が無効です。クラス '{3}' には、クラス '{4}' を参照するプロパティ '{2}' があります。クラス '{4}' にはプロパティ '{0}' がありますが、このプロパティはクラス '{3}' を参照する必要があるにもかかわらず、誤ってクラス '{5}' を参照しています。</comment>
   </data>
   <data name="Metadata_AssociationInvalid_NotFound" xml:space="preserve">
     <value>不正形式の関連付け '{0}' があります。クラス '{3}' 内で '{1}.{2}' の関連するメンバーが見つかりません。</value>
+    <comment>Community:関連付け '{0}' が不正です。クラス '{3}' 内で '{1}.{2}' に関連付けられたメンバーが見つかりません。</comment>
   </data>
   <data name="MetaData_SessionCtorAbsent" xml:space="preserve">
     <value>{0} タイプはセッション特有のコンストラクタがありません。</value>
+    <comment>Community:型 {0} にセッション専用のコンストラクターがありません。</comment>
   </data>
   <data name="Session_CannotAddObjectToObjectCache" xml:space="preserve">
     <value>キー= '{1}' を持つ '{0}' オブジェクトをオブジェクト識別マップに追加できません。別のオブジェクト '{2}' に同じキーがすでに追加されています。</value>
+    <comment>Community:キー = '{1}' のオブジェクト '{0}' をオブジェクト アイデンティティ マップに追加できません。同じキーを持つ別のオブジェクト '{2}' が既に追加されています。</comment>
   </data>
   <data name="Session_AlreadyConnected" xml:space="preserve">
     <value>セッションは既は既に接続しています。</value>
+    <comment>Community:セッションは既に接続されています。</comment>
   </data>
   <data name="XPWeakReference_SavedObjectExpected" xml:space="preserve">
     <value>保存されたオブジェクトにのみ弱い参照を使用できます。</value>
+    <comment>Community:弱参照は、保存済みのオブジェクトに対してのみ使用できます。</comment>
   </data>
   <data name="PersistentAliasExpander_ReferenceOrCollectionExpectedInTheMiddleOfThePath" xml:space="preserve">
     <value>パス内のメンバー '{0}' が正しくありません。参照プロパティまたはコレクションの関連付けを想定しています。</value>
+    <comment>Community:パス内のメンバー '{0}' が正しくありません。参照プロパティまたはコレクションの関連付けが必要です。</comment>
   </data>
   <data name="Session_CannotChangePropertyWhenSessionIsConnected" xml:space="preserve">
     <value>セッションの接続中は {0} を変更できません。</value>
+    <comment>Community:セッションが接続されている場合、'{0}' を変更できません。</comment>
   </data>
   <data name="Paging_CurrentPageShouldBeLessThanPageCount" xml:space="preserve">
     <value>CurrentPage が PageCount 未満でなければなりません。</value>
+    <comment>Community:CurrentPage は PageCount 未満である必要があります。</comment>
   </data>
   <data name="Metadata_CustomProperties_PersistentAndNonStorableType" xml:space="preserve">
     <value>タイプ '{2}' のカスタム メンバー '{0}.{1}' は永続的ではありません。</value>
+    <comment>Community:型 '{2}' のカスタムメンバー '{0}.{1}' は永続化対象にできません</comment>
   </data>
   <data name="Paging_PageSizeShouldBeGreaterThanZero" xml:space="preserve">
     <value>PageSize は0より大きくなければなりません。</value>
+    <comment>Community:PageSize は 0 より大きい値である必要があります。</comment>
   </data>
   <data name="Metadata_SeveralClassesWithSameName" xml:space="preserve">
     <value>辞書にクラス情報 '{1}' が既に含まれます。アセンブリ '{0}' が2回読み込まれた可能性があります。</value>
+    <comment>Community:ディクショナリには既に ClassInfo '{1}' が含まれています。考えられる原因：アセンブリ [{0}] が2回読み込まれています。</comment>
   </data>
   <data name="Session_SessionMixing" xml:space="preserve">
     <value>'{0}' オブジェクトは別のセッションに帰属します。</value>
+    <comment>Community:オブジェクト '{0}' は別のセッションに属しています。解決方法については、https://docs.devexpress.com/eXpressAppFramework/403631/ を参照してください。</comment>
   </data>
   <data name="Session_TypeFieldIsEmpty" xml:space="preserve">
     <value>'{0}' のフィールドは Null です（ベース クラス '{1}'）。</value>
+    <comment>Community:フィールド '{0}' は Null です（基底クラス '{1}'）。</comment>
   </data>
   <data name="Metadata_CantPersistGenericType" xml:space="preserve">
     <value>ジェネリック型を永続できません。タイプ '{0}' の定義から PersistentAttribute を削除し、永続的で非ジェネリックな子孫を作成してください。</value>
+    <comment>Community:ジェネリック型は永続化できません。型 '{0}' の定義から PersistentAttribute を削除し、代わりに永続化対象の非ジェネリック派生型を作成してください。</comment>
   </data>
   <data name="MetaData_IncorrectPath" xml:space="preserve">
     <value>'{0}' タイプの '{1}' プロパティ パスが正しくありません。</value>
+    <comment>Community:型 '{0}' のプロパティパス '{1}' が正しくありません。</comment>
   </data>
   <data name="Metadata_AssociationInvalid_UseAssociationNameAsIntermediateTableNameMismatch" xml:space="preserve">
     <value>UseAssociationNameAsIntermediateTableName の値は、'{1}.{2}' と '{3}.{4}'との間で '{0}' 関連付けの両側で同じでなければなりません。</value>
+    <comment>Community:'{1}.{2}' と '{3}.{4}' の間の関連付け '{0}' では、両側の UseAssociationNameAsIntermediateTableName の値を同じにする必要があります。</comment>
   </data>
   <data name="Paging_EnumeratorObjectModifiedOrDeleted" xml:space="preserve">
     <value>選択した範囲で一つ以上のオブジェクトが変更または削除されました。ID 値のリストを更新してください。</value>
+    <comment>Community:要求された範囲内の 1 つ以上のオブジェクトが変更または削除されています。識別値のリストを更新する必要があります。</comment>
   </data>
   <data name="MetaData_DuplicateKeyProperty" xml:space="preserve">
     <value>タイプ '{0}' の重複キーが見つかりました。</value>
+    <comment>Community:型 '{0}' でキーの重複が見つかりました。</comment>
   </data>
   <data name="MetaData_XMLLoadErrorCannotFindConstructor" xml:space="preserve">
     <value>無効なXML: タイプ '{0}' のコンストラクタが見つかりません。</value>
+    <comment>Community:XML の形式に誤りがあります：型 '{0}' のコンストラクターが見つかりません。</comment>
   </data>
   <data name="Metadata_SameTableName" xml:space="preserve">
     <value>クラス {0} は {1} と同じテーブルにマップします。</value>
+    <comment>Community:クラス {0} と {1} は同じテーブルにマッピングされています。</comment>
   </data>
   <data name="Session_TranSequenceCommit" xml:space="preserve">
     <value>有効なトランザクションがありません</value>
+    <comment>Community:アクティブなトランザクションがないため、コミットできません。</comment>
   </data>
   <data name="MetaData_XMLLoadErrorUnknownAttribute" xml:space="preserve">
     <value>無効なXML: 不明な属性 '{0}'。</value>
+    <comment>Community:XML の形式に誤りがあります：不明な属性 '{0}'。</comment>
   </data>
   <data name="Metadata_AssociationInvalid_MoreThenOneAssociatedMemberFound" xml:space="preserve">
     <value>'{1}' クラスの '{2}' と '{3}' メンバーとの間の関連付け '{0}' が曖昧です。</value>
+    <comment>Community:関連付け '{0}' は、クラス '{1}' のメンバー '{2}' と '{3}' の間で曖昧です。</comment>
   </data>
   <data name="Session_ObjectCannotBePurged" xml:space="preserve">
     <value>ID = '{1}' を含む  '{0}' オブジェクトをパージできません。参照しているオブジェクトがあります。</value>
+    <comment>Community:ID = '{1}' のオブジェクト '{0}' は完全削除できません。このオブジェクトを参照するオブジェクトが存在します。</comment>
   </data>
   <data name="MetaData_IncorrectPathMemberNotExists" xml:space="preserve">
     <value>'{2}.{3}' メンバーが存在しないため、'{0}' タイプの'{1}' プロパティ パスが正しくありません。</value>
+    <comment>Community:メンバー '{2}.{3}' が存在しないため、型 '{0}' のプロパティパス '{1}' が正しくありません。</comment>
   </data>
   <data name="Session_TranSequenceRollback" xml:space="preserve">
     <value>有効なトランザクションがありません</value>
+    <comment>Community:アクティブなトランザクションがないため、ロールバックできません。</comment>
   </data>
   <data name="MetaData_RequiredAttributeMissing" xml:space="preserve">
     <value>'{0}' プロパティは '{1}' 属性を定義していません。</value>
+    <comment>Community:プロパティ '{0}' に属性 '{1}' が定義されていません。</comment>
   </data>
   <data name="MetaData_XMLLoadErrorCannotLoadMember" xml:space="preserve">
     <value>無効なXML: メンバー [{0}]{1}.{2} を読み込みできません。</value>
+    <comment>Community:XML の形式に誤りがあります：メンバー [{0}]{1}.{2} を読み込めません。</comment>
   </data>
   <data name="MetaData_KeyPropertyAbsent" xml:space="preserve">
     <value>'{0}' タイプのキープロパティがありません。</value>
+    <comment>Community:型 '{0}' のキープロパティがありません。</comment>
   </data>
   <data name="MetaData_XMLLoadError" xml:space="preserve">
     <value>XML 辞書の読み込みエラー: {0}</value>
+    <comment>Community:XML ディクショナリの読み込みエラー：{0}。</comment>
   </data>
   <data name="Metadata_AssociationInvalid_AssociationAttributeOnlyForListOrReference" xml:space="preserve">
     <value>'{1}.{2}' メンバーには関連付け属性を使用できません。参照またはリストを予想しています。</value>
+    <comment>Community:メンバー '{1}.{2}' に関連付け属性を使用できません。参照またはリストが必要です。</comment>
   </data>
   <data name="Metadata_AssociationInvalid_PropertyTypeMismatch" xml:space="preserve">
     <value>クラス '{1}' と '{3}' の間の関連付け '{0}' が無効です。クラス'{1}' は'{3}' を参照するプロパティ '{2}' を含み、クラス '{3}' はプロパティ '{4}' を含みます。プロパティ '{4}' はクラス '{1}' を参照すべきですが、不適切にクラス '{5}' を参照しています。</value>
+    <comment>Community:クラス '{1}' と '{3}' の間の関連付け '{0}' が無効です。クラス '{1}' には、クラス '{3}' を参照するプロパティ '{2}' があります。クラス '{3}' にはプロパティ '{4}' がありますが、このプロパティは誤ってクラス '{5}' を参照しています。本来はクラス '{1}' を参照する必要があります。</comment>
   </data>
   <data name="Session_IncompatibleIdType" xml:space="preserve">
     <value>パスした ID タイプ '{0}' は '{1}.{2}' key type '{3}' と互換性がありません。</value>
+    <comment>Community:渡された ID の型 '{0}' は、キー '{1}.{2}' の型 '{3}' と互換性がありません。</comment>
   </data>
   <data name="Paging_CurrentPageShouldBeGreaterOrEqualZero" xml:space="preserve">
     <value>CurrentPage は0以上でなければなりません。</value>
+    <comment>Community:CurrentPage は 0 以上である必要があります。</comment>
   </data>
   <data name="View_PropertyNotFetched" xml:space="preserve">
     <value>'{0}' プロパティを取得していません</value>
+    <comment>Community:プロパティ '{0}' は取得されていません。</comment>
   </data>
   <data name="Session_WrongConnectionString" xml:space="preserve">
     <value>無効な接続文字列を指定: '{0}'</value>
+    <comment>Community:無効な接続文字列が指定されています：'{0}'。</comment>
   </data>
   <data name="PersistentAliasExpander_NonPersistentCriteria" xml:space="preserve">
     <value>"{0}" 基準が非永続プロパティ '{1}' を使用しているため、データ ストアをクエリーできません。</value>
+    <comment>Community:非永続プロパティ '{1}' を使用する条件 "{0}" では、データ ストアをクエリできません。詳細と考えられる解決方法については、ナレッジ ベース記事 https://www.devexpress.com/kb=Q352044 を参照してください。</comment>
   </data>
   <data name="MetaData_CannotResolveClassInfo" xml:space="preserve">
     <value>タイプ '[{0}]{1}' のクラス情報を解決できません。</value>
+    <comment>Community:型 '[{0}]{1}' の ClassInfo を解決できません。</comment>
   </data>
   <data name="Metadata_AssociationInvalid_TwoAssociationListsInAssociation" xml:space="preserve">
     <value>'{1}.{2}' と '{3}.{4}' のリスト / コレクション間で不正形式の関連付け '{0}' があります。多対多リレーションシップには ManyToManyAlias 属性または XPCollection タイプ リスト / コレクションを使用してください。</value>
+    <comment>Community:リスト/コレクション '{1}.{2}' と '{3}.{4}' の間の関連付け '{0}' が不正です。多対多の関係には、ManyToManyAlias 属性または XPCollection 型のリスト/コレクションを使用してください。</comment>
   </data>
   <data name="Paging_EnumeratorPositioning" xml:space="preserve">
     <value>列挙定数が要素集の最初の要素の前か最後の要素の後に設置されています。</value>
+    <comment>Community:列挙子はコレクションの最初の要素より前、または最後の要素より後に位置しています。</comment>
   </data>
   <data name="MetaData_AssociationElementTypeMissing" xml:space="preserve">
     <value>'Association' の属性内で '{0}' プロパティが 'ElementType' を指定していません。</value>
+    <comment>Community:プロパティ '{0}' の 'Association' 属性内で、'ElementType' プロパティが指定されていません。</comment>
   </data>
   <data name="XpoDefault_CannotAssignPropertyWhileAnotherIsNotNull" xml:space="preserve">
     <value>XpoDefault.{1} が指定されている際は、XpoDefault.{0}を割り当てられません。</value>
+    <comment>Community:XpoDefault.{1} が指定されている場合、XpoDefault.{0} に代入できません。</comment>
   </data>
   <data name="MetaData_IncorrectPathNonReferenceMember" xml:space="preserve">
     <value>'{2}.{3}' メンバーが参照メンバーでないため、 '{0}' タイプの '{1}' プロパティ パスが正しくありません。</value>
+    <comment>Community:メンバー '{2}.{3}' が参照メンバーではないため、型 '{0}' のプロパティパス '{1}' が正しくありません。</comment>
   </data>
   <data name="Session_CannotLoadInvalidType" xml:space="preserve">
     <value>無効のタイプ '{0}' を読み込みできません。</value>
+    <comment>Community:無効な型 '{0}' を読み込めません。</comment>
   </data>
   <data name="InMemorySet_XMLException_NotDataSetNode" xml:space="preserve">
     <value>XML ローダー: ノードがデータ‘‘セットとしてマークされていません。</value>
-  </data>
-  <data name="CriteriaAnalizer_EmptyJoinOperandId" xml:space="preserve">
-    <value>JoinOperandId は空です。</value>
+    <comment>Community:XML ローダー： ノードがデータセットとしてマークされていません。</comment>
   </data>
   <data name="SerOLHelpers_NestedParentMapIsNull" xml:space="preserve">
     <value>内部エラー: NestedParentMap および ParentNestedMap は Null です。</value>
+    <comment>Community:内部エラー：NestedParentMap と ParentNestedMap は null 値です。</comment>
   </data>
   <data name="InMemorySet_WrongCommitInfo" xml:space="preserve">
     <value>内部エラー: 不正形式のコミット情報</value>
+    <comment>Community:内部エラー：コミット情報の形式が不正です。</comment>
   </data>
   <data name="Session_AssociationListExpected" xml:space="preserve">
     <value>コレクションまたは関連付け リストを想定しています。</value>
+    <comment>Community:コレクションまたは関連付けリストが必要です。</comment>
   </data>
   <data name="Metadata_NullSessionProvider" xml:space="preserve">
     <value>内部エラー: セッションにアクセスできません。</value>
+    <comment>Community:内部エラー：セッションにアクセスできません。</comment>
   </data>
   <data name="InMemorySet_NullDefaultValueNotAllowed" xml:space="preserve">
     <value>Null 値は列 '{0}' のデフォルト値として許されません。</value>
+    <comment>Community:列 '{0}' の既定値に Null 値は使用できません。</comment>
   </data>
   <data name="Metadata_MemberAttributeExclusive" xml:space="preserve">
     <value>PersistentAttribute、NonPersistentAttribute および PersistentAliasAttribute は排他的です。 このうちの一つだけをメンバー  '{0}.{1} に適用できます。</value>
+    <comment>Community:PersistentAttribute、NonPersistentAttribute、PersistentAliasAttribute は相互に排他的です。メンバー '{0}.{1}' に適用できるのは、このうち1つだけです。</comment>
   </data>
   <data name="InMemory_NotACollection" xml:space="preserve">
     <value>不正形式のクエリまたは内部 XPO エラー: '{0}' はコレクションではありません。</value>
+    <comment>Community:クエリの形式に誤りがあるか、XPO の内部エラーです：'{0}' はコレクションではありません。</comment>
   </data>
   <data name="InMemorySet_XMLException_TableNotDeclared" xml:space="preserve">
     <value>XML ローダー: テーブル '{0}' が宣言されていません。</value>
+    <comment>Community:XML ローダー： テーブル '{0}' が宣言されていません。</comment>
   </data>
   <data name="InMemorySet_XMLException_ReferNotFound" xml:space="preserve">
     <value>XML ローダー: 参照された '{0}' が見つかりません。</value>
+    <comment>Community:XML ローダー： 参照先 '{0}' が見つかりません。</comment>
   </data>
   <data name="InMemorySet_XMLException_InvalidColumnTypeDeclaration" xml:space="preserve">
     <value>XML ローダー: 列のタイプ名が無効です。</value>
-  </data>
-  <data name="Metadata_NonpesistentKey" xml:space="preserve">
-    <value>非永続的なキー '{0}.{1}' が見つかりました。</value>
+    <comment>Community:XML ローダー： 列の型名が無効です。</comment>
   </data>
   <data name="Session_LengthsOfTheCollectionsAreDifferentInArgs" xml:space="preserve">
     <value>コレクションの長さは引数内で異なります。</value>
+    <comment>Community:引数内のコレクションの長さが一致していません。</comment>
   </data>
   <data name="DataView_ReferenceMembersWithCompoundKeyAreNotSupported" xml:space="preserve">
     <value>構造体メンバーのクラスはサポートしていません。</value>
+    <comment>Community:構造体メンバーを持つクラスはサポートされていません。</comment>
   </data>
   <data name="Object_DelayedPropertyDoesNotContainProperObject" xml:space="preserve">
     <value>プロパティ '{0}.{1}' は XPDelayedProperty オブジェクトを含みません。</value>
+    <comment>Community:プロパティ '{0}.{1}' に XPDelayedProperty オブジェクトが含まれていません。</comment>
   </data>
   <data name="InMemorySet_AliasNotFound" xml:space="preserve">
     <value>エイリアス '{0}' を持つテーブルが 見つかりません。</value>
+    <comment>Community:エイリアス '{0}' のテーブルが見つかりません。</comment>
   </data>
   <data name="Object_EmptyMemberInstance" xml:space="preserve">
     <value>InstanceType メンバーは値を含みません。正しく初期化されていないオブジェクトと一緒に GetInstanceObject を使用できません。</value>
+    <comment>Community:InstanceType メンバーに値が含まれていません。まだ正しく初期化されていないオブジェクトでは GetInstanceObject を使用できません。</comment>
   </data>
   <data name="InMemorySet_InsertingDataIntoAutoincrementColumn" xml:space="preserve">
     <value>自動インクリメント列 '{0}' に値を指定できません。</value>
+    <comment>Community:自動増分列 '{0}' に値を代入できません。</comment>
   </data>
   <data name="Collections_NotCollectionProperty" xml:space="preserve">
     <value>{0}.{1} はコレクション プロパティではありません。AssociationAttribute に分類し、 XPBaseCollection の子孫タイプでなければなりません。GetList の代わりに GetCollection を使用している可能性があります。</value>
+    <comment>Community:{0}.{1} はコレクションプロパティではありません。AssociationAttribute を付け、XPBaseCollection の派生型にする必要があります。GetList を使用すべき状況で GetCollection を使用している可能性があります。</comment>
   </data>
   <data name="InMemoryFull_DifferentColumnListLengths" xml:space="preserve">
     <value>内部エラー: PKey と FKey の列数が一致しません。</value>
+    <comment>Community:内部エラー：PKey と FKey の列数が一致しません。</comment>
   </data>
   <data name="DirectSQL_WrongColumnCount" xml:space="preserve">
     <value>結果セットの列数とターゲット行が一致しません。</value>
+    <comment>Community:結果セットの行と対象行の列数が一致しません。</comment>
   </data>
   <data name="InMemorySet_XMLException_XpathAttributeExpected" xml:space="preserve">
     <value>XML ローダー: 'xpath' 属性を想定しています。</value>
+    <comment>Community:XML ローダー： 属性 'xpath' が必要です。</comment>
   </data>
   <data name="Helpers_DifferentObjectsKeys" xml:space="preserve">
     <value>修正されたキーを持つオブジェクトの変更を結合できません。</value>
+    <comment>Community:キーが変更されたオブジェクトの変更はマージできません。</comment>
   </data>
   <data name="InMemoryFull_WrongIndexInfo" xml:space="preserve">
     <value>内部エラー: 不正形式のインデックス情報</value>
+    <comment>Community:内部エラー：インデックス情報の形式に誤りがあります。</comment>
   </data>
   <data name="InMemorySet_NotLoadingMode" xml:space="preserve">
     <value>読み込みモードでない場合、自動インクリメントの列 '{0}' に値を割り当てできません。</value>
-  </data>
-  <data name="CriteriaAnalizer_TopLevelAggregateNotSupported" xml:space="preserve">
-    <value>トップレベル アグリゲートを条件に使用できません。</value>
+    <comment>Community:読み込みモードでない場合、自動増分列 '{0}' に値を代入できません。</comment>
   </data>
   <data name="ServerModeGridSource_SummaryItemTypeNotSupported" xml:space="preserve">
     <value>内部エラー: 指定された SummaryItemType.{0} はサポートされていません。</value>
-  </data>
-  <data name="CriteriaAnalizer_PathNotFound" xml:space="preserve">
-    <value>パス {0}-&gt;{1} が見つかりません。</value>
+    <comment>Community:内部エラー：指定された SummaryItemType.{0} はサポートされていません。</comment>
   </data>
   <data name="InMemorySet_OperationNotAllowed" xml:space="preserve">
     <value>指定の操作は禁止されています。</value>
+    <comment>Community:指定された操作は禁止されています。</comment>
   </data>
   <data name="Collections_CannotAssignProperty" xml:space="preserve">
     <value>XPCollection がデザイン モードまたは初期化モードでない場合、プロパティ '{0}' を変更できません。</value>
+    <comment>Community:{1} がデザインモードまたは初期化モードでない場合、プロパティ '{0}' は変更できません。</comment>
   </data>
   <data name="Helpers_CloningObjectModified" xml:space="preserve">
     <value>変更が未保存のオブジェクトはクローンできません。</value>
+    <comment>Community:未保存の変更があるオブジェクトのクローンは作成できません。</comment>
   </data>
   <data name="Collections_CannotResolvePropertyTypeComparer" xml:space="preserve">
     <value>タイプ '{1}' のプロパティ '{0}' に対する Comparer を解消できません。</value>
+    <comment>Community:型 '{1}' のプロパティ '{0}' に対応する比較子を取得できません。</comment>
   </data>
   <data name="Async_OperationCannotBePerformedBecauseNoSyncContext" xml:space="preserve">
     <value>この操作は実行できません。実行スレッドは現在同期できるコンテキストがないため、操作を実行できません。</value>
+    <comment>Community:実行スレッドに現在の同期コンテキストがないため、この操作を実行できません。</comment>
   </data>
   <data name="InMemorySet_DifferentComplexSet" xml:space="preserve">
     <value>内部エラー: 他の複雑なセットから行を追加できません。</value>
+    <comment>Community:内部エラー：別の複合セットの行は追加できません。</comment>
   </data>
   <data name="Helpers_ResolveDataForCollection" xml:space="preserve">
     <value>当メンバーはコレクションではありません。</value>
+    <comment>Community:メンバーはコレクションではありません。</comment>
   </data>
   <data name="Session_UnexpectedPersistentCriteriaEvaluationBehavior" xml:space="preserve">
     <value>内部エラー: 指定された PersistentCriteriaEvaluationBehavior.{0} はサポートされていません。</value>
+    <comment>Community:内部エラー：指定された PersistentCriteriaEvaluationBehavior.{0} はサポートされていません。</comment>
   </data>
   <data name="Collections_RecurringObjectAdd" xml:space="preserve">
     <value>定期的な追加</value>
+    <comment>Community:追加処理の再入。</comment>
   </data>
   <data name="InMemorySet_XMLException_NameAttributeExpected" xml:space="preserve">
     <value>XML ローダー:  'name' の属性を想定しています。</value>
+    <comment>Community:XML ローダー： 属性 'name' が必要です。</comment>
   </data>
   <data name="InMemoryFull_UseDataSetDataStoreOrCtor" xml:space="preserve">
     <value>DataSet とともに .ctor を使用するよりかは、DataSet なしの .ctor または DataSetDataStore クラスを使用してください。</value>
+    <comment>Community:DataSet を指定する .ctor の代わりに、DataSetDataStore クラスまたは DataSet を指定しない .ctor を使用してください。</comment>
   </data>
   <data name="InMemorySet_XMLException_XSrestrictionExpected" xml:space="preserve">
     <value>XML ローダー: xs:restriction を想定しています。</value>
+    <comment>Community:XML ローダー： xs:restriction が必要です。</comment>
   </data>
   <data name="ServerModeGridSource_WrongTopLevelAggregate" xml:space="preserve">
     <value>サーバーまたは内部 XPO のエラー: トップ レベル アグリゲートに2つ以上のグループがあります。</value>
+    <comment>Community:サーバー エラーまたは XPO 内部エラー：最上位の集計に複数のグループがあります。</comment>
   </data>
   <data name="InMemory_SingleRowExpected" xml:space="preserve">
     <value>単一の行が  '{0}' で想定されています, 行が見つかりました: {1}。</value>
+    <comment>Community:'{0}' 経由では 1 行が想定されていますが、見つかった行数は {1} です。</comment>
   </data>
   <data name="InMemorySet_WrongRollbackInfo" xml:space="preserve">
     <value>内部エラー: 不正形式のロールバック情報。</value>
+    <comment>Community:内部エラー：ロールバック情報の形式が不正です。</comment>
   </data>
   <data name="InMemory_MalformedAggregate" xml:space="preserve">
     <value>不正形式の総計または内部 XPO エラー</value>
+    <comment>Community:集計の形式に誤りがあるか、XPO の内部エラーです。</comment>
   </data>
   <data name="InMemorySet_XMLException_XSsimpleTypeExpected" xml:space="preserve">
     <value>XML ローダー: xs:simpleType を想定しています。</value>
+    <comment>Community:XML ローダー： xs:simpleType が必要です。</comment>
   </data>
   <data name="InMemorySet_UniqueIndex" xml:space="preserve">
     <value>固有インデックス '{0}' が違反されています。</value>
+    <comment>Community:一意インデックス '{0}' に違反しています。</comment>
   </data>
   <data name="InTransactionLoader_NotInSelectDataMode" xml:space="preserve">
     <value>内部エラー: SelectData モードではありません。</value>
+    <comment>Community:内部エラー：SelectData モードではありません。</comment>
   </data>
   <data name="Object_PersistentOrThis" xml:space="preserve">
     <value>メンバー '{0}.{1}' は永続的であるか 'this' を返さなければなりません。
 </value>
+    <comment>Community:メンバー '{0}.{1}' は永続化対象であるか、'this' を返す必要があります。</comment>
   </data>
   <data name="InMemorySet_XMLException_XpathAttributeWrongFormat" xml:space="preserve">
     <value>XML ローダー: 'xpath' 属性値の形式が正しくありません。</value>
+    <comment>Community:XML ローダー： 'xpath' 属性の値の形式が正しくありません。</comment>
   </data>
   <data name="Collections_CriteriaEvaluationBehaviorIsNotSupported" xml:space="preserve">
     <value>内部エラー: 指定した CriteriaEvaluationBehavior.{0} はオーバーロードされたコンストラクタに対応されていません。。</value>
+    <comment>Community:内部エラー：指定された CriteriaEvaluationBehavior.{0} は、このオーバーロードされたコンストラクターではサポートされていません。</comment>
   </data>
   <data name="InMemorySet_InvalidTypeString" xml:space="preserve">
     <value>XML ローダー: タイプ名が無効です。</value>
+    <comment>Community:XML ローダー：型名が無効です。</comment>
   </data>
   <data name="Metadata_WrongObjectType" xml:space="preserve">
     <value>クラス情報 {2} を使用して作成されたオブジェクト {0} は正しくないクラス情報 {1} を返します。</value>
+    <comment>Community:ClassInfo {2} を使用して作成されたオブジェクト {0} が、不正な ClassInfo {1} を返します。</comment>
   </data>
   <data name="InMemorySet_XMLException_XScomplexTypeExpected" xml:space="preserve">
     <value>XML ローダー: xs:complexType を想定しています。</value>
+    <comment>Community:XML ローダー： xs:complexType が必要です。</comment>
   </data>
   <data name="ObjectLayer_XPClassInfoNotFound" xml:space="preserve">
     <value>クラス情報 '{0}' が見つかりません。</value>
+    <comment>Community:ClassInfo '{0}' が見つかりません。</comment>
   </data>
   <data name="InMemorySet_AddRelation" xml:space="preserve">
     <value>重複リレーションシップを追加’できません。</value>
+    <comment>Community:重複するリレーションシップは追加できません。</comment>
   </data>
   <data name="Security_DeletingAnObjectWasProhibitedByTheRules" xml:space="preserve">
     <value>オブジェクトの削除は検証ルールにより禁止されています。</value>
+    <comment>Community:セキュリティ ルールにより、オブジェクト '{0}' の削除は禁止されています。</comment>
   </data>
   <data name="InMemorySet_XMLException_TableNameIsNotSpecified" xml:space="preserve">
     <value>XML ローダー: テーブル名が指定されていません。</value>
+    <comment>Community:XML ローダー： テーブル名が指定されていません。</comment>
   </data>
   <data name="Security_TheCommitOperationWasProhibitedByTheRules" xml:space="preserve">
     <value>コミット操作は検証ルールにより禁止されています。</value>
+    <comment>Community:セキュリティ ルールにより、コミット操作は禁止されています。</comment>
   </data>
   <data name="InMemorySet_XMLException_ComplexTypeNodeNotFound" xml:space="preserve">
     <value>XML ローダー:  'complexType' のノードが見つかりません。</value>
+    <comment>Community:XML ローダー： ノード 'complexType' が見つかりません。</comment>
   </data>
   <data name="InMemoryFull_CannotPrepareQueryPlan" xml:space="preserve">
     <value>クエリ プランを作成できません。</value>
+    <comment>Approved</comment>
   </data>
   <data name="InMemorySet_XMLException_CantGetColumnType" xml:space="preserve">
     <value>XML ローダー: 列タイプを解決できません。</value>
+    <comment>Community:XML ローダー： 列の型を解決できません。</comment>
   </data>
   <data name="Object_ReferencePropertyViaCollectionAccessor" xml:space="preserve">
     <value>コレクションのアクセサで参照プロパティを設定しようとしています。</value>
+    <comment>Community:コレクション アクセサー経由で参照プロパティを設定しようとしました。</comment>
   </data>
   <data name="InMemorySet_ConstraintConflict" xml:space="preserve">
     <value>列 '{1}' に対する  FKey のテーブル '{0}' の制約が無効です。</value>
-  </data>
-  <data name="CriteriaAnalizer_ClassesAreNotAssignable" xml:space="preserve">
-    <value>クラス '{0}' と '{1}' は相互に指定できます。</value>
+    <comment>Community:テーブル '{0}' の列 '{1}' の外部キーで制約違反が発生しています。</comment>
   </data>
   <data name="View_IsInLoading" xml:space="preserve">
     <value>データを非同期的に更新している際、ビューの再読み込みができません。</value>
+    <comment>Community:ビューがデータを非同期で読み込んでいる間は、ビューを再読み込みできません。</comment>
   </data>
   <data name="MsSql_RootIsNotInsertStatement" xml:space="preserve">
     <value>内部エラー: Root は InsertStatement ではありません。</value>
+    <comment>Community:内部エラー：Root は InsertStatement ではありません。</comment>
   </data>
   <data name="InMemorySet_XMLException_XSsequenceExpected" xml:space="preserve">
     <value>XML ローダー: xs:sequence を想定しています。</value>
+    <comment>Community:XML ローダー： xs:sequence が必要です。</comment>
   </data>
   <data name="InMemorySet_WrongInitData" xml:space="preserve">
     <value>ソース行の列数とターゲット テーブル行が一致しません。</value>
+    <comment>Community:ソース行とターゲットテーブルの行の列数が一致しません。</comment>
   </data>
   <data name="InMemorySet_XMLException_choiceNodeNotFound" xml:space="preserve">
     <value>XML ローダー: 'choice' のノードが見つかりません。</value>
+    <comment>Community:XML ローダー： ノード 'choice' が見つかりません。</comment>
   </data>
   <data name="InMemorySet_XMLException_NullPrimaryColumns" xml:space="preserve">
     <value>XML ローダー: 主キー '{0}'  が見つかりません。.</value>
+    <comment>Community:XML ローダー： 主キー '{0}' が見つかりません。</comment>
   </data>
   <data name="Object_CorrectPIinUOW" xml:space="preserve">
     <value>永続的 インターフェースはセッション内で完全にサポートされていません。代わりにワーク単位を使用してください。</value>
-  </data>
-  <data name="CriteriaAnalizer_NullJoinClassInfo" xml:space="preserve">
-    <value>クラス情報 は Null です。</value>
+    <comment>Community:永続インターフェイスはセッションでは完全にはサポートされていません。代わりにユニット オブ ワークを使用してください。</comment>
   </data>
   <data name="InMemorySet_XMLException_InconsistentForeignKeyCount" xml:space="preserve">
     <value>XML ローダー: PKey と FKey の列数が一致しません。</value>
-  </data>
-  <data name="InMemory_DataSetUncommited" xml:space="preserve">
-    <value>「Data」パラメーターはコミットされていない変更を持つ DataSet を含みます。DataSetDataStore クラスの新規インスタンスを作成する前にDataSet.AcceptChanges メソッドを呼び出してください。</value>
+    <comment>Community:XML ローダー： PKey と FKey の列数が一致しません。</comment>
   </data>
   <data name="Async_CanChangeProperties" xml:space="preserve">
     <value>既に使用されています！</value>
+    <comment>Community:InstantFeedback ソースがすでにグリッドで使用されている場合、そのプロパティは変更できません。</comment>
   </data>
   <data name="InMemory_CannotFindParentRelationForNode" xml:space="preserve">
     <value>ノード '{0}' の親リレーションシップが見つかりません。不正形式のクエリまはた内部 XPO エラーです。</value>
+    <comment>Community:ノード '{0}' の親リレーションが見つかりません。クエリの形式に誤りがあるか、XPO の内部エラーです。</comment>
   </data>
   <data name="Metadata_ClassAttributeExclusive" xml:space="preserve">
     <value>PersistentAttribute、NonPersistentAttribute および MapToAttribute は排他的です。このうちの一つだけをクラス '{0}' に適用できます。</value>
+    <comment>Community:PersistentAttribute、NonPersistentAttribute、MapToAttribute は相互に排他的です。クラス '{0}' に適用できるのは、このうち1つだけです。</comment>
   </data>
   <data name="Helpers_SameDictionaryExpected" xml:space="preserve">
     <value>辞書と一致しません。</value>
+    <comment>Community:誤ったディクショナリ。</comment>
   </data>
   <data name="InMemorySet_InEditMode" xml:space="preserve">
     <value>行は既に編集モードに入っています。</value>
+    <comment>Community:行はすでに編集モードです。</comment>
   </data>
   <data name="InMemorySet_CantUpdateRelationColumn" xml:space="preserve">
     <value>リレーションシップを持つ行は更新できません。</value>
+    <comment>Community:リレーションシップのある列は更新できません。</comment>
   </data>
   <data name="InMemorySet_XMLException_DataTypeAttributeNotFound" xml:space="preserve">
     <value>XML ローダー: アトリビュート 'DataType' が見つかりません。</value>
+    <comment>Community:XML ローダー： 属性 'DataType' が見つかりません。</comment>
   </data>
   <data name="Metadata_TypeNotFound" xml:space="preserve">
     <value>タイプ '{0}' が見つかりません。</value>
+    <comment>Community:型 '{0}' が見つかりません。</comment>
   </data>
   <data name="InMemorySet_WrongDictionaryIndex" xml:space="preserve">
     <value>内部エラー: インデックス '{0}' の辞書データが正しくありません。</value>
+    <comment>Community:内部エラー：インデックス '{0}' のディクショナリ データが不正です。</comment>
   </data>
   <data name="Metadata_NotCollection" xml:space="preserve">
     <value>'{0}.{1}' はコレクションではありません。</value>
+    <comment>Approved</comment>
   </data>
   <data name="InMemorySet_XMLException_InvalidBaseAttributeValue" xml:space="preserve">
     <value>XML ローダー: 'base' の属性値が正しくありません。</value>
+    <comment>Community:XML ローダー： 'base' 属性の値が正しくありません。</comment>
   </data>
   <data name="Session_InternalXPOError" xml:space="preserve">
     <value>内部 XPO エラー</value>
+    <comment>Community:XPO 内部エラー。</comment>
   </data>
   <data name="DirectSQL_CollectionMembersAreNotSupported" xml:space="preserve">
     <value>コレクション メンバーはサポートされていません。</value>
+    <comment>Community:コレクション型メンバーはサポートされていません。</comment>
   </data>
   <data name="InMemorySet_XMLException_XSselectorNodeExpected" xml:space="preserve">
     <value>XML ローダー: 'xs:selector' ノードを想定しています。</value>
+    <comment>Community:XML ローダー： ノード 'xs:selector' が必要です。</comment>
   </data>
   <data name="InMemorySet_ColumnNotFound" xml:space="preserve">
     <value>列 '{0}' が見つかりません。</value>
+    <comment>Approved</comment>
   </data>
   <data name="InTransactionLoader_ProcessReturnResultError" xml:space="preserve">
     <value>内部エラー: SelectData モードでは操作できません。</value>
+    <comment>Community:内部エラー：SelectData モードでは操作は許可されていません。</comment>
   </data>
   <data name="Loader_InternalErrorOrUnsupportedReferenceStructure" xml:space="preserve">
     <value>内部 XPO エラーまたはサポートされていない参照構造: 複合キーは子孫を持つタイプを参照してはいけません。オブジェクト タイプ '{0}'、タイプ '{1}' を解決。</value>
+    <comment>Community:XPO の内部エラー、またはサポートされていない参照構造です：複合キーは、派生クラスを持つ型を参照できません。オブジェクト型 '{0}'、解決された型 '{1}'。</comment>
   </data>
   <data name="Security_ICommandChannel_TransferringRequestsIsProhibited" xml:space="preserve">
     <value>ICommandChannel を通したリクエストの転送は、セキュリティ エンジン内で禁止されています。</value>
-  </data>
-  <data name="View_AtLeastOneFetchProperptyShouldBeDefined" xml:space="preserve">
-    <value>取得するには、少なくとも1つのプロパティの定義が必要です。</value>
+    <comment>Community:セキュリティ エンジン内では、ICommandChannel 経由の要求転送は禁止されています。</comment>
   </data>
   <data name="Security_SavingAnObjectWasProhibitedByTheRulesOfVal" xml:space="preserve">
     <value>オブジェクトの保存は検証ルールにより禁止されています。</value>
+    <comment>Community:セキュリティ ルールにより、オブジェクト '{0}' の保存は禁止されています。</comment>
   </data>
   <data name="Session_NotClassMember" xml:space="preserve">
     <value>'{0}' はクラス '{1}' のメンバーではありません。</value>
+    <comment>Approved</comment>
   </data>
   <data name="Loader_ReloadError" xml:space="preserve">
     <value>内部エラー: 指定した '{0}.{1}' はサポートされていません。</value>
+    <comment>Community:内部エラー：指定された '{0}.{1}' はサポートされていません。</comment>
   </data>
   <data name="ObjectLayer_MemberNotFound" xml:space="preserve">
     <value>メンバー '{0}.{1}' が見つかりません。</value>
+    <comment>Approved</comment>
   </data>
   <data name="InMemorySet_XMLException_ElementNodeNotFound" xml:space="preserve">
     <value>XML ローダー: 'element' のノードが見つかりません。</value>
+    <comment>Community:XML ローダー： ノード 'element' が見つかりません。</comment>
   </data>
   <data name="InMemorySet_XMLException_XSlengthExpected" xml:space="preserve">
     <value>XML ローダー: xs:length を想定しています。</value>
-  </data>
-  <data name="CriteriaAnalizer_NullTransitionMemberInfo" xml:space="preserve">
-    <value>経過的 MemberInfo は Null です。</value>
+    <comment>Community:XML ローダー： xs:length が必要です。</comment>
   </data>
   <data name="Session_ObjectModificationIsNotAllowed" xml:space="preserve">
     <value>セッションが CommitChangesToDataLayerInner 状態になっている場合、
 オブジェクトを修正できません。</value>
+    <comment>Community:セッションが CommitChangesToDataLayerInner 状態にある間は、オブジェクトを変更できません。</comment>
   </data>
   <data name="Session_MostProbablyYouAreTryingToInitiateAnObject" xml:space="preserve">
     <value>前回のオブジェクト保存操作が完了しないうちに、オブジェクトの読み込み操作を開始しようとしている可能性があります。Session.ObjectsSaved か IXPObject.OnSaved イベントが終了するまで（Session.IsObjectsSaving が true　の間）操作を延期してください。</value>
+    <comment>Community: おそらく、前のオブジェクト保存操作がまだ完了していない状態で、オブジェクト読み込み操作を開始しようとしています。Session.ObjectsSaved または IXPObject.OnSaved イベントが発生するまで、操作を延期してください（Session.IsObjectsSaving が true の間）。</comment>
   </data>
   <data name="SerializableObjectLayer_OptimisticLockFieldNotExists" xml:space="preserve">
     <value>クラス情報 '{0}' は定義済みの OptimisticLockField を含みません。</value>
+    <comment>Community:ClassInfo '{0}' に OptimisticLockField が定義されていません。</comment>
   </data>
   <data name="SerializableObjectLayer_OptimisticLockFieldInDLNotExists" xml:space="preserve">
     <value>クラス情報 '{0}' は定義済みの OptimisticLockFieldInDataLayer を含みません。</value>
+    <comment>Community:ClassInfo '{0}' に OptimisticLockFieldInDataLayer が定義されていません。</comment>
   </data>
   <data name="Common_MethodOrOperationNotImplemented" xml:space="preserve">
     <value>当メソッドあるいは操作は実装されません。</value>
+    <comment>Community:メソッドまたは操作は実装されていません。</comment>
   </data>
   <data name="InMemorySet_XMLException_ReferAttributeExpected" xml:space="preserve">
     <value>XML ローダー: 'refer' 属性を想定しています。</value>
+    <comment>Community:XML ローダー： 属性 'refer' が必要です。</comment>
   </data>
   <data name="Metadata_AssociationListExpected" xml:space="preserve">
     <value>関連付け リストまたはコレクションを想定しています: '{0}.{1}'。</value>
+    <comment>Community:関連付けリストまたはコレクションが必要です：'{0}.{1}'。</comment>
   </data>
   <data name="Session_MostProbablyYouAreTryingToInitiateAnObjectEx" xml:space="preserve">
     <value>前のオブジェクト保存操作が完了しないうちに、オブジェクトの読み込み操作を開始しようとしている可能性があります。Session.ObjectsSaved または IXPObject.OnSaved イベントが終了するまで（Session.IsObjectsSaving が true　の間）操作を延期してください。別の理由として、異なるスレッドから同じセッションで同時に作業しようとしていることが考えられます。</value>
+    <comment>Community: おそらく、前のオブジェクト読み込み操作がまだ完了していない状態で、オブジェクト読み込み操作を開始しようとしています。Session.ObjectsLoaded または IXPObject.OnLoaded イベントが発生するまで、操作を延期してください（Session.IsObjectsLoading が true の間）。この例外の別の原因として、異なるスレッドから同じセッションを同時に操作しようとしていることが考えられます。</comment>
   </data>
   <data name="Object_NullInstance" xml:space="preserve">
     <value> インターフェース仮想オブジェクトのインプリメンタが見つかりません。</value>
-  </data>
-  <data name="NestedSession_NotClonable" xml:space="preserve">
-    <value>メンバー '{0}.{1}' が操作中に変更されたため、オブジェクト階層をクローンできません。</value>
-  </data>
-  <data name="ServerModeGridSource_GroupAndAddOrRemoveIsNotAllwed" xml:space="preserve">
-    <value>アイテムのグループ化と追加 / 削除は同時にできません。</value>
+    <comment>Community:インターフェイス仮想オブジェクト '{0}' の実装元が見つかりません。</comment>
   </data>
   <data name="InMemorySet_DifferentTypes" xml:space="preserve">
     <value>PKey と FKey の列タイプが一致しません。</value>
+    <comment>Community:主キー列と外部キー列の型が一致しません。</comment>
   </data>
   <data name="Session_UnexpectedState" xml:space="preserve">
     <value>指定の SessionState.{0} はサポートされていません。</value>
-  </data>
-  <data name="SerializableObjectLayer_OLDoesNotImplementptISerializableObjectLayerEx" xml:space="preserve">
-    <value>オブジェクト レイヤーは、ISerializableObjectLayerEx を実行しません。</value>
+    <comment>Community:指定された SessionState.{0} はサポートされていません。</comment>
   </data>
   <data name="Object_DelayedPropertyContainerCannotBeAssigned" xml:space="preserve">
     <value>遅延されたカスタム プロパティ '{0}.{1}' のコンテナは指定できません。</value>
+    <comment>Community:遅延カスタム プロパティ '{0}.{1}' のコンテナーは代入できません。</comment>
   </data>
   <data name="InMemorySet_XMLException_ColumnNameIsNotSpecified" xml:space="preserve">
     <value>XML ローダー: 列名が指定されていません。</value>
+    <comment>Community:XML ローダー： 列名が指定されていません。</comment>
   </data>
   <data name="InMemorySet_XMLException_CantRestoreObjectFromXML" xml:space="preserve">
     <value>XML ローダー: オブジェクトを逆シリアル化できません。</value>
+    <comment>Community:XML ローダー： オブジェクトを逆シリアル化できません。</comment>
   </data>
   <data name="Metadata_SuppressSuspiciousMemberInheritanceCheckError" xml:space="preserve">
     <value>メンバー '{0}.{1}' とそのアトリビュート '{2}' が無視されます。同じ名前のメンバーが既にベース クラス '{3} 'で宣言されています。この例外を止めるには、DevExpress.Xpo.Metadata.ReflectionClassInfo.SuppressSuspiciousMemberInheritanceCheck を True に設定してください。</value>
+    <comment>Community:メンバー '{0}.{1}' とその属性 '{2}' は無視されます。同じ名前のメンバーが基底クラス '{3}' で既に宣言されています。この例外を抑制するには、DevExpress.Xpo.Metadata.ReflectionClassInfo.SuppressSuspiciousMemberInheritanceCheck を True に設定してください。</comment>
   </data>
   <data name="InMemorySet_XMLException_SchemaNodeNotFound" xml:space="preserve">
     <value>XML ローダー: 'schema' のノードが見つかりません。</value>
+    <comment>Community:XML ローダー： ノード 'schema' が見つかりません。</comment>
   </data>
   <data name="InMemorySet_XMLException_InvalidValueAttributeValue" xml:space="preserve">
     <value>XML ローダー: 'value' の属性値が正しくありません。</value>
+    <comment>Community:XML ローダー： 'value' 属性の値が正しくありません。</comment>
   </data>
   <data name="Session_EnteringTheX0StateFromTheX1StateIsProhibit" xml:space="preserve">
     <value>状態 '{2}' から状態 '{0}' への入力は状態 '{1}' のため禁止されています。</value>
+    <comment>Community:'{3}' の状態 '{1}' により、状態 '{2}' から状態 '{0}' への移行は禁止されています。</comment>
   </data>
   <data name="Metadata_DuplicateMappingField" xml:space="preserve">
     <value>クラス '{1}' の列 '{0}' でマッピングが重複しています。</value>
+    <comment>Community:クラス '{1}' 内で列 '{0}' へのマッピングが重複しています。</comment>
   </data>
   <data name="Session_CrossThreadFailureDetected" xml:space="preserve">
-    <value>Cross-thread operation detected. '{0}' is not a thread-safe object, please avoid using it simultaneously from different threads</value>
+    <value>スレッド間の操作が検出されました。'{0}' はスレッドセーフなオブジェクトではありません。異なるスレッドから同時に使用しないでください</value>
+    <comment>AI</comment>
   </data>
   <data name="Collections_GeneralPurposeCollectionInsteadOfRefCollection" xml:space="preserve">
     <value>の関連するコレクション プロパティの無効な実装 ' {0}。{1}' が検出されました。戻す方法 GetCollection メソッドまたはコンス トラクター XPCollection セッション、オブジェクトの持ち主 （XPMemberInfo refProperty） 経由で、コレクションを作成する必要があります</value>
+    <comment>Community:関連付けられたコレクションプロパティ '{0}.{1}' の無効な実装が検出されました。コレクションは GetCollection メソッドまたは XPCollection(Session session, object theOwner, XPMemberInfo refProperty) コンストラクターを使用して作成する必要があります。</comment>
   </data>
   <data name="Collections_WantNotDeleteFilteredAggregateCollection" xml:space="preserve">
     <value>通常、データベースに孤立化したレコードになります。クリア ' {1}。条件 ' '{0}' オブジェクトの所有者を削除する前にプロパティ</value>
-  </data>
-  <data name="ConnectionProvider_TheAutoIncrementedKeyWithX0TypeIsNotSuppor" xml:space="preserve">
-    <value>'{0}' 型はサポートされていません '{1}' を持つ、オートインクリメント ・ キー</value>
+    <comment>Community:一部のみ読み込まれた集約コレクション '{1}' を持つオブジェクト '{0}' を削除すると、孤立したオブジェクトやレコードが発生する可能性があります。</comment>
   </data>
   <data name="DroneDataStore_CommitNotSupported" xml:space="preserve">
     <value>データベース接続が構成されていないために、変更をコミットできない (スタブ データベース プロバイダーは現在使用される)。Https://help.devexpress.com/#CoreLibraries/CustomDocument2123 で記述されているデータ ストアに接続してください。</value>
+    <comment>Community:データベース接続が構成されていないため、変更をコミットできません（現在、スタブデータベースプロバイダーが使用されています）。https://docs.devexpress.com/XPO/2123/connect-to-a-data-store の説明に従って、データストアに接続してください</comment>
   </data>
   <data name="Filtering_TheIifFunctionOperatorRequiresThree" xml:space="preserve">
     <value>'Iif' 関数演算子は 3 つ以上の引数が必要です。引数の数を奇数にする必要があります</value>
+    <comment>Community:'Iif' 関数演算子には 3 個以上の引数が必要です。引数の数は奇数でなければなりません。</comment>
   </data>
   <data name="Filtering_TheTypeNameArgumentOfTheX0FunctionIsNotFound" xml:space="preserve">
     <value>'{0}' 関数の 'typeName' 引数が見つかりません</value>
+    <comment>Community:関数 '{0}' の 'typeName' 引数が見つかりません。</comment>
   </data>
   <data name="Generator_TheUseOfATopLevelSingleAggregateIsProhibit" xml:space="preserve">
     <value>トップ レベル '単一' 集計の使用は禁止されています</value>
+    <comment>Community:トップレベルの 'Single' 集計の使用は禁止されています。</comment>
   </data>
   <data name="Generator_TheUseOfNestedSingleAggregatesIsProhibited" xml:space="preserve">
     <value>の入れ子になった '単一' 集計の使用は禁止されています</value>
+    <comment>Community:入れ子の 'Single' 集計の使用は禁止されています。</comment>
   </data>
   <data name="InMemory_IsReadOnly" xml:space="preserve">
     <value>書き込みはサポートされていません</value>
+    <comment>Community:書き込みはサポートされていません。</comment>
   </data>
   <data name="LinqToXpo_DuplicateJoinOperatorFound" xml:space="preserve">
     <value>重複結合演算子が見つかりません</value>
+    <comment>Community:重複する結合演算子が見つかりました。</comment>
   </data>
   <data name="Metadata_AmbiguousClassName" xml:space="preserve">
     <value>あいまいな型名 '{0}' 型 '{1}' と型 '{2}' の間の ClassInfo を解決不可能します。</value>
+    <comment>Community:型名 '{0}' は型 '{1}' と型 '{2}' の間で曖昧なため、ClassInfo を解決できません</comment>
   </data>
   <data name="Metadata_AssociationInvalid_NonPersistentClassInTheAssociation" xml:space="preserve">
     <value>関連属性のメンバーを使用できません ' {0}。{1}' クラス '{2}' は永続的ではないためです</value>
+    <comment>Community:クラス '{2}' が永続化対象ではないため、メンバー '{0}.{1}' に関連付け属性を使用できません。</comment>
   </data>
   <data name="Metadata_ConverterOnKeyOrReference" xml:space="preserve">
     <value>、ValueConverter 属性に適用することはできません、' {0}。{1}' オブジェクトのキーまたは別のオブジェクトへの参照を表すプロパティ</value>
+    <comment>Community:オブジェクトのキーまたは別のオブジェクトへの参照を表すプロパティ '{0}.{1}' に、ValueConverter 属性を適用できません。</comment>
   </data>
   <data name="MetaData_PersistentReferenceFound" xml:space="preserve">
     <value>永続的なクラス '{0}' を持つ永続的な非固有の操作が実行されます。</value>
+    <comment>Community:永続クラス '{0}' に対して、非永続クラス専用の操作が実行されています</comment>
   </data>
   <data name="MetaData_PropertyIsDuplicatedInIndexDeclaration" xml:space="preserve">
     <value>'{0}' プロパティに複製されて、' {1} {2} {3}' {4} インデックス宣言</value>
+    <comment>Community:{4} '{1}{2}{3}' のインデックス宣言で、プロパティ '{0}' が重複しています。</comment>
   </data>
   <data name="PersistentAliasExpander_NonPersistentCriteriaThisValueMember" xml:space="preserve">
     <value>は、非永続的なプロパティ '{1}' を使用している基準"{0}"を使用してデータ ストアを照会できません。ください、使用していた '{0}'、ValueMember として参照場合、空の ValueMember 代わりに使用します</value>
+    <comment>Community:非永続プロパティ '{1}' を使用する条件 "{0}" では、データ ストアをクエリできません。ルックアップの ValueMember として '{0}' を使用していた場合は、代わりに空の ValueMember を使用してください。</comment>
   </data>
   <data name="Security_SavingAnObjectWasProhibitedByTheRulesWProp" xml:space="preserve">
     <value>省、' {0}。{1}' プロパティの入力規則で禁止されています</value>
+    <comment>Community:セキュリティ ルールにより、プロパティ '{0}.{1}' の保存は禁止されています。</comment>
   </data>
-  <data name="Session_DictConstractor" xml:space="preserve">
-    <value>セッション (XPDictionary ディクショナリ) コンス トラクターを使用する場合、Session.Connect メソッドを呼び出す前に有効な Session.ConnectionString を指定する必要があります</value>
+  <data name="LinqToXpo_X0OperatorAfterSkipOrTakeIsNotSupported" xml:space="preserve">
+    <value>Skip または Take の後の {0} はサポートされていません。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="LinqToXpo_SpecifiedJoinKeySelectorsNotCompatibleX0X1" xml:space="preserve">
+    <value>結合キーセレクター '{0}' と '{1}' は互換性がありません。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="LinqToXpo_X0OverGroupingIsNotSupported" xml:space="preserve">
+    <value>グループ化の結果に対する {0} はサポートされていません。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="LinqToXpo_X0WithSkipOrTakeOrGroupingIsNotSupported" xml:space="preserve">
+    <value>Skip、Take、またはグループ化を伴う {0} はサポートされていません。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="LinqToXpo_X0WithSoManyParametersIsNotSupported" xml:space="preserve">
+    <value>この数のパラメーターを持つ {0} はサポートされていません。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="XpoServerMode_NonPersistentIsNotSupported" xml:space="preserve">
+    <value>サーバー モードのコレクションでは、非永続クラス '{0}' を使用できません</value>
+    <comment>AI</comment>
+  </data>
+  <data name="LinqToXpo_TheCallExpressionXPQueryX0" xml:space="preserve">
+    <value>呼び出し式の最初の引数には XPQuery が必要です：{0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="View_AtLeastOneFetchPropertyShouldBeDefined" xml:space="preserve">
+    <value>取得用に少なくとも 1 つのプロパティを定義する必要があります。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="InMemoryFull_CannotPrepareQueryPlanX0" xml:space="preserve">
+    <value>抽出条件 '{0}' が無効なため、クエリ プランを作成できません。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="XPBindingSource_BadClassInfo_Dictionary" xml:space="preserve">
+    <value>ObjectClassInfo を変更できません。そのディクショナリが現在の Dictionary と一致しません。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="XPBindingSource_BadClassInfo_DataSourceDictionary" xml:space="preserve">
+    <value>ObjectClassInfo を変更できません。そのディクショナリが DataSource のディクショナリと一致しません。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="XPBindingSource_BadClassInfo_DataSource" xml:space="preserve">
+    <value>ObjectClassInfo を変更できません。DataSource には独自の ClassInfo があります。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="XPBindingSource_BadObjectType_DataSource" xml:space="preserve">
+    <value>ObjectType を変更できません。DataSource には独自の ClassInfo があります。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="CannotConvertWindowsTimeZoneIdToIanaTimeZoneId" xml:space="preserve">
+    <value>Windows タイムゾーン ID を IANA タイムゾーン ID に変換できません。変換ロジックを提供するために、ConnectionProviderSql.MapWindowsToIanaTimeZoneId デリゲートを設定してください。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="SqlConnectionProvider_CannotCreateAColumnForTheX0FieldWithTheX1D" xml:space="preserve">
+    <value>既定値 '{1}' を持つフィールド '{0}' の列を作成できません。このフィールドに別の既定値を指定してください</value>
+    <comment>AI</comment>
+  </data>
+  <data name="CriteriaAnalyzer_PathNotFound" xml:space="preserve">
+    <value>パス {0}-&gt;{1} が見つかりません。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="CriteriaAnalyzer_ClassesAreNotAssignable" xml:space="preserve">
+    <value>クラス '{0}' と '{1}' は相互に代入できません。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="LinqToXpo_ComplexDataSelectionIsNotSupportedPerhapsY" xml:space="preserve">
+    <value>複雑なデータ選択はサポートされていません。セレクターで複雑なサブクエリを使用している可能性があります。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="ServiceCollectionExtensions_ConnectionPoolCannotBeUsed" xml:space="preserve">
+    <value>Simple Data Layer では接続プールを使用できません</value>
+    <comment>AI</comment>
+  </data>
+  <data name="ServiceCollectionExtensions_ConnectionStringEmpty" xml:space="preserve">
+    <value>インメモリでもカスタムでもないデータ ストアを使用する場合、接続文字列を空にすることはできません</value>
+    <comment>AI</comment>
+  </data>
+  <data name="CollectClassInfos_CouldNotLoadAssembly" xml:space="preserve">
+    <value>アセンブリ '{0}' から ClassInfos を収集できませんでした。このアセンブリのクラスを使用すると、ThreadSafeDataLayer が InvalidOperationException をスローする可能性があります。詳細については InnerException を参照してください。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="ImageValueConverter_NotPresent" xml:space="preserve">
+    <value>'System.Drawing.Common' アセンブリ内に 'System.Drawing.ImageConverter' クラスが見つかりませんでした。System.Drawing.Common 5.0 以降を使用してください。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="JsonConverter_CouldNotAssignPropertyValue" xml:space="preserve">
+    <value>'{0}' のプロパティ値を割り当てることができませんでした。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="JsonConverter_CouldNotFindAppropriateConstructor" xml:space="preserve">
+    <value>型 '{0}' に適したコンストラクターが見つかりませんでした。パラメーターなしのコンストラクター、または XPDictionary オブジェクトをパラメーターとして受け取るコンストラクターが必要です。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="JsonConverter_CouldNotResolvePropertyType" xml:space="preserve">
+    <value>'{0}' のプロパティの型を解決できませんでした。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="LinqToXpo_CurrentExpressionWithX0IsNotSupported" xml:space="preserve">
+    <value>{0} を含む現在の式はサポートされていません。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="ServiceCollectionExtensions_EntityTypesEmpty" xml:space="preserve">
+    <value>EntityTypes は null ではなく、少なくとも 1 つの項目を含む必要があります</value>
+    <comment>AI</comment>
+  </data>
+  <data name="LinqToXpo_GroupingWithACustomComparerIsNotSupported" xml:space="preserve">
+    <value>カスタム比較子を使用したグループ化はサポートされていません。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="LinqToXpo_CachedExpressionIsIncompatible" xml:space="preserve">
+    <value>互換性のない式です。式はコンパイラーによって生成され、静的な引数のみを含んでいる必要があります。静的でない引数を渡すには、CachedExpression メソッドの a1、a2、a3 パラメーターを使用できます。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="LinqToXpo_IncorrectDeclaringTypeX0InTheMethodCallQue" xml:space="preserve">
+    <value>メソッド呼び出しで、メソッドを宣言している型 '{0}' が正しくありません。型 'System.Linq.Queryable' または 'System.Linq.Enumerable' が必要です。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="Async_InternalErrorAsyncActionIsAlreadyDisposed" xml:space="preserve">
+    <value>内部エラー：非同期アクションはすでに破棄されています。XPO の問題が原因である可能性があります。DevExpress サポートチームにお問い合わせください。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="JsonConverter_ODataType_Mismatch" xml:space="preserve">
+    <value>無効な '@odata.type' アノテーションです：'{0}'。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="CreateCollection_InvalidCastException" xml:space="preserve">
+    <value>プロパティ '{2}.{3}' での '{0}' から '{1}' への無効なキャスト。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="Async_CanChangeViewProperties" xml:space="preserve">
+    <value>XPInstantFeedbackView がすでにグリッドで使用されている場合、そのプロパティは変更できません。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="ServerModeGridSource_GroupAndAddOrRemoveIsNotAllowed" xml:space="preserve">
+    <value>グループ化と項目の追加または削除を同時に行うことはできません。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="CriteriaAnalyzer_NullJoinClassInfo" xml:space="preserve">
+    <value>JoinClassInfo は null です。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="CriteriaAnalyzer_EmptyJoinOperandId" xml:space="preserve">
+    <value>JoinOperandId は空です。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="LinqToXpo_LambdaExpressionIsExpectedX0" xml:space="preserve">
+    <value>ラムダ式が必要です：{0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="LinqToXpo_DoesNotSupportNestedJoinsWithLevel" xml:space="preserve">
+    <value>LinqToXpo は、2 段階を超える入れ子の結合をサポートしていません。この制限は、クエリ内の結合の総数には影響しません。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="Metadata_NonPersistentKey" xml:space="preserve">
+    <value>非永続キー '{0}.{1}' が見つかりました。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="Metadata_NullableAttributeNotApplicable" xml:space="preserve">
+    <value>クラス {1} のメンバー {0} は、永続化対象ではない、エイリアスである、多対多のエイリアスである、またはオブジェクト参照型であるため、Nullable 属性を適用できません。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="NestedSession_NotCloneable" xml:space="preserve">
+    <value>操作中にメンバー '{0}.{1}' が変更されたため、オブジェクト階層を複製できません。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="SerializableObjectLayer_OLDoesNotImplementISerializableObjectLayerEx" xml:space="preserve">
+    <value>オブジェクト レイヤーは ISerializableObjectLayerEx を実装していません。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="LinqToXpo_QueryWithAppliedTheSkipOrTheTakeOperations" xml:space="preserve">
+    <value>Skip または Take 操作が適用されたクエリは、結合に使用できません。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="LinqToXpo_SequenceContainsMoreThanOneElement" xml:space="preserve">
+    <value>シーケンスに複数の要素が含まれています。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="LinqToXpo_SequenceContainsNoMatchingElement" xml:space="preserve">
+    <value>シーケンスに一致する要素が含まれていません。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="LinqToXpo_SessionIsNull" xml:space="preserve">
+    <value>Session は null です。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="LinqToXpo_SortingIsNotSupportedForSelectManyOperation" xml:space="preserve">
+    <value>多対多コレクションに対する SelectMany 操作では、並べ替えはサポートされていません。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="InMemoryFull_TableNotFound" xml:space="preserve">
+    <value>テーブル '{0}' が見つかりません。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="LinqToXpo_MethodX0ForX1IsNotSupported" xml:space="preserve">
+    <value>{1} ではメソッド '{0}' はサポートされていません。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="LinqToXpo_TheX0MethodIsNotSupported" xml:space="preserve">
+    <value>{0} メソッドはサポートされていません。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="ConnectionProvider_TheAutoIncrementedKeyWithX0TypeIsNotSupport" xml:space="preserve">
+    <value>'{0}' 型の自動増分キーは '{1}' ではサポートされていません。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="LinqToXpo_TheCallExpressionIsExpectedX0" xml:space="preserve">
+    <value>呼び出し式が必要です：{0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="LinqToXpo_TheCallExpressionGenericReturnTypeX0" xml:space="preserve">
+    <value>呼び出し式の戻り値の型はジェネリック型である必要があります：{0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="LinqToXpo_TheCallExpressionReturnTypeX0" xml:space="preserve">
+    <value>呼び出し式には戻り値の型が必要です：{0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="CustomAggregate_DoesNotImplementInterface" xml:space="preserve">
+    <value>カスタム集計関数 '{0}' はインターフェイス '{1}' を実装していません。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="CustomAggregate_NotFound" xml:space="preserve">
+    <value>カスタム集計関数 '{0}' は登録されていません。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="InMemory_DataSetUncommitted" xml:space="preserve">
+    <value>'data' パラメーターには、未確定の変更を含む DataSet が格納されています。DataSetDataStore クラスの新しいインスタンスを作成する前に、DataSet.AcceptChanges メソッドを呼び出してください。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="ASE_CommandNotAllowedWithinMultiStatementTransaction" xml:space="preserve">
+    <value>このデータベースでは、トランザクション内でのスキーマの作成や変更はサポートされていません。この操作を実行するには、トランザクション内でのスキーマ変更をサポートするようにデータベースを構成するか、スキーマ更新時にトランザクションを無効にする必要があります。そのためには、ExecuteUpdateSchemaInTransaction = false（現在のプロバイダーインスタンスの場合）、または GlobalExecuteUpdateSchemaInTransaction = false（プロバイダーのすべてのインスタンスの場合）をフィールドに設定してください。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="LinqToXpo_TheDeclaringTypeAssemblyNamePropertyIsEmpty" xml:space="preserve">
+    <value>DeclaringTypeAssemblyName プロパティは空です。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="LinqToXpo_TheDeclaringTypeNamePropertyIsEmpty" xml:space="preserve">
+    <value>DeclaringTypeName プロパティは空です。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="LinqToXpo_ElemAtOperationIsNotSupportedWithoutSorting" xml:space="preserve">
+    <value>並べ替えなしの ElementAt 操作はサポートされていません。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="InitOperator_DeserializationProhibitedDueSecurityIssue" xml:space="preserve">
+    <value>安全でない型が含まれているため、式を逆シリアル化できません。安全でない型の逆シリアル化は禁止されています。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="LinqToXpo_ExpressionX0IsNotSupportedInX1" xml:space="preserve">
+    <value>{1} では式がサポートされていません：{0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="LinqToXpo_ExpressionX0IsNotSupported" xml:space="preserve">
+    <value>式はサポートされていません：{0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="Metadata_FetchOnlyAttributeNotApplicable" xml:space="preserve">
+    <value>対象メンバーが永続化対象ではない、エイリアスである、多対多のエイリアスである、キーである、または入れ子の構造体の一部であるため、FetchOnly 属性を {0}.{1} に適用できません。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="Metadata_FetchOnlyAttributeNotApplicableToReference" xml:space="preserve">
+    <value>対象メンバーがオブジェクト参照型であるため、FetchOnly 属性を {0}.{1} に適用できません。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="LinqToXpo_TheJoinWithManyTablesSimultaneouslyInASing" xml:space="preserve">
+    <value>単一の演算子で複数のテーブルを結合する操作はサポートされていません。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="LinqToXpo_TheLambdaExpressionWithSuchParametersIsNot" xml:space="preserve">
+    <value>このようなパラメーターを持つラムダ式はサポートされていません：{0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="LinqToXpo_SkipOperationIsNotSupportedWithoutSorting" xml:space="preserve">
+    <value>並べ替えなしの Skip 操作はサポートされていません。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="PostgreSQL_CommandPoolNotSupported" xml:space="preserve">
+    <value>指定された CommandPoolBehavior.{0} は PosgreSQL {1} でサポートされていません。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="LinqToXpo_WithDeletedOptionNotSupported" xml:space="preserve">
+    <value>XPQuery が DataLayer で初期化されているため、WithDeleted オプションはサポートされていません。WithDeleted オプションを使用するには、XPQuery(Session) または XPQuery(Session, Boolean) コンストラクターを使用してください。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="XpoDefault_CustomGuidGenerationHandlerCannotBeNull" xml:space="preserve">
+    <value>XpoDefault.CustomGuidGenerationHandler フィールドの値は null です。XpoDefault.GuidGenerationMode フィールドを 'Custom' に設定する場合は、このフィールドにカスタム デリゲートを割り当ててください。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="PostgreSQL_LegacyGuidDetected" xml:space="preserve">
+    <value>この例外を回避するには、DevExpress.Xpo.DB.PostgreSqlConnectionProvider の UseLegacyGuidSupport フィールドまたは静的 GlobalUseLegacyGuidSupport フィールドを 'true' に設定してください。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="CriteriaAnalyzer_TopLevelAggregateNotSupported" xml:space="preserve">
+    <value>最上位の集約は条件で使用できません。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="CriteriaAnalyzer_NullTransitionMemberInfo" xml:space="preserve">
+    <value>遷移用 MemberInfo は null です。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="ServiceCollectionExtensions_NoConstructor" xml:space="preserve">
+    <value>型 {0} にパラメーター {1} を持つコンストラクターがありません。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="JsonConverter_UnexpectedToken" xml:space="preserve">
+    <value>位置 {1} に予期しないトークン '{0}' があります。'StartObject' が必要です。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="VistaDB_UpdatingSchemaIsForbiddenWhileExplicitTran" xml:space="preserve">
+    <value>明示的なトランザクションが開いている間は、スキーマの更新は禁止されています。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="Session_DictConstructor" xml:space="preserve">
+    <value>Session(XPDictionary dictionary) コンストラクターを使用する場合は、Session.Connect メソッドを呼び出す前に、必ず有効な Session.ConnectionString を指定する必要があります。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="Metadata_YouCannotApplyTheMapInheritanceParentTable" xml:space="preserve">
+    <value>永続化対象の親クラスを持たないクラスには、パラメーター値が ParentTable の MapInheritance 属性を適用できません。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="Async_CommandChannelDoesNotImplementICommandChannelAsync" xml:space="preserve">
+    <value>コマンドチャネル '{0}' は 'DevExpress.Xpo.Helpers.ICommandChannelAsync' インターフェイスをサポートしていません。このインターフェイスを実装するか、互換性のある別のコマンドチャネルを使用してください。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="WebApi_ICacheToCacheCommunicationCore_NotImplemented" xml:space="preserve">
+    <value>接続プロバイダー '{0}' は 'DevExpress.Xpo.DB.ICacheToCacheCommunicationCore' インターフェイスをサポートしていません。'DevExpress.Xpo.DB.DataCacheRoot' インスタンスでラップしてください。詳細については、次のヘルプ トピックを参照してください：https://docs.devexpress.com/XPO/402182。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="Async_ConnectionProviderDoesNotImplementIDataStoreAsync" xml:space="preserve">
+    <value>接続プロバイダー '{0}' は 'DevExpress.Xpo.DB.IDataStoreAsync' インターフェイスをサポートしていません。このインターフェイスを実装するか、互換性のある別の接続プロバイダーを使用してください。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="Async_DataLayerDoesNotImplementIDataLayerAsync" xml:space="preserve">
+    <value>データレイヤー '{0}' は 'DevExpress.Xpo.IDataLayerAsync' インターフェイスをサポートしていません。このインターフェイスを実装するか、互換性のある別のデータレイヤーを使用してください。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="Async_ObjectLayerDoesNotImplementIObjectLayerAsync" xml:space="preserve">
+    <value>オブジェクトレイヤーは 'DevExpress.Xpo.IObjectLayerAsync' インターフェイスをサポートしていません。クラス '{0}' にこのインターフェイスを実装するか、互換性のある別のオブジェクトレイヤーを使用してください。</value>
+    <comment>AI</comment>
   </data>
 </root>

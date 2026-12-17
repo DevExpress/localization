@@ -81,7 +81,7 @@
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ReportWizard_SelectDataSourceOption_AddDataSource" xml:space="preserve">
-    <value>Byvoeging van 'n databron</value>
+    <value>Voeg databron by</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.DocumentDialogSelectSourceSelection" xml:space="preserve">
@@ -277,7 +277,7 @@
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ReportDesignAnalyzer_SelectedChangesCount" xml:space="preserve">
-    <value>{0} wysigings gekies</value>
+    <value>Gekose wysigings: {0}</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ReportDesignAnalyzer_PropertyUnavailable" xml:space="preserve">
@@ -344,10 +344,6 @@
   </data>
   <data name="AIIntegrationStringId.ReportErrorsAnalyzer_AnalyzingErrors" xml:space="preserve">
     <value>Probleme word ontleed...</value>
-    <comment>AI</comment>
-  </data>
-  <data name="AIIntegrationStringId.ReportDesignAnalyzer_BadgeApplied" xml:space="preserve">
-    <value>Toegepas</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ReportDesignAnalyzer_ApplyFixesTransaction" xml:space="preserve">
@@ -490,10 +486,6 @@ Die soekteks kom uit die gebruikerboodskap.</value>
     <value>Kon '{0}' nie toepas nie: {1}</value>
     <comment>AI</comment>
   </data>
-  <data name="AIIntegrationStringId.ReportDesignAnalyzer_FailedToApplyBatch" xml:space="preserve">
-    <value>Kon die goedgekeurde groep nie toepas nie: {0}</value>
-    <comment>AI</comment>
-  </data>
   <data name="AIIntegrationStringId.ReportDesignAnalyzer_FailedToPrepareChange" xml:space="preserve">
     <value>Kon nie 'n wysiging op '{0}' voorberei nie: {1}</value>
     <comment>AI</comment>
@@ -511,11 +503,11 @@ Die soekteks kom uit die gebruikerboodskap.</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.PromptToExpressionSystemPrompt" xml:space="preserve">
-    <value>Genereer 'n uitdrukkingstekenreeks op grond van die gebruiker se instruksie. Gebruik die sintaksis van DevExpress Criteria Language. Skryf slegs die uitdrukkingstekenreeks; geen tekskommentaar word toegelaat nie. Voorbeeld: `Log([Length Cm]) + 2`. Die volgende funksies is beskikbaar: {0}; Die volgende kolomme is beskikbaar: {1}; Die volgende konstantes is beskikbaar: {2}; Die volgende parameters is beskikbaar: {3}; Die huidige uitdrukking is `{4}`; U kan óf 'n nuwe uitdrukking skep óf die huidige een wysig;</value>
+    <value>Genereer 'n uitdrukkingstring op grond van die gebruiker se opdrag. Gebruik die sintaksis van DevExpress Criteria Language. Skryf slegs die uitdrukkingstring; geen tekskommentaar word toegelaat nie. Voorbeeld: `Log([Length Cm]) + 2`. Om 'n versamelingskolom te aggregeer, gebruik `[Collection][Condition].Aggregate(Expression)`; die voorwaarde kan leeg wees, byvoorbeeld: `[Items][].Sum([Amount]) &gt; 100` of `[Items][[Status] = 'Shipped'].Count() &gt; 2`. `[Collection][Condition]` sonder 'n aggregaat kontroleer of 'n ooreenstemmende item bestaan. Die volgende funksies is beskikbaar: {0}; Die volgende kolomme is beskikbaar: {1}; Die volgende konstantes is beskikbaar: {2}; Die volgende parameters is beskikbaar: {3}; Die huidige uitdrukking is `{4}`; U kan óf 'n nuwe uitdrukking skep óf die huidige een wysig;</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.PromptToFilterSystemPrompt" xml:space="preserve">
-    <value>Genereer 'n filtertekenreeks op grond van die gebruiker se instruksie. Gebruik die sintaksis van DevExpress Criteria Language. Skryf slegs die filtertekenreeks; geen tekskommentaar word toegelaat nie. Voorbeeld: `Log([Length Cm]) Between (10, 20) And [Hirsch Index] &gt;= 30`. Die volgende funksies is beskikbaar: {0}; Die volgende kolomme is beskikbaar: {1}; Die volgende konstantes is beskikbaar: {2}; Die volgende parameters is beskikbaar: {3}; Die huidige filtertekenreeks is `{4}`; U kan óf 'n nuwe uitdrukking skep óf die huidige een wysig;</value>
+    <value>Genereer 'n filterstring op grond van die gebruiker se opdrag. Gebruik die sintaksis van DevExpress Criteria Language. Skryf slegs die filterstring; geen tekskommentaar word toegelaat nie. Voorbeeld: `Log([Length Cm]) Between (10, 20) And [Hirsch Index] &gt;= 30`. Om 'n versamelingskolom te aggregeer, gebruik `[Collection][Condition].Aggregate(Expression)`; die voorwaarde kan leeg wees, byvoorbeeld: `[Items][].Sum([Amount]) &gt; 100` of `[Items][[Status] = 'Shipped'].Count() &gt; 2`. `[Collection][Condition]` sonder 'n aggregaat kontroleer of 'n ooreenstemmende item bestaan. Die volgende funksies is beskikbaar: {0}; Die volgende kolomme is beskikbaar: {1}; Die volgende konstantes is beskikbaar: {2}; Die volgende parameters is beskikbaar: {3}; Die huidige filterstring is `{4}`; U kan óf 'n nuwe uitdrukking skep óf die huidige een wysig;</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ToolsGetTargetsToolName" xml:space="preserve">
@@ -815,6 +807,266 @@ Gebruiker se ROL: {1}</value>
   </data>
   <data name="AIIntegrationStringId.ReportWizard_AIGeneratedLabel" xml:space="preserve">
     <value>KI-gegenereer</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ChangeKindConvert" xml:space="preserve">
+    <value>Omskakeling</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertStructureLabel" xml:space="preserve">
+    <value>Struktuur</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertLocationLabel" xml:space="preserve">
+    <value>Posisie</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertSizeLabel" xml:space="preserve">
+    <value>Grootte</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertCellMappingLabel" xml:space="preserve">
+    <value>Selkoppeling</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertOldStructureFormat" xml:space="preserve">
+    <value>{0} kontroles</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertNewStructureFormat" xml:space="preserve">
+    <value>Rye: {0} × Kolomme: {1}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertRowLabelFormat" xml:space="preserve">
+    <value>Ry {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertColumnLabelFormat" xml:space="preserve">
+    <value>Kolom {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertCellConvertedTooltip" xml:space="preserve">
+    <value>Die kontrole word deur hierdie sel vervang: die teks en voorkoms daarvan word na die sel gekopieer.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertCellMovedTooltip" xml:space="preserve">
+    <value>Die kontrole word sonder veranderinge in hierdie sel verskuif.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_UnsupportedControlType" xml:space="preserve">
+    <value>Nie-ondersteunde kontroletipe '{0}'.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_ContainerNotFound" xml:space="preserve">
+    <value>Teikenhouer '{0}' is nie gevind nie.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_EmptyRemovedPath" xml:space="preserve">
+    <value>RemovedObjectPaths mag nie leë paaie bevat nie.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_TooFewControls" xml:space="preserve">
+    <value>Minstens twee kontroles is nodig om 'n tabel te bou.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_ControlNameRequired" xml:space="preserve">
+    <value>ControlName is verpligtend.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_ControlNameExists" xml:space="preserve">
+    <value>'n Kontrole met die naam '{0}' bestaan reeds.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_CellNameExists" xml:space="preserve">
+    <value>'n Kontrole met die naam '{0}' bestaan reeds, en die tabel benodig hierdie naam vir een van sy selle.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_SourceNotFound" xml:space="preserve">
+    <value>'{0}' is nie gevind nie of is nie 'n direkte kind van '{1}' nie.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_DuplicateRemovedPath" xml:space="preserve">
+    <value>'{0}' word meer as een keer in RemovedObjectPaths gelys.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_NestedNotRemoved" xml:space="preserve">
+    <value>'{0}' word as 'n geneste kontrole gebruik, maar word nie in RemovedObjectPaths gelys nie.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_NestedPlacedTwice" xml:space="preserve">
+    <value>'{0}' word in meer as een sel geplaas.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_SourceControlInvalid" xml:space="preserve">
+    <value>Die eienskappe van 'n sel kan slegs van 'n omgeskakelde etiket wat deur 'n enkele sel gebruik word en nie in 'n sel verskuif word nie, gekopieer word: '{0}'.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_CellControlRequired" xml:space="preserve">
+    <value>'n Sel kan na slegs een omgeskakelde kontrole verwys: óf om dit te verskuif (NestedControlObjectPath) óf om dit te vervang (SourceControlObjectPath). 'n Sel wat na geeneen verwys nie, bly leeg.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_RowsRequired" xml:space="preserve">
+    <value>Rows is verpligtend en moet minstens een ry bevat.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_RowNotDefined" xml:space="preserve">
+    <value>Elke ry moet gedefinieer wees en minstens een sel bevat.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_CellNotDefined" xml:space="preserve">
+    <value>Elke sel moet gedefinieer wees.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_RowsNotUniform" xml:space="preserve">
+    <value>Die som van die selbreedtes in elke ry moet gelyk wees aan die breedte van die tabel.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_CellCountMismatch" xml:space="preserve">
+    <value>Die selle wat na 'n omgeskakelde kontrole verwys, moet in getal met RemovedObjectPaths ooreenstem.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_SizesInvalid" xml:space="preserve">
+    <value>Elke ry moet 'n positiewe waarde vir HeightF hê en elke sel 'n positiewe waarde vir WidthF, en die som van die ryhoogtes moet gelyk wees aan die hoogte van die tabel.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_RowSpanInvalid" xml:space="preserve">
+    <value>'n Sel wat oor verskeie rye strek (RowSpan groter as 1), moet 'n etiket (SourceControlObjectPath) vervang, binne die tabel pas en in elke ry waaroor dit strek 'n leë sel op dieselfde posisie en met dieselfde breedte hê.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_BoundsInvalid" xml:space="preserve">
+    <value>Properties moet numeriese waardes vir X, Y, WidthF en HeightF bevat.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_StyleError_StyleNotFound" xml:space="preserve">
+    <value>Styl '{0}' is nie gevind nie.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_StyleError_StylesNotSupported" xml:space="preserve">
+    <value>'{0}' ondersteun nie style nie.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_StyleError_NotStylePriorityFlag" xml:space="preserve">
+    <value>'{0}' is nie 'n StylePriority-vlag nie.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_StyleError_NotAppearanceProperty" xml:space="preserve">
+    <value>'{0}' is nie 'n voorkomseienskap van '{1}' nie.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_StyleError_NameReferenced" xml:space="preserve">
+    <value>Verslagkontroles verwys reeds na 'n styl met die naam '{0}'.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_ValueNone" xml:space="preserve">
+    <value>(geen)</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_ValueInherited" xml:space="preserve">
+    <value>(oorgeërf)</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_WouldChangeAppearanceFormat" xml:space="preserve">
+    <value>Nie toegepas nie: dit sou verander hoe die verslag lyk ({0}).</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_NotAppliedRequirementFormat" xml:space="preserve">
+    <value>Nie toegepas nie omdat "{0}", waarvan dit afhanklik is, nie toegepas is nie.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_NotAppliedBatchFailedFormat" xml:space="preserve">
+    <value>Nie toegepas nie omdat 'n ander verandering in dieselfde stap misluk het: {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardApplyStyleFormat" xml:space="preserve">
+    <value>Pas styl toe: {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardMoveToContainerFormat" xml:space="preserve">
+    <value>Skuif gedeelde formatering na {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardRemoveOwnValuesFormat" xml:space="preserve">
+    <value>Verwyder eie {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardStyleControlsFormat" xml:space="preserve">
+    <value>Laat style {0} stel</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardControlsLabelFormat" xml:space="preserve">
+    <value>Kontroles ({0})</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardMoreFormat" xml:space="preserve">
+    <value>{0} en nog {1}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardRelyOnStyleFormat" xml:space="preserve">
+    <value>Steun op styl: {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardApplyStyleDescriptionFormat" xml:space="preserve">
+    <value>Ken styl {0} aan hierdie kontroles toe: wat die styl verskaf, word nou daaruit verkry. Die verslag lyk dieselfde.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CleanupExplanationFormat" xml:space="preserve">
+    <value>Verwyder hierdie kontroles se eie waardes of stylprioriteitinstellings wat geen uitwerking op die drukuitset het nie, sodat die wysiging van styl {0} hulle verander. Die verslag lyk dieselfde.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_SmartTagDisplayName" xml:space="preserve">
+    <value>Optimaliseer met KI</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CategoryConvertLabelsToTables" xml:space="preserve">
+    <value>Skakel aangrensende kontroles na tabelle om</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_SelectCategories" xml:space="preserve">
+    <value>Kies optimaliserings</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_AnalyzingReport" xml:space="preserve">
+    <value>U verslag word ontleed...</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_OptimizationFailed" xml:space="preserve">
+    <value>Verslagoptimalisering het misluk. Probeer asseblief weer.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_ReviewWindowTitle" xml:space="preserve">
+    <value>Hersien veranderinge</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CategoryFixDataAlignment" xml:space="preserve">
+    <value>Gebruik tipegebaseerde teksbelyning in tabelkolomme</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CategoryCreateStyles" xml:space="preserve">
+    <value>Ruim die formatering van verslagkontroles op</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_ResultTitle" xml:space="preserve">
+    <value>Optimaliseringsresultaat</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_NoSuggestionsFound" xml:space="preserve">
+    <value>Geen optimaliseringsvoorstelle</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_NoSuggestionsFoundDescription" xml:space="preserve">
+    <value>KI-aangedrewe verslagontleding stel geen veranderinge voor op grond van die huidige verslagkonfigurasie en die optimaliseringsgebiede wat u gekies het nie.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_AIGeneratedContent" xml:space="preserve">
+    <value>Bevat KI-gegenereerde inhoud</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_UnnamedControl" xml:space="preserve">
+    <value>(naamlose kontrole)</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_NotProposedRowsFormat" xml:space="preserve">
+    <value>{0} Geraak: {1}.</value>
     <comment>AI</comment>
   </data>
 </root>

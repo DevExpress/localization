@@ -291,7 +291,7 @@
   </data>
   <data name="InvalidApplicationVersion" xml:space="preserve">
     <value>Ongeldige aanvraag versie op '{0} "</value>
-    <comment>Community:Niet-geldige toepassingsversie op '{0}'</comment>
+    <comment>Community:Ongeldige toepassingsversie op '{0}'</comment>
   </data>
   <data name="IsNotValidNamespacePrefixDescription" xml:space="preserve">
     <value>'{0}' is geen geldige namespace prefix beschrijving</value>
@@ -323,11 +323,7 @@
   </data>
   <data name="NameAndValueCollectionsShouldHaveEqualLengths" xml:space="preserve">
     <value>Namen en waarden collecties moeten gelijke lengten</value>
-    <comment>Community:De collecties met namen en waarden moeten even lang zijn</comment>
-  </data>
-  <data name="NodeContainsDuplicatedChildNodes" xml:space="preserve">
-    <value>De '{0}' node bevat twee kind-nodes met de '{1}' waarde in het belangrijkste kenmerk. \ r \ n Node1: '{2}' \ r \ n Tak2: "{3} '</value>
-    <comment>Community:Het knooppunt '{0}' bevat twee onderliggende knooppunten met de waarde '{1}' in het sleutelattribuut. \r\n  Knooppunt1: '{2}'\r\n  Knooppunt2: '{3}'</comment>
+    <comment>Community:De verzamelingen met namen en waarden moeten even lang zijn</comment>
   </data>
   <data name="NodeWasNotFound" xml:space="preserve">
     <value>De '{0}' knoop is niet gevonden</value>
@@ -408,9 +404,6 @@
   <data name="ThereIsAlreadyRegisteredCreatorForFormat" xml:space="preserve">
     <value>Er is reeds een ontwerper voor het formaat '{0} "</value>
     <comment>Community:Er is al een maker geregistreerd voor de indeling '{0}'</comment>
-  </data>
-  <data name="TheSourceNodeCannotAddressToSeveralNodes" xml:space="preserve">
-    <value>De SourceNode = '{0} \ \ {1}' kunnen aan verschillende '{1}' knopen (meer dan een)</value>
   </data>
   <data name="TheTypeAttributeCannotBeEmpty" xml:space="preserve">
     <value>De 'Type' kenmerk kan niet leeg zijn</value>
@@ -542,15 +535,11 @@
   </data>
   <data name="InvalidParametrizedActionValueType" xml:space="preserve">
     <value>Ongeldige waarde wordt toegekend aan de '{0}' geparametriseerde actie. Stel de Int, String of datumTijd type plaats.</value>
-    <comment>Community:Er is een ongeldig waardetype toegewezen aan de geparametriseerde actie '{0}'. Stel in plaats daarvan het type geheel getal, reeks of datum/tijd in.</comment>
+    <comment>Community:Er is een ongeldig waardetype toegewezen aan de geparametriseerde actie '{0}'. Stel in plaats daarvan het type Int, String of DateTime in.</comment>
   </data>
   <data name="ObjectFormatterFormatStringIsInvalid" xml:space="preserve">
     <value>Object kan niet worden opgemaakt, omdat het opgegeven format string is ongeldig: '{0}'</value>
     <comment>Community:Het object kan niet worden geformatteerd omdat de opgegeven opmaakreeks ongeldig is: '{0}'</comment>
-  </data>
-  <data name="CannotAccessCollectionCollectionSourceIsBeingIntialized" xml:space="preserve">
-    <value>U kunt geen toegang tot de Collectie onroerend goed, omdat de collectie Bron wordt nu geïnitialiseerd. Deze fout kan zich bijvoorbeeld voordoen, wanneer u probeert om de Collection eigendom toegang in de OnActivated methode van een ViewController. Om te voorkomen dat deze fout is het noodzakelijk om de Collection eigendom toegang op een later tijdstip, wanneer de collectie Bron reeds geïnitialiseerd. De beste manier om dit te doen is omgaan met de CollectionChanged evenement. Raadpleeg de documentatie van het product voor meer gedetailleerde informatie over deze klassen en methoden. Als dit niet helpt, neem dan contact op met ons Support Team op https://supportcenter.devexpress.com/</value>
-    <comment>Community:U hebt geen toegang tot de eigenschap Collection omdat de verzamelingsbron momenteel wordt geïnitialiseerd. Deze fout kan bijvoorbeeld optreden als u probeert toegang te krijgen tot de eigenschap Collection in de methode OnActivated van een ViewController. Om deze fout te voorkomen, moet u de eigenschap Collection pas later benaderen, wanneer de verzamelingsbron al is geïnitialiseerd. De beste manier om dit te doen is de gebeurtenis CollectionChanged af te handelen. Raadpleeg de productdocumentatie voor meer informatie over deze klassen en methoden. Als dit niet helpt, neem dan contact op met ons ondersteuningsteam via https://supportcenter.devexpress.com/</comment>
   </data>
   <data name="CompatibilityApplicationIsOldError" xml:space="preserve">
     <value>De databaseversie is nieuwer dan de programmaversie. Het programma moet worden bijgewerkt. Neem contact op met uw systeembeheerder, of download de nieuwe versie.\r\nExtra informatie: versie {0} van module {1} is ouder dan de versie {2} in de database.</value>
@@ -608,6 +597,34 @@ Voor een ASP.NET-toepassing moet(en) deze map(pen) de assembly bevatten met uw v
   </data>
   <data name="DuplicatedVisibleInDashboardsClassCaption" xml:space="preserve">
     <value>Het type '{0}' en het type '{1}' hebben beide het bijschrift '{2}' en kunnen daarom niet in de Dashboards-module worden gebruikt. Alle typen die van het VisibleInDashboards-attribuut zijn voorzien, moeten unieke bijschriften hebben.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="CannotFindTheMemberWithinTheClass" xml:space="preserve">
+    <value>Kan het lid '{0}' niet vinden in de klasse '{1}'</value>
+    <comment>AI</comment>
+  </data>
+  <data name="SharedPartIncorrectRegistration" xml:space="preserve">
+    <value>De interface '{0}' is geregistreerd als gedeeld onderdeel. Er moet ten minste één overgenomen interface zijn die als entiteit is geregistreerd.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="TenantNotFound" xml:space="preserve">
+    <value>De tenant '{0}' bestaat niet.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="ValidationCannotFindTheAssociatedMemberInTargetClassForCollectionProperty" xml:space="preserve">
+    <value>De collectie-eigenschap {0} van de klasse {1} heeft geen gekoppeld lid in de klasse {2} van het doelobject</value>
+    <comment>AI</comment>
+  </data>
+  <data name="InfiniteRecursionDetectedInGenerateColumns" xml:space="preserve">
+    <value>Oneindige recursie gedetecteerd bij het genereren van kolommen voor de lijstweergave van de klasse '{0}'. De nestingdiepte overschrijdt de limiet van {1} (opgegeven via de eigenschap MaxRecursionDepth). Controleer de structuur van het gegevensmodel.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="InvalidStreamDataException" xml:space="preserve">
+    <value>Fout bij het laden van de cache. Neem contact op met uw beheerder voor meer informatie.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="CustomPersistentPropertiesAreNotSupported" xml:space="preserve">
+    <value>Aangepaste persistente eigenschappen (gedefinieerd in het toepassingsmodel of rechtstreeks in het TypesInfo-systeem) worden niet ondersteund voor het type '{0}'.</value>
     <comment>AI</comment>
   </data>
 </root>

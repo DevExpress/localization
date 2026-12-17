@@ -169,10 +169,6 @@
     <value>updatingReadOnlyDataStore.AutoCreateOption : {0}</value>
     <comment>Community:La valeur de updatingReadOnlyDataStore.AutoCreateOption est {0}</comment>
   </data>
-  <data name="CannotAccessCollectionCollectionSourceIsBeingIntialized" xml:space="preserve">
-    <value>Vous ne pouvez pass accéder la propriété collection car la collection source est en cours d'initialisation. This error may occur, for example, when you try to access the Collection property in the OnActivated method of a ViewController. To avoid this error it's necessary to access the Collection property at a later time, when the Collection Source is already initialized. The best way to do this is to handle the CollectionChanged event. Please refer to the product's documentation for more detailed information on these classes and methods. If this doesn't help, please contact our Support Team at https://supportcenter.devexpress.com/</value>
-    <comment>Community:Vous ne pouvez pas accéder à la propriété Collection, car la source de collection est en cours d’initialisation. Cette erreur peut se produire, par exemple, lorsque vous tentez d’accéder à la propriété Collection dans la méthode OnActivated d’un ViewController. Pour éviter cette erreur, vous devez accéder à la propriété Collection ultérieurement, lorsque la source de collection est déjà initialisée. Le meilleur moyen de procéder consiste à gérer l’événement CollectionChanged. Veuillez consulter la documentation du produit pour obtenir des informations plus détaillées sur ces classes et méthodes. Si cela ne résout pas le problème, veuillez contacter notre équipe d’assistance à l’adresse https://supportcenter.devexpress.com/</comment>
-  </data>
   <data name="CannotAddCollectionProperty" xml:space="preserve">
     <value>Impossible d'ajouter la collection '{0}'</value>
     <comment>Community:Impossible d’ajouter la collection '{0}'</comment>
@@ -217,6 +213,7 @@ Pour une application ASP.NET, ce ou ces dossiers doivent contenir l’assembly c
   </data>
   <data name="CannotFindTheMemberWithinTheClass" xml:space="preserve">
     <value>Impossible de trouver le membre '{0}' dans la classe '{1}'</value>
+    <comment>Community:Impossible de localiser le membre '{0}' dans la classe '{1}'</comment>
   </data>
   <data name="CannotFindThePropertyWithinTheClass" xml:space="preserve">
     <value>Impossible de trouver la propriété '{0}' dans la classe '{1}'</value>
@@ -377,10 +374,6 @@ Pour une application ASP.NET, ce ou ces dossiers doivent contenir l’assembly c
   <data name="NameAndValueCollectionsShouldHaveEqualLengths" xml:space="preserve">
     <value>Les collections de noms et de valeurs doivent avoir des longueurs identiques.</value>
     <comment>Community:Les collections de noms et de valeurs doivent avoir la même taille</comment>
-  </data>
-  <data name="NodeContainsDuplicatedChildNodes" xml:space="preserve">
-    <value>Le noued '{0}' contient 2 noued fils avec la valeur '{1}' dans l'attribut clé. \r\n  Nœud1: '{2}'\r\n  Node2: '{3}'</value>
-    <comment>Community:Le nœud '{0}' contient deux nœuds enfants ayant la valeur '{1}' dans l'attribut clé. \r\n  Nœud1 : '{2}'\r\n  Nœud2 : '{3}'</comment>
   </data>
   <data name="NodeWasNotFound" xml:space="preserve">
     <value>Le nœud '{0}' n'a pas pu être trouvé</value>
@@ -584,6 +577,7 @@ Pour une application ASP.NET, ce ou ces dossiers doivent contenir l’assembly c
   </data>
   <data name="ValidationCannotFindTheAssociatedMemberInTargetClassForCollectionProperty" xml:space="preserve">
     <value>La propriété collection {0} de la classe {1} ne possède pas de membre associé dans la classe de l'objet cible {2}</value>
+    <comment>Community:La propriété de collection {0} de la classe {1} n'a pas de membre associé dans la classe {2} de l'objet cible</comment>
   </data>
   <data name="ValidationCannotFindThePropertyWithinTheClass" xml:space="preserve">
     <value>Impossible de vérifier la règle de validation '{0}' qui utilise la propriété '{1}' car cette propriété n'existe pas dans la classe '{2}'</value>
@@ -611,6 +605,26 @@ Pour une application ASP.NET, ce ou ces dossiers doivent contenir l’assembly c
   </data>
   <data name="DuplicatedVisibleInDashboardsClassCaption" xml:space="preserve">
     <value>Le type '{0}' et le type '{1}' ont tous deux le même libellé '{2}' et ne peuvent donc pas être utilisés dans le module Tableaux de bord. Tous les types portant l'attribut VisibleInDashboards doivent avoir des libellés uniques.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="SharedPartIncorrectRegistration" xml:space="preserve">
+    <value>L'interface '{0}' est enregistrée en tant que partie partagée. Au moins une interface qui en hérite doit être enregistrée en tant qu'entité.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="TenantNotFound" xml:space="preserve">
+    <value>Le locataire '{0}' n'existe pas.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="InfiniteRecursionDetectedInGenerateColumns" xml:space="preserve">
+    <value>Récursivité infinie détectée lors de la génération des colonnes de la vue en liste de la classe '{0}'. Le nombre d'imbrications dépasse la limite de {1} (définie à l'aide de la propriété MaxRecursionDepth). Veuillez vérifier la structure du modèle de données.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="InvalidStreamDataException" xml:space="preserve">
+    <value>Erreur de chargement du cache. Contactez votre administrateur pour plus de détails.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="CustomPersistentPropertiesAreNotSupported" xml:space="preserve">
+    <value>Les propriétés persistantes personnalisées (définies dans le modèle d'application ou directement dans le système TypesInfo) ne sont pas prises en charge pour le type '{0}'.</value>
     <comment>AI</comment>
   </data>
 </root>

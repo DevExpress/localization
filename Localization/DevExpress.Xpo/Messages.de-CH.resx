@@ -259,7 +259,7 @@
   </data>
   <data name="ConnectionProvider_KeysAutogenerationNonSupportedTypeException" xml:space="preserve">
     <value>Automatische Schlüsselgenerierung wird nur von den Datentypen Int32 und Guid unterstützt. Klassen Typ: '{0}'.</value>
-    <comment>Community:Die automatische Schlüsselerzeugung wird für den Klassentyp «{0}» nicht unterstützt. Sie wird nur für die Datentypen 32-Bit-Ganzzahl, 64-Bit-Ganzzahl und global eindeutiger Bezeichner unterstützt.</comment>
+    <comment>Community:Die automatische Schlüsselerzeugung wird für den Klassentyp «{0}» nicht unterstützt. Sie wird nur für die Datentypen Int32, Int64 und Guid unterstützt.</comment>
   </data>
   <data name="Session_CannotLoadInvalidType" xml:space="preserve">
     <value>Ungültiger Typ '{0}' kann nicht geladen werden.</value>
@@ -401,9 +401,6 @@
     <value>XML-Lader: Knoten ist nicht als ein Datensatz markiert.</value>
     <comment>Community:XML-Lader: Der Knoten ist nicht als Datenmenge markiert.</comment>
   </data>
-  <data name="CriteriaAnalizer_NullTransitionMemberInfo" xml:space="preserve">
-    <value>Transitional MemberInfo ist null.</value>
-  </data>
   <data name="Security_TheCommitOperationWasProhibitedByTheRules" xml:space="preserve">
     <value>Die Commit-Vorgang durch Gültigkeitsregeln ist untersagt.</value>
     <comment>Community:Der Commit-Vorgang ist durch Sicherheitsregeln untersagt.</comment>
@@ -444,9 +441,6 @@
     <value>XML Lader: xs: einfacheType wird erwartet.</value>
     <comment>Community:XML-Lader: xs:simpleType wird erwartet.</comment>
   </data>
-  <data name="CriteriaAnalizer_NullJoinClassInfo" xml:space="preserve">
-    <value>RegistrierteKlasseInfo ist null.</value>
-  </data>
   <data name="InMemory_MalformedAggregate" xml:space="preserve">
     <value>Fehlerhaftes Aggregat oder interner XPO Fehler.</value>
     <comment>Community:Fehlerhafte Aggregation oder interner XPO-Fehler.</comment>
@@ -462,9 +456,6 @@
   <data name="Security_DeletingAnObjectWasProhibitedByTheRules" xml:space="preserve">
     <value>Löschen eines Objekts wird durch Gültigkeitsregeln verboten.</value>
     <comment>Community:Das Löschen des Objekts '{0}' ist durch Sicherheitsregeln untersagt.</comment>
-  </data>
-  <data name="InMemory_DataSetUncommited" xml:space="preserve">
-    <value>Die "Daten"-Parameter enthält ein DataSet mit festgeschriebenen Änderungen. Rufen Sie die Methode DataSet.AcceptChanges auf bevor Sie mit dem Erstellen einer neuen Instanz der Klasse DataSetDataStore beginnen.</value>
   </data>
   <data name="Common_MethodOrOperationNotImplemented" xml:space="preserve">
     <value>Die Methode oder Operation ist nicht implementiert.</value>
@@ -546,22 +537,13 @@
     <value>XML-Lader: Attribut 'Name' wird erwartet.</value>
     <comment>Community:XML-Lader: Attribut 'name' wird erwartet.</comment>
   </data>
-  <data name="Metadata_NonpesistentKey" xml:space="preserve">
-    <value>Schlüssel '{0}.{1}' nicht gefunden.</value>
-  </data>
   <data name="InMemoryFull_TableNotFound" xml:space="preserve">
     <value>Tabelle '{0}' nicht gefunden.</value>
     <comment>Approved</comment>
   </data>
-  <data name="CriteriaAnalizer_EmptyJoinOperandId" xml:space="preserve">
-    <value>RegistrierteOperandId ist leer.</value>
-  </data>
   <data name="InMemorySet_WrongRollbackInfo" xml:space="preserve">
     <value>Interner Fehler: Ungültige Rollback Informationen.</value>
     <comment>Community:Interner Fehler: Fehlerhafte Informationen zum Zurücksetzen.</comment>
-  </data>
-  <data name="CriteriaAnalizer_ClassesAreNotAssignable" xml:space="preserve">
-    <value>Klassen '{0} "und" {1}' sind nicht gegenseitig übertragbar.</value>
   </data>
   <data name="InMemorySet_OperationNotAllowed" xml:space="preserve">
     <value>Diese Operation ist nicht gestattet.</value>
@@ -574,9 +556,6 @@
   <data name="Metadata_AssociationListExpected" xml:space="preserve">
     <value>Verband Liste oder Sammlung erwartet: '{0}.{1}'.</value>
     <comment>Community:Eine Assoziationsliste oder Sammlung wird erwartet: '{0}.{1}'.</comment>
-  </data>
-  <data name="ServerModeGridSource_GroupAndAddOrRemoveIsNotAllwed" xml:space="preserve">
-    <value>Es ist nicht erlaubt gleichzeitig Gruppe und Elemente hinzufügen / entfernen.</value>
   </data>
   <data name="InMemorySet_NotLoadingMode" xml:space="preserve">
     <value>Kann den Wert auf eine Auto-Increment-Spalte '{0}'  nicht zuordnen, wenn er nicht im Lade-Modus ist.</value>
@@ -651,9 +630,6 @@
 </value>
     <comment>Community: Höchstwahrscheinlich versuchen Sie, einen Objektladevorgang einzuleiten, während der vorherige Objektladevorgang noch nicht abgeschlossen ist. Verschieben Sie Ihren Vorgang, bis das Ereignis Session.ObjectsLoaded oder IXPObject.OnLoaded ausgelöst wird (während Session.IsObjectsLoading true ist). Eine weitere Ursache dieser Ausnahme ist, dass Sie versuchen, aus verschiedenen Threads gleichzeitig mit derselben Sitzung zu arbeiten.</comment>
   </data>
-  <data name="SerializableObjectLayer_OLDoesNotImplementptISerializableObjectLayerEx" xml:space="preserve">
-    <value>Objekt-Ebene implementiert nicht ISerializableObjectLayerEx.</value>
-  </data>
   <data name="Session_UnexpectedPersistentCriteriaEvaluationBehavior" xml:space="preserve">
     <value>Interner Fehler: Der angegebene PersistentCriteriaEvaluationBehavior. {0} wird nicht unterstützt.</value>
     <comment>Community:Interner Fehler: Der angegebene Wert PersistentCriteriaEvaluationBehavior.{0} wird nicht unterstützt.</comment>
@@ -665,9 +641,6 @@
   <data name="InMemorySet_XMLException_InvalidBaseAttributeValue" xml:space="preserve">
     <value>XML-Lader: Falscher 'Basis'-Attribut-Wert.</value>
     <comment>Community:XML-Lader: Falscher Wert des Attributs 'base'.</comment>
-  </data>
-  <data name="CriteriaAnalizer_TopLevelAggregateNotSupported" xml:space="preserve">
-    <value>Top-Level-Aggregate können nicht in Bedingungen verwendet werden.</value>
   </data>
   <data name="Collections_NotCollectionProperty" xml:space="preserve">
     <value>{0}.{1} ist kein eigene Datensammlung. Es sollte mit AssociationAttribute gekennzeichnet werden und vom Nachkomme Typ XPBaseCollection sein. Wahrscheinlich verwenden Sie GetCollection in der Situation, wo GetList verwendet werden sollten.</value>
@@ -746,9 +719,6 @@
     <value>Kann den Wert auf eine Auto-Increment-Spalte '{0}' nicht zuordnen.</value>
     <comment>Community:Der Autoinkrement-Spalte '{0}' kann kein Wert zugewiesen werden.</comment>
   </data>
-  <data name="CriteriaAnalizer_PathNotFound" xml:space="preserve">
-    <value>Kann den Pfad {0}-&gt;{1} nicht finden.</value>
-  </data>
   <data name="Helpers_SameDictionaryExpected" xml:space="preserve">
     <value>Wörterbuch Missverhältnis.</value>
     <comment>Community:Falsches Dictionary.</comment>
@@ -784,9 +754,6 @@
   <data name="Security_ICommandChannel_TransferringRequestsIsProhibited" xml:space="preserve">
     <value>Übertragen Anfragen per ICommandChannel innerhalb der Sicherheits-Maschine gestattet.</value>
     <comment>Community:Das Übertragen von Anfragen über ICommandChannel ist innerhalb des Sicherheitsmoduls untersagt.</comment>
-  </data>
-  <data name="View_AtLeastOneFetchProperptyShouldBeDefined" xml:space="preserve">
-    <value>Mindestens eine Eigenschaft sollte zum Abholen definiert werden.</value>
   </data>
   <data name="InMemoryFull_CannotPrepareQueryPlan" xml:space="preserve">
     <value>Kann die geplante Abfrage nicht erstellen.</value>
@@ -851,9 +818,6 @@
   <data name="InMemory_SingleRowExpected" xml:space="preserve">
     <value>Einzeilig über erwartete '{0}', fand Zeilen: {1}.</value>
     <comment>Community:Über '{0}' wird eine einzelne Zeile erwartet, gefundene Zeilen: {1}.</comment>
-  </data>
-  <data name="NestedSession_NotClonable" xml:space="preserve">
-    <value>Objekthierarchie können nicht geklont werden, weil Mitglied '{0}.{1}'  während der Operation verändert wurden.</value>
   </data>
   <data name="Async_OperationCannotBePerformedBecauseNoSyncContext" xml:space="preserve">
     <value>Dieser Vorgang kann nicht ausgeführt werden, da der Ausführungsteil derzeit keinen Synchronisation Kontext hat.</value>

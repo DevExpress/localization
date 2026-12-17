@@ -138,7 +138,7 @@
   </data>
   <data name="Views\PermissionPolicyRole_DetailView\Layout\Main\SimpleEditors1\IsAdministrative\ToolTip" xml:space="preserve">
     <value>Права могут быть отредактированы и применены к неадминистративным ролям</value>
-    <comment>Community:Разрешения можно настраивать, и они применяются только к ролям, не являющимся административными.</comment>
+    <comment>Community:Разрешения можно настраивать, и они применяются только к ролям без прав администратора.</comment>
   </data>
   <data name="Non-calculated\Localization\Security\ProtectedContentToolTip\Value" xml:space="preserve">
     <value>У вас нет прав для просмотра содержимого</value>
@@ -182,7 +182,7 @@
   </data>
   <data name="Non-calculated\BOModel\DevExpress.ExpressApp.Security.ResetPasswordParameters\OwnMembers\Password\Caption" xml:space="preserve">
     <value>Пароль</value>
-    <comment>Community:Код доступа</comment>
+    <comment>Approved</comment>
   </data>
   <data name="Non-calculated\Localization\Enums\DevExpress.ExpressApp.Security.ObjectAccess\Value" xml:space="preserve">
     <value>Доступ к объекту</value>
@@ -232,14 +232,6 @@
     <value>Текущая учетная запись была удалена. Пожалуйста, обратитесь к вашему администратору.</value>
     <comment>Community:Учетная запись пользователя больше не существует. Обратитесь за помощью к администратору.</comment>
   </data>
-  <data name="Non-calculated\Localization\Messages\IsGrantedFrom\Value" xml:space="preserve">
-    <value> разрешено для члена класса '{0}'.</value>
-    <comment>Community: предоставляется для элемента класса '{0}'.</comment>
-  </data>
-  <data name="Non-calculated\Localization\Messages\IsInheritedFrom\Value" xml:space="preserve">
-    <value> унаследовано от класса '{0}'. </value>
-    <comment>Community: наследуется от класса '{0}'. </comment>
-  </data>
   <data name="Non-calculated\Localization\Security\AllBusinessClasses\Value" xml:space="preserve">
     <value>Все бизнес классы.</value>
     <comment>Community:Все классы бизнес-объектов</comment>
@@ -258,7 +250,7 @@
   </data>
   <data name="Non-calculated\Views\AuthenticationStandardLogonParameters_DetailView\Items\LogonText\Text" xml:space="preserve">
     <value>Добро пожаловать! Пожалуйста, введите имя пользователя и пароль.</value>
-    <comment>Community:Добро пожаловать! Пожалуйста, введите ниже имя пользователя и пароль.</comment>
+    <comment>Community:Добро пожаловать! Введите ниже имя пользователя и пароль.</comment>
   </data>
   <data name="Views\ChangePasswordOnLogonParameters_DetailView\Caption" xml:space="preserve">
     <value>Сменить пароль при первом входе в систему</value>
@@ -266,7 +258,7 @@
   </data>
   <data name="Non-calculated\Views\ChangePasswordOnLogonParameters_DetailView\Items\ChangePasswordText\Text" xml:space="preserve">
     <value>По соображениям безопасности, вы должны установить собственный пароль. Пожалуйста, введите новый пароль в двух текстовых полях ниже. Не используйте старый пароль повторно.</value>
-    <comment>Community:Пожалуйста, задайте свой пароль.</comment>
+    <comment>Community:Задайте свой пароль.</comment>
   </data>
   <data name="Views\ChangePasswordParameters_DetailView\Caption" xml:space="preserve">
     <value>Изменение пароля</value>
@@ -282,7 +274,7 @@
   </data>
   <data name="Non-calculated\Views\ResetPasswordParameters_DetailView\Items\ResetPasswordText\Text" xml:space="preserve">
     <value>При установка пароля пользователя будет создан новый пароль, а старый пароль будет отключен. Вы будете должны сообщить новый пароль пользователю чтобы он смог продолжить работать с приложением. Вы уверены, что хотите это сделать?</value>
-    <comment>Community:Введите новый код доступа для пользователя или примите автоматически сгенерированный, затем предоставьте этот код пользователю.</comment>
+    <comment>Community:Введите новый пароль для пользователя или примите автоматически созданный, затем сообщите этот пароль пользователю.</comment>
   </data>
   <data name="Views\ChangePasswordOnLogonParameters_DetailView\Items\ConfirmPassword\Caption" xml:space="preserve">
     <value>Подтверждение пароля</value>
@@ -318,15 +310,15 @@
   </data>
   <data name="Views\ResetPasswordParameters_DetailView\Items\Password\Caption" xml:space="preserve">
     <value>Пароль</value>
-    <comment>Community:Код доступа</comment>
+    <comment>Approved</comment>
   </data>
   <data name="Views\ResetPasswordParameters_ListView\Columns\Password\Caption" xml:space="preserve">
     <value>Пароль</value>
-    <comment>Community:Код доступа</comment>
+    <comment>Approved</comment>
   </data>
   <data name="Views\ResetPasswordParameters_LookupListView\Columns\Password\Caption" xml:space="preserve">
     <value>Пароль</value>
-    <comment>Community:Код доступа</comment>
+    <comment>Approved</comment>
   </data>
   <data name="Views\AuthenticationStandardLogonParameters_DetailView\Items\UserName\Caption" xml:space="preserve">
     <value>Имя пользователя</value>
@@ -390,7 +382,7 @@
   </data>
   <data name="Non-calculated\Views\ResetPasswordParameters_Blazor_DetailView\Items\ResetPasswordText\Text" xml:space="preserve">
     <value>Введите новый пароль для пользователя или примите автоматически сгенерированный пароль, затем сделайте пароль доступным для пользователя.</value>
-    <comment>Community:Введите новый код доступа для пользователя или примите автоматически сгенерированный, затем предоставьте этот код пользователю.</comment>
+    <comment>Community:Введите новый пароль для пользователя или примите автоматически созданный, затем сообщите этот пароль пользователю.</comment>
   </data>
   <data name="Non-calculated\Views\AuthenticationStandardLogonParameters_Win_DetailView\Items\LogonText\Text" xml:space="preserve">
     <value>&lt;size=14&gt;Войдите в свою учетную запись&lt;/size&gt;</value>
@@ -405,7 +397,7 @@
     <comment>AI</comment>
   </data>
   <data name="Views\ResetPasswordParameters_Blazor_DetailView\Items\Password\Caption" xml:space="preserve">
-    <value>Код доступа</value>
+    <value>Пароль</value>
     <comment>AI</comment>
   </data>
   <data name="Views\SecuredActionDescriptor_LookupListView\Columns\Image\Caption" xml:space="preserve">
@@ -505,7 +497,7 @@
     <comment>AI</comment>
   </data>
   <data name="BOModel\DevExpress.Persistent.BaseImpl.PermissionPolicy.PermissionPolicyMemberPermissionsObject\OwnMembers\Members\NullText" xml:space="preserve">
-    <value>Выбрать свойства</value>
+    <value>Выберите свойства</value>
     <comment>AI</comment>
   </data>
   <data name="Views\PermissionPolicyMemberPermissionsObject_DetailView\Items\Members\NullText" xml:space="preserve">

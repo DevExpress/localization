@@ -120,19 +120,19 @@
   <data name="Contains.Description" xml:space="preserve">
     <value>يحتوي على (السلسلة، سلسلة فرعية)
 تقوم بإرجاع True إذا كانت السلسلة الفرعية يحدث داخل السلسلة؛ وإلا، يتم إرجاع False.</value>
-    <comment>Community:Contains(سلسلة نصية, سلسلة نصية فرعية)
+    <comment>Community:Contains(String, SubString)
 يرجع «صحيح» إذا وردت السلسلة النصية الفرعية ضمن السلسلة النصية؛ وإلا، يرجع «خطأ».</comment>
   </data>
   <data name="Cos.Description" xml:space="preserve">
     <value>Cos(Value)
 إرجاع جيب التمام لزاوية محددة بالراديان.</value>
-    <comment>Community:Cos(قيمة)
+    <comment>Community:Cos(Value)
 يرجع جيب تمام الزاوية المحددة بالراديان.</comment>
   </data>
   <data name="Cosh.Description" xml:space="preserve">
     <value>Cosh(Value)
 إرجاع جيب التمام الزائدي من زاوية محددة بالراديان.</value>
-    <comment>Community:Cosh(قيمة)
+    <comment>Community:Cosh(Value)
 يرجع جيب التمام الزائدي للزاوية المحددة بالراديان.</comment>
   </data>
   <data name="CountAggregate.Description" xml:space="preserve">
@@ -234,25 +234,25 @@
   <data name="Max.Description" xml:space="preserve">
     <value>ماكس (Value1, Value2)
 إرجاع أكبر قيمة من القيم المحددة.</value>
-    <comment>Community:Max(القيمة1, القيمة2)
+    <comment>Community:Max(Value1, Value2)
 يرجع القيمة القصوى من القيم المحددة.</comment>
   </data>
   <data name="MaxAggregate.Description" xml:space="preserve">
     <value>Max(Value)
 تقوم بإرجاع قيمة التعبير الأقصى في مجموعة-</value>
-    <comment>Community:Max(القيمة)
+    <comment>Community:Max(Value)
 يرجع القيمة القصوى للتعبير في مجموعة.</comment>
   </data>
   <data name="Min.Description" xml:space="preserve">
     <value>(Value1, Value2)
 إرجاع القيمة الدنيا من القيم المحددة.</value>
-    <comment>Community:Min(القيمة1, القيمة2)
+    <comment>Community:Min(Value1, Value2)
 يرجع القيمة الدنيا من القيم المحددة.</comment>
   </data>
   <data name="MinAggregate.Description" xml:space="preserve">
     <value>Min(Value)
 تقوم بإرجاع قيمة التعبير الحد الأدنى في مجموعة-</value>
-    <comment>Community:Min(القيمة)
+    <comment>Community:Min(Value)
 يرجع القيمة الدنيا للتعبير في مجموعة.</comment>
   </data>
   <data name="Minus.Description" xml:space="preserve">
@@ -296,25 +296,25 @@
   <data name="PadLeft.Description" xml:space="preserve">
     <value>(السلسلة، وطول)
 اليسار محاذاة الأحرف في السلسلة المحددة، حشوة جانبها الأيسر مع أحرف المسافة البيضاء تصل إلى إجمالي طول محدد.</value>
-    <comment>Community:PadLeft(السلسلة النصية, الطول)
+    <comment>Community:PadLeft(String, Length)
 يحاذي أحرف السلسلة النصية المحددة إلى اليسار، مع حشو جانبها الأيسر بأحرف مسافات بيضاء حتى بلوغ طول إجمالي محدد.</comment>
   </data>
   <data name="PadLeft3Param.Description" xml:space="preserve">
     <value>PadLeft (السلسلة، الطول، Char)
 اليسار محاذاة الأحرف في السلسلة المحددة، حشوة جانبها الأيسر مع شار محددة تصل إلى إجمالي طول محدد.</value>
-    <comment>Community:PadLeft(السلسلة النصية, الطول, الحرف)
+    <comment>Community:PadLeft(String, Length, Char)
 يحاذي أحرف السلسلة النصية المحددة إلى اليسار، مع حشو جانبها الأيسر بالحرف المحدد حتى بلوغ طول إجمالي محدد.</comment>
   </data>
   <data name="PadRight.Description" xml:space="preserve">
     <value>(السلسلة، وطول)
 محاذاة إلى اليمين الأحرف في السلسلة المحددة، حشوة جانبها الأيسر مع أحرف المسافة البيضاء تصل إلى إجمالي طول محدد.</value>
-    <comment>Community:PadRight(السلسلة النصية, الطول)
+    <comment>Community:PadRight(String, Length)
 يحاذي أحرف السلسلة النصية المحددة إلى اليمين، مع حشو جانبها الأيسر بأحرف مسافات بيضاء حتى بلوغ طول إجمالي محدد.</comment>
   </data>
   <data name="PadRight3Param.Description" xml:space="preserve">
     <value>بدرية (السلسلة، الطول، Char)
 محاذاة إلى اليمين الأحرف في السلسلة المحددة، حشوة جانبها الأيسر مع شار محددة تصل إلى إجمالي طول محدد.</value>
-    <comment>Community:PadRight(السلسلة النصية, الطول, الحرف)
+    <comment>Community:PadRight(String, Length, Char)
 يحاذي أحرف السلسلة النصية المحددة إلى اليمين، مع حشو جانبها الأيسر بالحرف المحدد حتى بلوغ طول إجمالي محدد.</comment>
   </data>
   <data name="Parameters Description Prefix" xml:space="preserve">
@@ -332,19 +332,19 @@
   <data name="Power.Description" xml:space="preserve">
     <value>(القيمة، السلطة)
 تقوم بإرجاع عدد محدد مرفوع إلى إس محدد.</value>
-    <comment>Community:Power(القيمة, الأس)
+    <comment>Community:Power(Value, Power)
 يرجع عددًا محددًا مرفوعًا إلى أس محدد.</comment>
   </data>
   <data name="Replace.Description" xml:space="preserve">
     <value>(السلسلة، SubString2، String3)
 تقوم بإرجاع نسخة من السلسلة 1، الذي تم استبدال SubString2 مع String3.</value>
-    <comment>Community:Replace(السلسلة النصية, السلسلة الفرعية2, السلسلة النصية3)
+    <comment>Community:Replace(String, SubString2, String3)
 يرجع نسخة من السلسلة النصية1، استُبدلت فيها السلسلة الفرعية2 بالسلسلة النصية3.</comment>
   </data>
   <data name="Reverse.Description" xml:space="preserve">
     <value>Reverse(String)
 عكس ترتيب العناصر الموجودة ضمن سلسلة-</value>
-    <comment>Community:Reverse(السلسلة النصية)
+    <comment>Community:Reverse(String)
 يعكس ترتيب العناصر داخل سلسلة نصية.</comment>
   </data>
   <data name="Rnd.Description" xml:space="preserve">
@@ -356,13 +356,13 @@
   <data name="Round.Description" xml:space="preserve">
     <value>Round(Value)
 يتم تقريب القيمة لأقرب عدد صحيح.</value>
-    <comment>Community:Round(القيمة)
+    <comment>Community:Round(Value)
 يقرب القيمة المعطاة إلى أقرب عدد صحيح.</comment>
   </data>
   <data name="Round2Param.Description" xml:space="preserve">
     <value>جولة (القيمة، الدقة)
 يتم تقريب القيمة لأقرب عدد صحيح، أو لعدد محدد من المنازل العشرية.</value>
-    <comment>Community:Round(القيمة, الدقة)
+    <comment>Community:Round(Value, Precision)
 يقرب القيمة المعطاة إلى أقرب عدد صحيح، أو إلى عدد محدد من المنازل العشرية.</comment>
   </data>
   <data name="RowCount.Description" xml:space="preserve">
@@ -372,13 +372,13 @@
   <data name="Sign.Description" xml:space="preserve">
     <value>Sign(Value)
 إرجاع الإيجابية (+ 1) أو صفر (0) أو سالبة (-1) علامة على تعبير معين.</value>
-    <comment>Community:Sign(القيمة)
+    <comment>Community:Sign(Value)
 يرجع إشارة التعبير المعطى: موجبة (+1)، أو صفرية (0)، أو سالبة (-1).</comment>
   </data>
   <data name="Sin.Description" xml:space="preserve">
     <value>Sin(Value)
 إرجاع جيب الزاوية للزاوية، تعريف بالراديان.</value>
-    <comment>Community:Sin(القيمة)
+    <comment>Community:Sin(Value)
 يرجع جيب الزاوية المحددة بالراديان.</comment>
   </data>
   <data name="SingleAggregate.Description" xml:space="preserve">
@@ -390,49 +390,49 @@
   <data name="Sinh.Description" xml:space="preserve">
     <value>Sinh(Value)
 إرجاع جيب الزاوية لزاوية محددة بالتقدير الدائري-</value>
-    <comment>Community:Sinh(القيمة)
+    <comment>Community:Sinh(Value)
 يرجع الجيب الزائدي للزاوية المحددة بالراديان.</comment>
   </data>
   <data name="Sqr.Description" xml:space="preserve">
     <value>Sqr(Value)
 إرجاع الجذر التربيعي لرقم معين.</value>
-    <comment>Community:Sqr(القيمة)
+    <comment>Community:Sqr(Value)
 يرجع الجذر التربيعي لعدد معطى.</comment>
   </data>
   <data name="StartsWith.Description" xml:space="preserve">
     <value>(السلسلة، ستارتسترينج)
 تقوم بإرجاع True إذا كان بداية سلسلة مباريات ستارتسترينج؛ وإلا، يتم إرجاع False.</value>
-    <comment>Community:StartsWith(السلسلة النصية, سلسلة البداية)
+    <comment>Community:StartsWith(String, StartString)
 يرجع صواب إذا كانت بداية السلسلة النصية تطابق سلسلة البداية؛ وإلا، فيُرجع خطأ.</comment>
   </data>
   <data name="Substring2param.Description" xml:space="preserve">
     <value>(السلسلة، ستارتبوسيشن)
 استرداد سلسلة فرعية من السلسلة. تبدأ السلسلة الفرعية في ستارتبوسيشن-</value>
-    <comment>Community:Substring(السلسلة النصية, موضع البداية)
+    <comment>Community:Substring(String, StartPosition)
 يسترجع سلسلة فرعية من السلسلة النصية. تبدأ السلسلة الفرعية عند موضع البداية.</comment>
   </data>
   <data name="Substring3param.Description" xml:space="preserve">
     <value>سلسلة فرعية (طول السلسلة، ستارتبوسيشن،)
 استرداد سلسلة فرعية من السلسلة. السلسلة الفرعية يبدأ في ستارتبوسيشن وقد الطول المحدد.</value>
-    <comment>Community:Substring(السلسلة النصية, موضع البداية, الطول)
+    <comment>Community:Substring(String, StartPosition, Length)
 يسترجع سلسلة فرعية من السلسلة النصية. تبدأ السلسلة الفرعية عند موضع البداية ويكون طولها هو الطول المحدد.</comment>
   </data>
   <data name="SumAggregate.Description" xml:space="preserve">
     <value>Sum(Value)
 إرجاع مجموع كافة قيم التعبير في جمع-</value>
-    <comment>Community:Sum(القيمة)
+    <comment>Community:Sum(Value)
 يرجع مجموع جميع قيم التعبير في المجموعة.</comment>
   </data>
   <data name="Tan.Description" xml:space="preserve">
     <value>Tan(Value)
 إرجاع ظل الزاوية المحددة بوحدة الراديان.</value>
-    <comment>Community:Tan(القيمة)
+    <comment>Community:Tan(Value)
 يُرجع ظل الزاوية المحددة بالراديان.</comment>
   </data>
   <data name="Tanh.Description" xml:space="preserve">
     <value>Tanh(Value)
 إرجاع الظل الزائدي من زاوية محددة بالراديان.</value>
-    <comment>Community:Tanh(القيمة)
+    <comment>Community:Tanh(Value)
 يُرجع الظل الزائدي للزاوية المحددة بالراديان.</comment>
   </data>
   <data name="Today.Description" xml:space="preserve">
@@ -444,43 +444,43 @@
   <data name="ToDecimal.Description" xml:space="preserve">
     <value>ToDecimal(Value)
 تحويل القيمة إلى عدد عشري مكافئ.</value>
-    <comment>Community:ToDecimal(القيمة)
+    <comment>Community:ToDecimal(Value)
 يحوّل القيمة إلى عدد عشري مكافئ.</comment>
   </data>
   <data name="ToDouble.Description" xml:space="preserve">
     <value>ToDouble(Value)
 تحويل القيمة إلى عدد النقطة عائمة الدقة المزدوجة 64 بت مكافئ.</value>
-    <comment>Community:ToDouble(القيمة)
+    <comment>Community:ToDouble(Value)
 يحوّل القيمة إلى عدد مكافئ ذي نقطة عائمة بدقة مزدوجة بحجم 64 بت.</comment>
   </data>
   <data name="ToFloat.Description" xml:space="preserve">
     <value>ToFloat(Value)
 تحويل القيمة إلى عدد النقطة عائمة الدقة 32 بت مكافئ.</value>
-    <comment>Community:ToFloat(القيمة)
+    <comment>Community:ToFloat(Value)
 يحوّل القيمة إلى عدد مكافئ ذي نقطة عائمة أحادي الدقة بحجم 32 بت.</comment>
   </data>
   <data name="ToInt.Description" xml:space="preserve">
     <value>ToInt(Value)
 تحويل القيمة إلى عدد صحيح 32-بت موقعة مكافئ.</value>
-    <comment>Community:ToInt(القيمة)
+    <comment>Community:ToInt(Value)
 يحوّل القيمة إلى عدد صحيح مكافئ ذي إشارة بحجم 32 بت.</comment>
   </data>
   <data name="ToLong.Description" xml:space="preserve">
     <value>ToLong(Value)
 تحويل القيمة إلى عدد صحيح 64 بت موقعة مكافئ.</value>
-    <comment>Community:ToLong(القيمة)
+    <comment>Community:ToLong(Value)
 يحوّل القيمة إلى عدد صحيح مكافئ ذي إشارة بحجم 64 بت.</comment>
   </data>
   <data name="ToStr.Description" xml:space="preserve">
     <value>ToStr(Value)
 تقوم بإرجاع تمثيل سلسلة لكائن ما.</value>
-    <comment>Community:ToStr(القيمة)
+    <comment>Community:ToStr(Value)
 يُرجع تمثيلًا لكائن على هيئة سلسلة نصية.</comment>
   </data>
   <data name="Trim.Description" xml:space="preserve">
     <value>Trim(String)
 إزالة كافة أحرف المسافات الرائدة وزائدة من السلسلة-</value>
-    <comment>Community:Trim(السلسلة النصية)
+    <comment>Community:Trim(String)
 يزيل جميع محارف المسافة من بداية السلسلة النصية ونهايتها.</comment>
   </data>
   <data name="True.Description" xml:space="preserve">
@@ -494,61 +494,61 @@
   <data name="Upper.Description" xml:space="preserve">
     <value>Upper(String)
 تقوم بإرجاع سلسلة في أحرف كبيرة.</value>
-    <comment>Community:Upper(السلسلة النصية)
+    <comment>Community:Upper(String)
 يُرجع السلسلة النصية بأحرف كبيرة.</comment>
   </data>
   <data name="AddDays.Description" xml:space="preserve">
     <value>AddDays (DateTime، دايسكونت)
 تقوم بإرجاع قيمة التاريخ والوقت هو عدد محدد من الأيام بعيداً عن التاريخ والوقت المحدد.</value>
-    <comment>Community:AddDays(تاريخ/وقت, عدد الأيام)
+    <comment>Community:AddDays(DateTime, DaysCount)
 يرجع قيمة تاريخ/وقت تختلف عن التاريخ/الوقت المحدد بمقدار العدد المحدد من الأيام.</comment>
   </data>
   <data name="AddHours.Description" xml:space="preserve">
     <value>(DateTime، هورسكونت)
 تقوم بإرجاع قيمة التاريخ والوقت هو عدد محدد من ساعات بعيداً عن التاريخ والوقت المحدد.</value>
-    <comment>Community:AddHours(تاريخ/وقت, عدد الساعات)
+    <comment>Community:AddHours(DateTime, HoursCount)
 يرجع قيمة تاريخ/وقت تختلف عن التاريخ/الوقت المحدد بمقدار العدد المحدد من الساعات.</comment>
   </data>
   <data name="AddMilliSeconds.Description" xml:space="preserve">
     <value>(DateTime، ميليسيكوندسكونت)
 تقوم بإرجاع قيمة التاريخ والوقت المحدد بعدد المللي ثانية بعيداً عن التاريخ والوقت المحدد.</value>
-    <comment>Community:AddMilliSeconds(تاريخ/وقت, عدد المللي ثانية)
+    <comment>Community:AddMilliSeconds(DateTime, MilliSecondsCount)
 يرجع قيمة تاريخ/وقت تختلف عن التاريخ/الوقت المحدد بمقدار العدد المحدد من المللي ثانية.</comment>
   </data>
   <data name="AddMinutes.Description" xml:space="preserve">
     <value>(DateTime، مينوتيسكونت)
 تقوم بإرجاع قيمة التاريخ والوقت المحدد بعدد الدقائق بعيداً عن التاريخ والوقت المحدد.</value>
-    <comment>Community:AddMinutes(تاريخ/وقت, عدد الدقائق)
+    <comment>Community:AddMinutes(DateTime, MinutesCount)
 يرجع قيمة تاريخ/وقت تختلف عن التاريخ/الوقت المحدد بمقدار العدد المحدد من الدقائق.</comment>
   </data>
   <data name="AddMonths.Description" xml:space="preserve">
     <value>(DateTime، مونثسكونت)
 تقوم بإرجاع قيمة التاريخ والوقت المحدد بعدد من أشهر بعيداً عن التاريخ والوقت المحدد.</value>
-    <comment>Community:AddMonths(تاريخ/وقت, عدد الأشهر)
+    <comment>Community:AddMonths(DateTime, MonthsCount)
 يرجع قيمة تاريخ/وقت تختلف عن التاريخ/الوقت المحدد بمقدار العدد المحدد من الأشهر.</comment>
   </data>
   <data name="AddSeconds.Description" xml:space="preserve">
     <value>(DateTime، سيكوندسكونت)
 تقوم بإرجاع قيمة التاريخ والوقت هو عدد محدد من الثواني بعيداً التاريخ والوقت المحدد.</value>
-    <comment>Community:AddSeconds(تاريخ/وقت, عدد الثواني)
+    <comment>Community:AddSeconds(DateTime, SecondsCount)
 يرجع قيمة تاريخ/وقت تختلف عن التاريخ/الوقت المحدد بمقدار العدد المحدد من الثواني.</comment>
   </data>
   <data name="AddTicks.Description" xml:space="preserve">
     <value>(DateTime، تيكسكونت)
 تقوم بإرجاع قيمة التاريخ والوقت المحدد بعدد علامات التجزئة بعيداً التاريخ والوقت المحدد.</value>
-    <comment>Community:AddTicks(تاريخ/وقت, عدد النبضات الزمنية)
+    <comment>Community:AddTicks(DateTime, TicksCount)
 يرجع قيمة تاريخ/وقت تختلف عن التاريخ/الوقت المحدد بمقدار العدد المحدد من النبضات الزمنية.</comment>
   </data>
   <data name="AddTimeSpan.Description" xml:space="preserve">
     <value>(التاريخ والوقت، والمدى الزمني)
 تقوم بإرجاع قيمة التاريخ والوقت التي يتم بعيداً عن التاريخ والوقت المحدد للمدى الزمني المعطى.</value>
-    <comment>Community:AddTimeSpan(تاريخ/وقت, مدة زمنية)
+    <comment>Community:AddTimeSpan(DateTime, TimeSpan)
 يرجع قيمة تاريخ/وقت تختلف عن التاريخ/الوقت المحدد بمقدار المدة الزمنية المعطاة.</comment>
   </data>
   <data name="AddYears.Description" xml:space="preserve">
     <value>(DateTime، ييرسكونت)
 تقوم بإرجاع قيمة التاريخ والوقت هو عدد محدد من السنوات بعيداً عن سبيسييد الوقت والتاريخ.</value>
-    <comment>Community:AddYears(تاريخ/وقت, عدد السنوات)
+    <comment>Community:AddYears(DateTime, YearsCount)
 يرجع قيمة تاريخ/وقت تختلف عن التاريخ/الوقت المحدد بمقدار العدد المحدد من السنوات.</comment>
   </data>
   <data name="And.Description" xml:space="preserve">
@@ -558,31 +558,31 @@
   <data name="Ascii.Description" xml:space="preserve">
     <value>Ascii(String)
 تقوم بإرجاع قيمة الرمز ASCII الحرف الموجود في أقصى اليسار في تعبير حرف.</value>
-    <comment>Community:Ascii(سلسلة نصية)
+    <comment>Community:Ascii(String)
 يرجع قيمة رمز ASCII لأول حرف في تعبير نصي.</comment>
   </data>
   <data name="Asin.Description" xml:space="preserve">
     <value>Asin(Value)
 إرجاع قوس الجيب عدد (الزاوية بالراديان، جيب الزاوية الذي هو تعبير معين تعويم).</value>
-    <comment>Community:Asin(قيمة)
+    <comment>Community:Asin(Value)
 يرجع الجيب العكسي لعدد (الزاوية، بالراديان، التي يساوي جيبها التعبير المعطى ذا الفاصلة العائمة).</comment>
   </data>
   <data name="Atn.Description" xml:space="preserve">
     <value>Atn(Value)
 إرجاع قوس الظل لعدد (زاوية بالتقدير الدائري، الذي ظل هو التعبير تعويم معين).</value>
-    <comment>Community:Atn(قيمة)
+    <comment>Community:Atn(Value)
 يرجع الظل العكسي لعدد (الزاوية، بالراديان، التي يساوي ظلها التعبير المعطى ذا الفاصلة العائمة).</comment>
   </data>
   <data name="Atn2.Description" xml:space="preserve">
     <value>Atn2 (Value1, Value2)
 إرجاع الزاوية التي يكون ظلها هو حاصل قسمة رقمين المحدد، بالتقدير الدائري-</value>
-    <comment>Community:Atn2(قيمة1, قيمة2)
+    <comment>Community:Atn2(Value1, Value2)
 يرجع الزاوية، بالراديان، التي يساوي ظلها حاصل قسمة العددين المحددين.</comment>
   </data>
   <data name="AvgAggregate.Description" xml:space="preserve">
     <value>Avg(Value)
 يتم تقييم متوسط القيم في المجموعة-</value>
-    <comment>Community:Avg(قيمة)
+    <comment>Community:Avg(Value)
 يحسب متوسط القيم في المجموعة.</comment>
   </data>
   <data name="Between.Description" xml:space="preserve">
@@ -594,7 +594,7 @@
   <data name="BigMul.Description" xml:space="preserve">
     <value>(Value1, Value2)
 إرجاع Int64 الذي يحتوي على المنتج الكامل من اثنين تحديد أرقام 32 بت.</value>
-    <comment>Community:BigMul(قيمة1, قيمة2)
+    <comment>Community:BigMul(Value1, Value2)
 يرجع عددًا صحيحًا من 64 بت يحتوي على حاصل الضرب الكامل لعددين محددين من 32 بت.</comment>
   </data>
   <data name="BitwiseAnd.Description" xml:space="preserve">
@@ -612,25 +612,25 @@
   <data name="Ceiling.Description" xml:space="preserve">
     <value>Ceiling(Value)
 إرجاع أقل عدد صحيح أكبر من أو يساوي تعبير رقمي معين.</value>
-    <comment>Community:Ceiling(قيمة)
+    <comment>Community:Ceiling(Value)
 يرجع أصغر عدد صحيح أكبر من التعبير العددي المعطى أو مساوٍ له.</comment>
   </data>
   <data name="CharIndex.Description" xml:space="preserve">
     <value>(String1، String2)
 تقوم بإرجاع موضع بدء String1 داخل String2، بدءاً من موضع الحرف صفر إلى نهاية سلسلة.</value>
-    <comment>Community:CharIndex(سلسلة نصية1, سلسلة نصية2)
+    <comment>Community:CharIndex(String1, String2)
 يرجع موضع بداية السلسلة النصية1 داخل السلسلة النصية2، بالبحث من موضع الحرف 0 حتى نهاية السلسلة النصية.</comment>
   </data>
   <data name="CharIndex3Param.Description" xml:space="preserve">
     <value>CharIndex (String1 String2، ستارتلوكيشن)
 تقوم بإرجاع موضع بدء String1 داخل String2، بدءاً من موضع الحرف ستارتلوكيشن إلى نهاية سلسلة.</value>
-    <comment>Community:CharIndex(سلسلة نصية1, سلسلة نصية2, موضع البداية)
+    <comment>Community:CharIndex(String1, String2, StartLocation)
 يرجع موضع بداية السلسلة النصية1 داخل السلسلة النصية2، بالبحث من موضع الحرف المحدد في موضع البداية حتى نهاية السلسلة النصية.</comment>
   </data>
   <data name="Concat.Description" xml:space="preserve">
     <value>Concat (سترينجن، String1،...)
 تقوم بإرجاع قيمة سلسلة تحتوي على سلسلة السلسلة الحالية مع أية سلاسل إضافية.</value>
-    <comment>Community:Concat(سلسلة نصية1, ... , سلسلة نصيةN)
+    <comment>Community:Concat(String1, ... , StringN)
 يرجع قيمة سلسلة نصية تحتوي على تسلسل السلسلة النصية الحالية مع أي سلاسل نصية إضافية.</comment>
   </data>
   <data name="Condition.Caption" xml:space="preserve">
@@ -658,7 +658,7 @@
     <comment>AI</comment>
   </data>
   <data name="functionsTypes.Properties.LogicalItems" xml:space="preserve">
-    <value>منطق</value>
+    <value>منطقية</value>
     <comment>AI</comment>
   </data>
   <data name="Like.Description" xml:space="preserve">
@@ -695,22 +695,22 @@
     <comment>AI</comment>
   </data>
   <data name="Abs.Description" xml:space="preserve">
-    <value>Abs(قيمة)
+    <value>Abs(Value)
 يرجع القيمة المطلقة الموجبة للتعبير العددي المعطى.</value>
     <comment>AI</comment>
   </data>
   <data name="Acos.Description" xml:space="preserve">
-    <value>Acos(قيمة)
+    <value>Acos(Value)
 يرجع جيب التمام العكسي لعدد (الزاوية، بالراديان، التي يساوي جيب تمامها التعبير المعطى ذا الفاصلة العائمة).</value>
     <comment>AI</comment>
   </data>
   <data name="Char.Description" xml:space="preserve">
-    <value>Char(عدد)
+    <value>Char(Number)
 يحوّل رمز ASCII ذا قيمة عددية صحيحة إلى حرف.</value>
     <comment>AI</comment>
   </data>
   <data name="ConvertToTimeZone.Description" xml:space="preserve">
-    <value>ConvertToTimeZone(تاريخ/وقت مع إزاحة, سلسلة نصية)
+    <value>ConvertToTimeZone(DateTimeOffset, String)
 يحوّل قيمة تاريخ/وقت مع إزاحة إلى القيمة المقابلة في المنطقة الزمنية المحددة.</value>
     <comment>AI</comment>
   </data>
@@ -869,122 +869,122 @@
     <comment>AI</comment>
   </data>
   <data name="IsApril.Description" xml:space="preserve">
-    <value>IsApril(تاريخ/وقت)
+    <value>IsApril(DateTime)
 تُرجع «صواب» إذا كان التاريخ المحدد يقع في شهر أبريل.</value>
     <comment>AI</comment>
   </data>
   <data name="IsAugust.Description" xml:space="preserve">
-    <value>IsAugust(تاريخ/وقت)
+    <value>IsAugust(DateTime)
 تُرجع «صواب» إذا كان التاريخ المحدد يقع في شهر أغسطس.</value>
     <comment>AI</comment>
   </data>
   <data name="IsDecember.Description" xml:space="preserve">
-    <value>IsDecember(تاريخ/وقت)
+    <value>IsDecember(DateTime)
 تُرجع «صواب» إذا كان التاريخ المحدد يقع في شهر ديسمبر.</value>
     <comment>AI</comment>
   </data>
   <data name="IsFebruary.Description" xml:space="preserve">
-    <value>IsFebruary(تاريخ/وقت)
+    <value>IsFebruary(DateTime)
 تُرجع «صواب» إذا كان التاريخ المحدد يقع في شهر فبراير.</value>
     <comment>AI</comment>
   </data>
   <data name="IsJanuary.Description" xml:space="preserve">
-    <value>IsJanuary(تاريخ/وقت)
+    <value>IsJanuary(DateTime)
 تُرجع «صواب» إذا كان التاريخ المحدد يقع في شهر يناير.</value>
     <comment>AI</comment>
   </data>
   <data name="IsJuly.Description" xml:space="preserve">
-    <value>IsJuly(تاريخ/وقت)
+    <value>IsJuly(DateTime)
 تُرجع «صواب» إذا كان التاريخ المحدد يقع في شهر يوليو.</value>
     <comment>AI</comment>
   </data>
   <data name="IsJune.Description" xml:space="preserve">
-    <value>IsJune(تاريخ/وقت)
+    <value>IsJune(DateTime)
 تُرجع «صواب» إذا كان التاريخ المحدد يقع في شهر يونيو.</value>
     <comment>AI</comment>
   </data>
   <data name="IsLastMonth.Description" xml:space="preserve">
-    <value>IsLastMonth(تاريخ/وقت)
+    <value>IsLastMonth(DateTime)
 تُرجع «صواب» إذا كان التاريخ المحدد يقع ضمن الشهر السابق.</value>
     <comment>AI</comment>
   </data>
   <data name="IsLastYear.Description" xml:space="preserve">
-    <value>IsLastYear(تاريخ/وقت)
+    <value>IsLastYear(DateTime)
 تُرجع «صواب» إذا كان التاريخ المحدد يقع ضمن السنة السابقة.</value>
     <comment>AI</comment>
   </data>
   <data name="IsMarch.Description" xml:space="preserve">
-    <value>IsMarch(تاريخ/وقت)
+    <value>IsMarch(DateTime)
 تُرجع «صواب» إذا كان التاريخ المحدد يقع في شهر مارس.</value>
     <comment>AI</comment>
   </data>
   <data name="IsMay.Description" xml:space="preserve">
-    <value>IsMay(تاريخ/وقت)
+    <value>IsMay(DateTime)
 تُرجع «صواب» إذا كان التاريخ المحدد يقع في شهر مايو.</value>
     <comment>AI</comment>
   </data>
   <data name="IsNextMonth.Description" xml:space="preserve">
-    <value>IsNextMonth(تاريخ/وقت)
+    <value>IsNextMonth(DateTime)
 تُرجع «صواب» إذا كان التاريخ المحدد يقع ضمن الشهر التالي.</value>
     <comment>AI</comment>
   </data>
   <data name="IsNextYear.Description" xml:space="preserve">
-    <value>IsNextYear(تاريخ/وقت)
+    <value>IsNextYear(DateTime)
 تُرجع «صواب» إذا كان التاريخ المحدد يقع ضمن السنة التالية.</value>
     <comment>AI</comment>
   </data>
   <data name="IsNovember.Description" xml:space="preserve">
-    <value>IsNovember(تاريخ/وقت)
+    <value>IsNovember(DateTime)
 تُرجع «صواب» إذا كان التاريخ المحدد يقع في شهر نوفمبر.</value>
     <comment>AI</comment>
   </data>
   <data name="IsNull.Description" xml:space="preserve">
-    <value>IsNull(قيمة)
+    <value>IsNull(Value)
 تُرجع «صواب» إذا كانت القيمة المحددة هي NULL.</value>
     <comment>AI</comment>
   </data>
   <data name="IsNullOrEmpty.Description" xml:space="preserve">
-    <value>IsNullOrEmpty(سلسلة نصية)
+    <value>IsNullOrEmpty(String)
 تُرجع «صواب» إذا كان كائن السلسلة النصية المحدد هو NULL أو سلسلة نصية فارغة؛ وإلا فتُرجع «خطأ».</value>
     <comment>AI</comment>
   </data>
   <data name="IsOctober.Description" xml:space="preserve">
-    <value>IsOctober(تاريخ/وقت)
+    <value>IsOctober(DateTime)
 تُرجع «صواب» إذا كان التاريخ المحدد يقع في شهر أكتوبر.</value>
     <comment>AI</comment>
   </data>
   <data name="IsSameDay.Description" xml:space="preserve">
-    <value>IsSameDay(تاريخ/وقت, تاريخ/وقت)
+    <value>IsSameDay(DateTime, DateTime)
 تُرجع «صواب» إذا كانت قيمتا التاريخ/الوقت المحددتان تقعان ضمن اليوم نفسه.</value>
     <comment>AI</comment>
   </data>
   <data name="IsSeptember.Description" xml:space="preserve">
-    <value>IsSeptember(تاريخ/وقت)
+    <value>IsSeptember(DateTime)
 تُرجع «صواب» إذا كان التاريخ المحدد يقع في شهر سبتمبر.</value>
     <comment>AI</comment>
   </data>
   <data name="IsThisMonth.Description" xml:space="preserve">
-    <value>IsThisMonth(تاريخ/وقت)
+    <value>IsThisMonth(DateTime)
 تُرجع «صواب» إذا كان التاريخ المحدد يقع ضمن الشهر الحالي.</value>
     <comment>AI</comment>
   </data>
   <data name="IsThisWeek.Description" xml:space="preserve">
-    <value>IsThisWeek(تاريخ/وقت)
+    <value>IsThisWeek(DateTime)
 تُرجع «صواب» إذا كان التاريخ المحدد يقع ضمن الأسبوع الحالي.</value>
     <comment>AI</comment>
   </data>
   <data name="IsThisYear.Description" xml:space="preserve">
-    <value>IsThisYear(تاريخ/وقت)
+    <value>IsThisYear(DateTime)
 تُرجع «صواب» إذا كان التاريخ المحدد يقع ضمن السنة الحالية.</value>
     <comment>AI</comment>
   </data>
   <data name="IsYearToDate.Description" xml:space="preserve">
-    <value>IsYearToDate(تاريخ/وقت)
+    <value>IsYearToDate(DateTime)
 تُرجع «صواب» إذا كان التاريخ المحدد يقع ضمن الفترة من بداية السنة حتى تاريخه (بدءًا من اليوم الأول من السنة الحالية وحتى التاريخ الحالي).</value>
     <comment>AI</comment>
   </data>
   <data name="Len.Description" xml:space="preserve">
-    <value>Len(قيمة)
+    <value>Len(Value)
 تُرجع عددًا صحيحًا يمثّل إما عدد الأحرف في سلسلة نصية أو العدد الاسمي للبايتات اللازمة لتخزين متغير.</value>
     <comment>AI</comment>
   </data>
@@ -1169,47 +1169,47 @@
     <comment>AI</comment>
   </data>
   <data name="Log.Description" xml:space="preserve">
-    <value>Log(القيمة)
+    <value>Log(Value)
 تُرجع اللوغاريتم الطبيعي لعدد محدد.</value>
     <comment>AI</comment>
   </data>
   <data name="Log2Param.Description" xml:space="preserve">
-    <value>Log(القيمة, الأساس)
+    <value>Log(Value, Base)
 تُرجع لوغاريتم عدد محدد لأساس محدد.</value>
     <comment>AI</comment>
   </data>
   <data name="Log10.Description" xml:space="preserve">
-    <value>Log10(القيمة)
+    <value>Log10(Value)
 تُرجع لوغاريتم عدد محدد للأساس 10.</value>
     <comment>AI</comment>
   </data>
   <data name="Lower.Description" xml:space="preserve">
-    <value>Lower(سلسلة نصية)
+    <value>Lower(String)
 تُرجع السلسلة النصية بأحرف صغيرة.</value>
     <comment>AI</comment>
   </data>
   <data name="OutOfTimeRange.Description" xml:space="preserve">
-    <value>OutOfTimeRange(الوقت, وقت البداية, وقت النهاية)
+    <value>OutOfTimeRange(Time, FromTime, ToTime)
 يرجع صواب إذا كان الوقت المحدد خارج النطاق بين وسيطَي وقت البداية ووقت النهاية، بما في ذلك الحالات التي يمتد فيها النطاق عبر منتصف الليل.</value>
     <comment>AI</comment>
   </data>
   <data name="Remove2Param.Description" xml:space="preserve">
-    <value>Remove(السلسلة النصية, موضع البداية)
+    <value>Remove(String, StartPosition)
 يحذف جميع الأحرف من هذا المثيل، بدءًا من موضع محدد.</value>
     <comment>AI</comment>
   </data>
   <data name="Remove3Param.Description" xml:space="preserve">
-    <value>Remove(السلسلة النصية, موضع البداية, الطول)
+    <value>Remove(String, StartPosition, Length)
 يحذف عددًا محددًا من الأحرف من هذا المثيل، بدءًا من موضع محدد.</value>
     <comment>AI</comment>
   </data>
   <data name="SwitchOffset.Description" xml:space="preserve">
-    <value>SwitchOffset(التاريخ والوقت بإزاحة, الإزاحة)
+    <value>SwitchOffset(DateTimeOffset, Offset)
 يرجع قيمة تاريخ ووقت بإزاحة، غُيّرت إزاحة منطقتها الزمنية المخزنة إلى إزاحة منطقة زمنية جديدة محددة.</value>
     <comment>AI</comment>
   </data>
   <data name="ToDateTime.Description" xml:space="preserve">
-    <value>ToDateTime(القيمة)
+    <value>ToDateTime(Value)
 يحوّل القيمة إلى قيمة تاريخ ووقت مكافئة.</value>
     <comment>AI</comment>
   </data>
@@ -1223,7 +1223,7 @@
     <comment>AI</comment>
   </data>
   <data name="ToDateTimeOffset.Description" xml:space="preserve">
-    <value>ToDateTimeOffset(القيمة, الإزاحة)
+    <value>ToDateTimeOffset(Value, Offset)
 حوّل قيمة تاريخ ووقت إلى تاريخ ووقت مع إزاحة زمنية. حدد التاريخ والوقت الأصليين في القيمة. حدد الإزاحة كعدد صحيح (بالدقائق) أو سلسلة نصية (مثل '+04:00'). للحفاظ على اللحظة الزمنية عند تغيير الإزاحة أو المنطقة الزمنية، استخدم SwitchOffset() أو ConvertToTimeZone().</value>
     <comment>AI</comment>
   </data>

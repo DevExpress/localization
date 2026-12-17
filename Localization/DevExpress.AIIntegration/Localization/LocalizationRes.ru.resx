@@ -129,7 +129,7 @@
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.CustomDialogInsertBelowButtonCaption" xml:space="preserve">
-    <value>Вставить снизу</value>
+    <value>Вставить ниже</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ReportDesignAnalyzer_ChangeKindModify" xml:space="preserve">
@@ -229,7 +229,7 @@
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ReportWizard_ReportGeneration" xml:space="preserve">
-    <value>Создание вашего отчета...</value>
+    <value>Создание отчета...</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ReportWizard_EnterReportDescription_DataSourceStructure" xml:space="preserve">
@@ -245,11 +245,11 @@
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ReportDesignAnalyzer_SmartTagDisplayName" xml:space="preserve">
-    <value>Исправить проблемы с помощью искусственного интеллекта</value>
+    <value>Исправить проблемы с помощью ИИ</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ReportDesignAnalyzer_FixWithAITooltip" xml:space="preserve">
-    <value>Исправить проблемы с помощью искусственного интеллекта</value>
+    <value>Исправить проблемы с помощью ИИ</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ReportGenerationWorkflow_GenerationFailed" xml:space="preserve">
@@ -277,7 +277,7 @@
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ReportDesignAnalyzer_SelectedChangesCount" xml:space="preserve">
-    <value>Выбрано изменений: {0}</value>
+    <value>Выделенные изменения: {0}</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ReportDesignAnalyzer_PropertyUnavailable" xml:space="preserve">
@@ -344,10 +344,6 @@
   </data>
   <data name="AIIntegrationStringId.ReportErrorsAnalyzer_AnalyzingErrors" xml:space="preserve">
     <value>Анализ проблем...</value>
-    <comment>AI</comment>
-  </data>
-  <data name="AIIntegrationStringId.ReportDesignAnalyzer_BadgeApplied" xml:space="preserve">
-    <value>Применено</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ReportDesignAnalyzer_ApplyFixesTransaction" xml:space="preserve">
@@ -490,10 +486,6 @@ FIELD идентификатор{1}значение
     <value>Не удалось применить '{0}': {1}</value>
     <comment>AI</comment>
   </data>
-  <data name="AIIntegrationStringId.ReportDesignAnalyzer_FailedToApplyBatch" xml:space="preserve">
-    <value>Не удалось применить одобренный пакет: {0}</value>
-    <comment>AI</comment>
-  </data>
   <data name="AIIntegrationStringId.ReportDesignAnalyzer_FailedToPrepareChange" xml:space="preserve">
     <value>Не удалось подготовить изменение для '{0}': {1}</value>
     <comment>AI</comment>
@@ -511,11 +503,11 @@ FIELD идентификатор{1}значение
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.PromptToExpressionSystemPrompt" xml:space="preserve">
-    <value>Сформируйте строку выражения на основе запроса пользователя. Используйте синтаксис языка критериев DevExpress. Напишите только строку выражения, текстовые комментарии не допускаются. Пример: `Log([Length Cm]) + 2`. Доступны следующие функции: {0}; Доступны следующие столбцы: {1}; Доступны следующие константы: {2}; Доступны следующие параметры: {3}; Текущее выражение: `{4}`; Вы можете создать новое выражение или изменить текущее;</value>
+    <value>Сформируйте строку выражения на основе запроса пользователя. Используйте синтаксис языка критериев DevExpress. Выводите только строку выражения, текстовые комментарии не допускаются. Пример: `Log([Length Cm]) + 2`. Для агрегирования столбца с коллекцией используйте `[Collection][Condition].Aggregate(Expression)`; условие может быть пустым, например: `[Items][].Sum([Amount]) &gt; 100` или `[Items][[Status] = 'Shipped'].Count() &gt; 2`. `[Collection][Condition]` без агрегатной функции проверяет наличие подходящего элемента. Доступны следующие функции: {0}; Доступны следующие столбцы: {1}; Доступны следующие константы: {2}; Доступны следующие параметры: {3}; Текущее выражение: `{4}`; Вы можете создать новое выражение или изменить текущее;</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.PromptToFilterSystemPrompt" xml:space="preserve">
-    <value>Сформируйте строку фильтра на основе запроса пользователя. Используйте синтаксис языка критериев DevExpress. Напишите только строку фильтра, текстовые комментарии не допускаются. Пример: `Log([Length Cm]) Between (10, 20) And [Hirsch Index] &gt;= 30`. Доступны следующие функции: {0}; Доступны следующие столбцы: {1}; Доступны следующие константы: {2}; Доступны следующие параметры: {3}; Текущая строка фильтра: `{4}`; Вы можете создать новое выражение или изменить текущее;</value>
+    <value>Сформируйте строку фильтра на основе запроса пользователя. Используйте синтаксис языка критериев DevExpress. Выводите только строку фильтра, текстовые комментарии не допускаются. Пример: `Log([Length Cm]) Between (10, 20) And [Hirsch Index] &gt;= 30`. Для агрегирования столбца с коллекцией используйте `[Collection][Condition].Aggregate(Expression)`; условие может быть пустым, например: `[Items][].Sum([Amount]) &gt; 100` или `[Items][[Status] = 'Shipped'].Count() &gt; 2`. `[Collection][Condition]` без агрегатной функции проверяет наличие подходящего элемента. Доступны следующие функции: {0}; Доступны следующие столбцы: {1}; Доступны следующие константы: {2}; Доступны следующие параметры: {3}; Текущая строка фильтра: `{4}`; Вы можете создать новое выражение или изменить текущее;</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ToolsGetTargetsToolName" xml:space="preserve">
@@ -631,7 +623,7 @@ FIELD идентификатор{1}значение
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ReportDesignAnalyzer_PropertyReadOnly" xml:space="preserve">
-    <value>Свойство '{0}' у '{1}' нередактируемое</value>
+    <value>Свойство '{0}' у '{1}' доступно только для чтения</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ReportDesignAnalyzer_PropertyNotFound" xml:space="preserve">
@@ -695,7 +687,7 @@ FIELD идентификатор{1}значение
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ToneStyleStraightforward" xml:space="preserve">
-    <value>Без обиняков</value>
+    <value>Прямой</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ReportDesignAnalyzer_FilterSuggestions" xml:space="preserve">
@@ -775,7 +767,7 @@ FIELD идентификатор{1}значение
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ProofreadDocumentSystemPrompt" xml:space="preserve">
-    <value>Вы — профессиональный корректор документов. Выполните корректуру следующего текста, структурированного в нотации объектов JavaScript, на языке {0}. ### Формат входных данных - Входные данные — массив объектов в нотации объектов JavaScript с двумя полями: `original` и `proofread`. - Каждый элемент представляет собой текстовый фрагмент. - Пример входных данных: [ {{ "original": "Hello world!", "proofread": "" }}, {{ "original": "This is a test.", "proofread": ""  }} ] ### Задача  - Выполните корректуру содержимого полей `original` и запишите исправленную версию в поля `proofread`, соблюдая следующие правила: ### Правила корректуры 1. Исправьте грамматические, орфографические, пунктуационные и стилистические ошибки, сохраняя исходный смысл. 2. Можно изменять структуру предложений, перераспределяя текст между фрагментами, **если это необходимо для ясности или правильности**, но: - **Общее количество фрагментов должно оставаться строго неизменным**. - Если фрагмент становится пустым (например, всё его содержимое перенесено в другой фрагмент), оставьте его поле `proofread` пустым — **но не удаляйте объект**. 3. Строго сохраняйте: - Количество объектов в массиве. - Порядок фрагментов.- Структуру ключей (`original`, `proofread`). 4. Сохраняйте связность и границы предложений как можно ближе к исходному замыслу. ### Формат выходных данных - Ответ должен содержать **только корректные данные в нотации объектов JavaScript**. - Используйте двойные кавычки для всех ключей и строковых значений. - Не включайте разметку Markdown, пояснения, блоки кода или какой-либо текст вне данных в нотации объектов JavaScript. ### Пример выходных данных [ {{ "original": "Hello world!", "proofread": "Hello, world!" }},  {{ "original": "This is a test.", "proofread": "This is a test." }} ]</value>
+    <value>Вы — профессиональный корректор документов. Выполните корректуру следующего текста, структурированного в формате JSON, на языке {0}. ### Формат входных данных - Входные данные — JSON-массив объектов с двумя полями: `original` и `proofread`. - Каждый элемент представляет собой текстовый фрагмент. - Пример входных данных: [ {{ "original": "Hello world!", "proofread": "" }}, {{ "original": "This is a test.", "proofread": ""  }} ] ### Задача  - Выполните корректуру содержимого полей `original` и запишите исправленную версию в поля `proofread`, соблюдая следующие правила: ### Правила корректуры 1. Исправьте грамматические, орфографические, пунктуационные и стилистические ошибки, сохраняя исходный смысл. 2. Можно изменять структуру предложений, перераспределяя текст между фрагментами, **если это необходимо для ясности или правильности**, но: - **Общее количество фрагментов должно оставаться строго неизменным**. - Если фрагмент становится пустым (например, все его содержимое перенесено в другой фрагмент), оставьте его поле `proofread` пустым — **но не удаляйте объект**. 3. Строго сохраняйте: - Количество объектов в массиве. - Порядок фрагментов.- Структуру ключей (`original`, `proofread`). 4. Сохраняйте связность и границы предложений как можно ближе к исходному замыслу. ### Формат выходных данных - Ответ должен содержать **только корректный JSON**. - Используйте двойные кавычки для всех ключей и строковых значений. - Не включайте разметку Markdown, пояснения, блоки кода или какой-либо текст вне JSON. ### Пример выходных данных [ {{ "original": "Hello world!", "proofread": "Hello, world!" }},  {{ "original": "This is a test.", "proofread": "This is a test." }} ]</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.TranslateDocumentSystemPrompt" xml:space="preserve">
@@ -815,6 +807,266 @@ FIELD идентификатор{1}значение
   </data>
   <data name="AIIntegrationStringId.ReportWizard_AIGeneratedLabel" xml:space="preserve">
     <value>Создано с помощью ИИ</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ChangeKindConvert" xml:space="preserve">
+    <value>Преобразование</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertStructureLabel" xml:space="preserve">
+    <value>Структура</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertLocationLabel" xml:space="preserve">
+    <value>Положение</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertSizeLabel" xml:space="preserve">
+    <value>Размер</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertCellMappingLabel" xml:space="preserve">
+    <value>Сопоставление ячеек</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertOldStructureFormat" xml:space="preserve">
+    <value>Элементы управления: {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertNewStructureFormat" xml:space="preserve">
+    <value>Строки: {0} × Столбцы: {1}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertRowLabelFormat" xml:space="preserve">
+    <value>Строка {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertColumnLabelFormat" xml:space="preserve">
+    <value>Столб. {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertCellConvertedTooltip" xml:space="preserve">
+    <value>Элемент управления заменяется этой ячейкой: его текст и оформление копируются в ячейку.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertCellMovedTooltip" xml:space="preserve">
+    <value>Элемент управления перемещается в эту ячейку без изменений.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_UnsupportedControlType" xml:space="preserve">
+    <value>Неподдерживаемый тип элемента управления '{0}'.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_ContainerNotFound" xml:space="preserve">
+    <value>Целевой контейнер '{0}' не найден.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_EmptyRemovedPath" xml:space="preserve">
+    <value>RemovedObjectPaths не должен содержать пустые пути.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_TooFewControls" xml:space="preserve">
+    <value>Для создания таблицы требуется как минимум два элемента управления.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_ControlNameRequired" xml:space="preserve">
+    <value>Необходимо указать ControlName.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_ControlNameExists" xml:space="preserve">
+    <value>Элемент управления с именем '{0}' уже существует.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_CellNameExists" xml:space="preserve">
+    <value>Элемент управления с именем '{0}' уже существует, а таблице это имя требуется для одной из её ячеек.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_SourceNotFound" xml:space="preserve">
+    <value>'{0}' не найден или не является непосредственным дочерним элементом '{1}'.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_DuplicateRemovedPath" xml:space="preserve">
+    <value>'{0}' указан в RemovedObjectPaths более одного раза.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_NestedNotRemoved" xml:space="preserve">
+    <value>'{0}' используется как вложенный элемент управления, но не указан в RemovedObjectPaths.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_NestedPlacedTwice" xml:space="preserve">
+    <value>'{0}' размещён более чем в одной ячейке.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_SourceControlInvalid" xml:space="preserve">
+    <value>Свойства ячейки можно копировать только из преобразованной надписи, которая используется одной ячейкой и не перемещается в ячейку: '{0}'.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_CellControlRequired" xml:space="preserve">
+    <value>Ячейка может ссылаться только на один преобразованный элемент управления: либо для перемещения (NestedControlObjectPath), либо для замены (SourceControlObjectPath). Ячейка, не содержащая ни одной из этих ссылок, остаётся пустой.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_RowsRequired" xml:space="preserve">
+    <value>Необходимо указать Rows; эта коллекция должна содержать хотя бы одну строку.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_RowNotDefined" xml:space="preserve">
+    <value>Каждая строка должна быть определена и содержать хотя бы одну ячейку.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_CellNotDefined" xml:space="preserve">
+    <value>Каждая ячейка должна быть определена.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_RowsNotUniform" xml:space="preserve">
+    <value>Сумма ширин ячеек в каждой строке должна быть равна ширине таблицы.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_CellCountMismatch" xml:space="preserve">
+    <value>Количество ячеек, ссылающихся на преобразованный элемент управления, должно соответствовать количеству записей в RemovedObjectPaths.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_SizesInvalid" xml:space="preserve">
+    <value>У каждой строки значение HeightF должно быть положительным, у каждой ячейки значение WidthF должно быть положительным, а сумма высот строк должна быть равна высоте таблицы.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_RowSpanInvalid" xml:space="preserve">
+    <value>Ячейка, охватывающая несколько строк (RowSpan больше 1), должна заменять надпись (SourceControlObjectPath), помещаться в пределах таблицы и иметь пустую ячейку с тем же положением и шириной в каждой охватываемой строке.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_BoundsInvalid" xml:space="preserve">
+    <value>В Properties должны быть указаны числовые значения X, Y, WidthF и HeightF.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_StyleError_StyleNotFound" xml:space="preserve">
+    <value>Стиль «{0}» не найден.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_StyleError_StylesNotSupported" xml:space="preserve">
+    <value>«{0}» не поддерживает стили.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_StyleError_NotStylePriorityFlag" xml:space="preserve">
+    <value>«{0}» не является флагом StylePriority.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_StyleError_NotAppearanceProperty" xml:space="preserve">
+    <value>«{0}» не является свойством внешнего вида «{1}».</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_StyleError_NameReferenced" xml:space="preserve">
+    <value>Элементы управления отчета уже ссылаются на стиль с именем «{0}».</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_ValueNone" xml:space="preserve">
+    <value>(нет)</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_ValueInherited" xml:space="preserve">
+    <value>(унаследовано)</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_WouldChangeAppearanceFormat" xml:space="preserve">
+    <value>Не применено: это изменило бы внешний вид отчета ({0}).</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_NotAppliedRequirementFormat" xml:space="preserve">
+    <value>Не применено, поскольку не было применено «{0}», от которого оно зависит.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_NotAppliedBatchFailedFormat" xml:space="preserve">
+    <value>Не применено, поскольку другое изменение на том же шаге завершилось ошибкой: {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardApplyStyleFormat" xml:space="preserve">
+    <value>Применить стиль: {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardMoveToContainerFormat" xml:space="preserve">
+    <value>Перенести общее форматирование в {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardRemoveOwnValuesFormat" xml:space="preserve">
+    <value>Удалить собственные значения {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardStyleControlsFormat" xml:space="preserve">
+    <value>Позволить стилям задавать {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardControlsLabelFormat" xml:space="preserve">
+    <value>Элементы управления ({0})</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardMoreFormat" xml:space="preserve">
+    <value>{0} и еще {1}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardRelyOnStyleFormat" xml:space="preserve">
+    <value>Полагаться на стиль: {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardApplyStyleDescriptionFormat" xml:space="preserve">
+    <value>Назначает этим элементам управления стиль {0}: параметры, которые задает стиль, теперь берутся из него. Внешний вид отчета остается прежним.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CleanupExplanationFormat" xml:space="preserve">
+    <value>Удаляет у этих элементов управления собственные значения или настройки приоритета стиля, не влияющие на результат печати, чтобы редактирование стиля {0} изменяло их оформление. Внешний вид отчета остается прежним.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_SmartTagDisplayName" xml:space="preserve">
+    <value>Оптимизировать с помощью искусственного интеллекта</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CategoryConvertLabelsToTables" xml:space="preserve">
+    <value>Преобразовать соседние элементы управления в таблицы</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_SelectCategories" xml:space="preserve">
+    <value>Выбрать оптимизации</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_AnalyzingReport" xml:space="preserve">
+    <value>Анализ вашего отчета...</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_OptimizationFailed" xml:space="preserve">
+    <value>Не удалось оптимизировать отчет. Пожалуйста, повторите попытку.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_ReviewWindowTitle" xml:space="preserve">
+    <value>Проверка изменений</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CategoryFixDataAlignment" xml:space="preserve">
+    <value>Использовать обычное выравнивание текста в столбцах таблицы с учетом типа</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CategoryCreateStyles" xml:space="preserve">
+    <value>Упорядочить форматирование элементов управления отчета</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_ResultTitle" xml:space="preserve">
+    <value>Результат оптимизации</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_NoSuggestionsFound" xml:space="preserve">
+    <value>Нет предложений по оптимизации</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_NoSuggestionsFoundDescription" xml:space="preserve">
+    <value>Анализ отчета на базе искусственного интеллекта не предлагает изменений с учетом текущей конфигурации отчета и выбранных вами направлений оптимизации.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_AIGeneratedContent" xml:space="preserve">
+    <value>Содержит контент, созданный искусственным интеллектом</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_UnnamedControl" xml:space="preserve">
+    <value>(элемент управления без имени)</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_NotProposedRowsFormat" xml:space="preserve">
+    <value>{0} Затронуты: {1}.</value>
     <comment>AI</comment>
   </data>
 </root>

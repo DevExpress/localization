@@ -346,10 +346,6 @@
     <value>Analýza problémů...</value>
     <comment>AI</comment>
   </data>
-  <data name="AIIntegrationStringId.ReportDesignAnalyzer_BadgeApplied" xml:space="preserve">
-    <value>Použito</value>
-    <comment>AI</comment>
-  </data>
   <data name="AIIntegrationStringId.ReportDesignAnalyzer_ApplyFixesTransaction" xml:space="preserve">
     <value>Použít opravy navržené umělou inteligencí</value>
     <comment>AI</comment>
@@ -490,10 +486,6 @@ Vyhledávací řetězec pochází ze zprávy uživatele.</value>
     <value>Nepodařilo se použít '{0}': {1}</value>
     <comment>AI</comment>
   </data>
-  <data name="AIIntegrationStringId.ReportDesignAnalyzer_FailedToApplyBatch" xml:space="preserve">
-    <value>Nepodařilo se použít schválenou dávku: {0}</value>
-    <comment>AI</comment>
-  </data>
   <data name="AIIntegrationStringId.ReportDesignAnalyzer_FailedToPrepareChange" xml:space="preserve">
     <value>Nepodařilo se připravit změnu u '{0}': {1}</value>
     <comment>AI</comment>
@@ -511,11 +503,11 @@ Vyhledávací řetězec pochází ze zprávy uživatele.</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.PromptToExpressionSystemPrompt" xml:space="preserve">
-    <value>Vygenerujte řetězec výrazu na základě zadání uživatele. Použijte syntaxi jazyka DevExpress Criteria Language. Napište pouze řetězec výrazu, textové komentáře nejsou povoleny. Příklad: `Log([Length Cm]) + 2`. K dispozici jsou následující funkce: {0}; K dispozici jsou následující sloupce: {1}; K dispozici jsou následující konstanty: {2}; K dispozici jsou následující parametry: {3}; Aktuální výraz je `{4}`; Můžete vytvořit nový výraz nebo upravit stávající;</value>
+    <value>Vygenerujte řetězec výrazu na základě zadání uživatele. Použijte syntaxi jazyka DevExpress Criteria Language. Napište pouze řetězec výrazu, textové komentáře nejsou povoleny. Příklad: `Log([Length Cm]) + 2`. K agregaci sloupce kolekce použijte `[Collection][Condition].Aggregate(Expression)`; podmínka může být prázdná, například: `[Items][].Sum([Amount]) &gt; 100` nebo `[Items][[Status] = 'Shipped'].Count() &gt; 2`. Zápis `[Collection][Condition]` bez agregace ověřuje, zda existuje odpovídající položka. K dispozici jsou následující funkce: {0}; K dispozici jsou následující sloupce: {1}; K dispozici jsou následující konstanty: {2}; K dispozici jsou následující parametry: {3}; Aktuální výraz je `{4}`; Můžete vytvořit nový výraz nebo upravit stávající;</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.PromptToFilterSystemPrompt" xml:space="preserve">
-    <value>Vygenerujte řetězec filtru na základě zadání uživatele. Použijte syntaxi jazyka DevExpress Criteria Language. Napište pouze řetězec filtru, textové komentáře nejsou povoleny. Příklad: `Log([Length Cm]) Between (10, 20) And [Hirsch Index] &gt;= 30`. K dispozici jsou následující funkce: {0}; K dispozici jsou následující sloupce: {1}; K dispozici jsou následující konstanty: {2}; K dispozici jsou následující parametry: {3}; Aktuální řetězec filtru je `{4}`; Můžete vytvořit nový výraz nebo upravit stávající;</value>
+    <value>Vygenerujte řetězec filtru na základě zadání uživatele. Použijte syntaxi jazyka DevExpress Criteria Language. Napište pouze řetězec filtru, textové komentáře nejsou povoleny. Příklad: `Log([Length Cm]) Between (10, 20) And [Hirsch Index] &gt;= 30`. K agregaci sloupce kolekce použijte `[Collection][Condition].Aggregate(Expression)`; podmínka může být prázdná, například: `[Items][].Sum([Amount]) &gt; 100` nebo `[Items][[Status] = 'Shipped'].Count() &gt; 2`. Zápis `[Collection][Condition]` bez agregace ověřuje, zda existuje odpovídající položka. K dispozici jsou následující funkce: {0}; K dispozici jsou následující sloupce: {1}; K dispozici jsou následující konstanty: {2}; K dispozici jsou následující parametry: {3}; Aktuální řetězec filtru je `{4}`; Můžete vytvořit nový výraz nebo upravit stávající;</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ToolsGetTargetsToolName" xml:space="preserve">
@@ -815,6 +807,266 @@ ROLE uživatele: {1}</value>
   </data>
   <data name="AIIntegrationStringId.ReportWizard_AIGeneratedLabel" xml:space="preserve">
     <value>Vygenerováno pomocí AI</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ChangeKindConvert" xml:space="preserve">
+    <value>Převod</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertStructureLabel" xml:space="preserve">
+    <value>Struktura</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertLocationLabel" xml:space="preserve">
+    <value>Poloha</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertSizeLabel" xml:space="preserve">
+    <value>Velikost</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertCellMappingLabel" xml:space="preserve">
+    <value>Mapování buněk</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertOldStructureFormat" xml:space="preserve">
+    <value>Ovládací prvky: {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertNewStructureFormat" xml:space="preserve">
+    <value>Řádky: {0} × Sloupce: {1}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertRowLabelFormat" xml:space="preserve">
+    <value>Řádek {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertColumnLabelFormat" xml:space="preserve">
+    <value>Sl. {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertCellConvertedTooltip" xml:space="preserve">
+    <value>Ovládací prvek je nahrazen touto buňkou: jeho text a vzhled jsou zkopírovány do buňky.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertCellMovedTooltip" xml:space="preserve">
+    <value>Ovládací prvek je přesunut do této buňky beze změn.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_UnsupportedControlType" xml:space="preserve">
+    <value>Nepodporovaný typ ovládacího prvku '{0}'.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_ContainerNotFound" xml:space="preserve">
+    <value>Cílový kontejner '{0}' nebyl nalezen.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_EmptyRemovedPath" xml:space="preserve">
+    <value>RemovedObjectPaths nesmí obsahovat prázdné cesty.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_TooFewControls" xml:space="preserve">
+    <value>K vytvoření tabulky jsou zapotřebí alespoň dva ovládací prvky.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_ControlNameRequired" xml:space="preserve">
+    <value>ControlName je povinný.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_ControlNameExists" xml:space="preserve">
+    <value>Ovládací prvek s názvem '{0}' již existuje.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_CellNameExists" xml:space="preserve">
+    <value>Ovládací prvek s názvem '{0}' již existuje a tabulka tento název potřebuje pro jednu ze svých buněk.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_SourceNotFound" xml:space="preserve">
+    <value>'{0}' se nepodařilo najít nebo není přímým potomkem '{1}'.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_DuplicateRemovedPath" xml:space="preserve">
+    <value>'{0}' je v RemovedObjectPaths uvedeno více než jednou.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_NestedNotRemoved" xml:space="preserve">
+    <value>'{0}' se používá jako vnořený ovládací prvek, ale není uveden v RemovedObjectPaths.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_NestedPlacedTwice" xml:space="preserve">
+    <value>'{0}' je umístěno do více než jedné buňky.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_SourceControlInvalid" xml:space="preserve">
+    <value>Vlastnosti buňky lze kopírovat pouze z převedeného popisku, který používá jediná buňka a který není přesunut do buňky: '{0}'.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_CellControlRequired" xml:space="preserve">
+    <value>Buňka může odkazovat pouze na jeden převedený ovládací prvek: buď na prvek k přesunutí (NestedControlObjectPath), nebo k nahrazení (SourceControlObjectPath). Buňka, která neodkazuje ani na jeden, zůstane prázdná.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_RowsRequired" xml:space="preserve">
+    <value>Rows je povinné a musí obsahovat alespoň jeden řádek.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_RowNotDefined" xml:space="preserve">
+    <value>Každý řádek musí být definován a obsahovat alespoň jednu buňku.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_CellNotDefined" xml:space="preserve">
+    <value>Každá buňka musí být definována.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_RowsNotUniform" xml:space="preserve">
+    <value>Součet šířek buněk v každém řádku musí být roven šířce tabulky.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_CellCountMismatch" xml:space="preserve">
+    <value>Počet buněk, které odkazují na převedený ovládací prvek, musí odpovídat počtu položek v RemovedObjectPaths.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_SizesInvalid" xml:space="preserve">
+    <value>Každý řádek musí mít kladnou hodnotu HeightF a každá buňka kladnou hodnotu WidthF a součet výšek řádků musí být roven výšce tabulky.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_RowSpanInvalid" xml:space="preserve">
+    <value>Buňka, která zabírá více řádků (RowSpan větší než 1), musí nahrazovat popisek (SourceControlObjectPath), vejít se do tabulky a mít v každém řádku, který zabírá, prázdnou buňku na stejné pozici a se stejnou šířkou.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_BoundsInvalid" xml:space="preserve">
+    <value>Properties musí obsahovat číselné hodnoty X, Y, WidthF a HeightF.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_StyleError_StyleNotFound" xml:space="preserve">
+    <value>Styl '{0}' nebyl nalezen.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_StyleError_StylesNotSupported" xml:space="preserve">
+    <value>'{0}' nepodporuje styly.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_StyleError_NotStylePriorityFlag" xml:space="preserve">
+    <value>'{0}' není příznakem StylePriority.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_StyleError_NotAppearanceProperty" xml:space="preserve">
+    <value>'{0}' není vlastností vzhledu objektu '{1}'.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_StyleError_NameReferenced" xml:space="preserve">
+    <value>Ovládací prvky sestavy již odkazují na styl s názvem '{0}'.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_ValueNone" xml:space="preserve">
+    <value>(žádné)</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_ValueInherited" xml:space="preserve">
+    <value>(zděděno)</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_WouldChangeAppearanceFormat" xml:space="preserve">
+    <value>Nepoužito: změnilo by to vzhled sestavy ({0}).</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_NotAppliedRequirementFormat" xml:space="preserve">
+    <value>Nepoužito, protože nebylo použito „{0}“, na čemž tato změna závisí.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_NotAppliedBatchFailedFormat" xml:space="preserve">
+    <value>Nepoužito, protože jiná změna ve stejném kroku selhala: {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardApplyStyleFormat" xml:space="preserve">
+    <value>Použít styl: {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardMoveToContainerFormat" xml:space="preserve">
+    <value>Přesunout sdílené formátování do {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardRemoveOwnValuesFormat" xml:space="preserve">
+    <value>Odstranit vlastní {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardStyleControlsFormat" xml:space="preserve">
+    <value>Nechat styly nastavit {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardControlsLabelFormat" xml:space="preserve">
+    <value>Ovládací prvky ({0})</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardMoreFormat" xml:space="preserve">
+    <value>{0} a {1} navíc</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardRelyOnStyleFormat" xml:space="preserve">
+    <value>Spolehnout se na styl: {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardApplyStyleDescriptionFormat" xml:space="preserve">
+    <value>Přiřadí těmto ovládacím prvkům styl {0}: nastavení poskytovaná stylem se nyní přebírají z něj. Vzhled sestavy zůstává stejný.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CleanupExplanationFormat" xml:space="preserve">
+    <value>Odstraní vlastní hodnoty nebo nastavení priority stylu těchto ovládacích prvků, které nemají vliv na tiskový výstup, takže úprava stylu {0} tyto prvky změní. Vzhled sestavy zůstává stejný.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_SmartTagDisplayName" xml:space="preserve">
+    <value>Optimalizovat pomocí umělé inteligence</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CategoryConvertLabelsToTables" xml:space="preserve">
+    <value>Převést sousední ovládací prvky na tabulky</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_SelectCategories" xml:space="preserve">
+    <value>Vybrat optimalizace</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_AnalyzingReport" xml:space="preserve">
+    <value>Probíhá analýza vaší sestavy...</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_OptimizationFailed" xml:space="preserve">
+    <value>Optimalizace sestavy selhala. Zkuste to prosím znovu.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_ReviewWindowTitle" xml:space="preserve">
+    <value>Kontrola změn</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CategoryFixDataAlignment" xml:space="preserve">
+    <value>Použít obecné zarovnání textu podle typu ve sloupcích tabulky</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CategoryCreateStyles" xml:space="preserve">
+    <value>Pročistit formátování ovládacích prvků sestavy</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_ResultTitle" xml:space="preserve">
+    <value>Výsledek optimalizace</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_NoSuggestionsFound" xml:space="preserve">
+    <value>Žádné návrhy na optimalizaci</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_NoSuggestionsFoundDescription" xml:space="preserve">
+    <value>Analýza sestavy využívající umělou inteligenci nenavrhuje žádné změny na základě aktuální konfigurace sestavy a oblastí optimalizace, které jste vybrali.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_AIGeneratedContent" xml:space="preserve">
+    <value>Obsahuje obsah vytvořený umělou inteligencí</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_UnnamedControl" xml:space="preserve">
+    <value>(nepojmenovaný ovládací prvek)</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_NotProposedRowsFormat" xml:space="preserve">
+    <value>{0} Dotčeno: {1}.</value>
     <comment>AI</comment>
   </data>
 </root>

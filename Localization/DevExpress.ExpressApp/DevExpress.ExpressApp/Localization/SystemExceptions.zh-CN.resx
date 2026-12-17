@@ -142,7 +142,7 @@
   </data>
   <data name="CannotProcessTheRequestedUrl" xml:space="preserve">
     <value>不能处理请求的 url</value>
-    <comment>Community:无法处理请求的统一资源定位器</comment>
+    <comment>Community:无法处理请求的 URL</comment>
   </data>
   <data name="CustomizePopupWindowParamsEventArgsViewIsNull" xml:space="preserve">
     <value>若要避免此错误有必要处理 CustomizePopupWindowParams 事件时分配的 CustomizePopupWindowParamsEventArgs.View 属性。若要完成此任务，请创建一个视图使用 XafApplication.CreateDetailView/CreateListView 方法。请参阅该产品的文档在这些类和方法的更多详细信息。如果这没有帮助，请联系我们的支持团队在 https://supportcenter.devexpress.com/</value>
@@ -234,7 +234,7 @@
   </data>
   <data name="CannotFindThePropertyWithinTheClass" xml:space="preserve">
     <value>找不到 '{1}' 类中的属性 '{0}'</value>
-    <comment>Community:在类 '{1}' 中查找不到属性 '{0}'</comment>
+    <comment>Community:在类 '{1}' 中找不到属性 '{0}'</comment>
   </data>
   <data name="DictionaryPathItemParsingFailed" xml:space="preserve">
     <value>字典路径项目解析失败。表达式 '{0}' 中有一个语法错误</value>
@@ -350,15 +350,11 @@
   </data>
   <data name="YouCannotChangeCurrentAspect" xml:space="preserve">
     <value>。这取决于当前线程的区域性</value>
-    <comment>Community:无法更改当前切面。它取决于当前线程的区域性</comment>
+    <comment>Community:无法更改当前层面。它取决于当前线程的区域性</comment>
   </data>
   <data name="AttributeShouldStartWithSymbol" xml:space="preserve">
     <value>属性 '{0}' 应该开始与 ' @' 符号： '{1}'</value>
     <comment>Community:属性 '{0}' 应以 '@' 符号开头：'{1}'</comment>
-  </data>
-  <data name="CannotAccessCollectionCollectionSourceIsBeingIntialized" xml:space="preserve">
-    <value>你不能访问的集合属性，因为现在正在初始化集合源。例如，当您尝试访问的集合属性在 ViewController 的 OnActivated 方法中时，可能会发生此错误。若要避免此错误有的需要在以后的时间，已经初始化集合源时访问的集合属性。这样做的最佳方法是处理 CollectionChanged 事件。请参阅该产品的文档在这些类和方法的更多详细信息。如果这没有帮助，请联系我们的支持团队在 https://supportcenter.devexpress.com/</value>
-    <comment>Community:无法访问 Collection 属性，因为集合源目前正在初始化。例如，在 ViewController 的 OnActivated 方法中尝试访问 Collection 属性时，可能会出现此错误。要避免此错误，必须等集合源初始化完成后再访问 Collection 属性。最佳方法是处理 CollectionChanged 事件。有关这些类和方法的详细信息，请参阅产品文档。如果仍无法解决问题，请通过 https://supportcenter.devexpress.com/ 联系我们的支持团队</comment>
   </data>
   <data name="CannotAddToEmptySingleton" xml:space="preserve">
     <value>不能添加到空的单身人士。创建集合的新实例</value>
@@ -394,7 +390,7 @@
   </data>
   <data name="InvalidParametrizedActionValueType" xml:space="preserve">
     <value>无效的值类型分配给 '{0}' 参数化行动。设置整型、 字符串或日期时间类型而不是.</value>
-    <comment>Community:为参数化操作 '{0}' 指定的值类型无效。请改用整数、字符串或日期/时间类型。</comment>
+    <comment>Community:为参数化操作 '{0}' 指定的值类型无效。请改用 Int、String 或 DateTime 类型。</comment>
   </data>
   <data name="IsNotValidNamespacePrefixDescription" xml:space="preserve">
     <value>'{0}' 是不是有效的命名空间前缀说明</value>
@@ -425,11 +421,11 @@
     <comment>AI</comment>
   </data>
   <data name="CannotProcessTheRequestedUrlActionItemWasNotFound" xml:space="preserve">
-    <value>无法处理请求的统一资源定位器，未找到操作项 '{0}'</value>
+    <value>无法处理请求的 URL，未找到操作项 '{0}'</value>
     <comment>AI</comment>
   </data>
   <data name="CannotReadDictionaryFromResource" xml:space="preserve">
-    <value>无法从程序集 '{0}' 的资源 '{1}' 中读取字典</value>
+    <value>无法从程序集 '{1}' 的资源 '{0}' 中读取字典</value>
     <comment>AI</comment>
   </data>
   <data name="CannotSetEditValueAvailableValues" xml:space="preserve">
@@ -449,7 +445,7 @@
     <comment>AI</comment>
   </data>
   <data name="CannotFindListViewWithId" xml:space="preserve">
-    <value>查找不到 ID='{0}' 的列表视图</value>
+    <value>找不到 ID='{0}' 的列表视图</value>
     <comment>AI</comment>
   </data>
   <data name="ClassDoesntImplementInterface" xml:space="preserve">
@@ -482,10 +478,6 @@
   </data>
   <data name="MethodShouldBeUsed" xml:space="preserve">
     <value>应使用 '{0}' 方法</value>
-    <comment>AI</comment>
-  </data>
-  <data name="NodeContainsDuplicatedChildNodes" xml:space="preserve">
-    <value>节点 '{0}' 包含两个子节点，其键属性的值均为 '{1}'。 \r\n  节点1：'{2}'\r\n  节点2：'{3}'</value>
     <comment>AI</comment>
   </data>
   <data name="NotRegisteredReadOnlyParameterException" xml:space="preserve">
@@ -582,6 +574,34 @@
   </data>
   <data name="UnknownViewNodeName" xml:space="preserve">
     <value>未知视图节点名称：'{0}'\r\n允许的名称：'{1}'，'{2}'</value>
+    <comment>AI</comment>
+  </data>
+  <data name="CannotFindTheMemberWithinTheClass" xml:space="preserve">
+    <value>在类 '{1}' 中找不到成员 '{0}'</value>
+    <comment>AI</comment>
+  </data>
+  <data name="SharedPartIncorrectRegistration" xml:space="preserve">
+    <value>接口 '{0}' 已注册为共享部件。至少应有一个继承此接口的接口注册为实体。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="TenantNotFound" xml:space="preserve">
+    <value>租户 '{0}' 不存在。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="ValidationCannotFindTheAssociatedMemberInTargetClassForCollectionProperty" xml:space="preserve">
+    <value>类 {1} 的集合属性 {0} 在目标对象类 {2} 中没有关联成员</value>
+    <comment>AI</comment>
+  </data>
+  <data name="InfiniteRecursionDetectedInGenerateColumns" xml:space="preserve">
+    <value>为类 '{0}' 的列表视图生成列时检测到无限递归。嵌套次数超过了 {1} 的限制（通过 MaxRecursionDepth 属性指定）。请检查数据模型结构。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="InvalidStreamDataException" xml:space="preserve">
+    <value>缓存加载错误。请联系管理员了解更多详细信息。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="CustomPersistentPropertiesAreNotSupported" xml:space="preserve">
+    <value>类型 '{0}' 不支持自定义持久化属性（直接在应用程序模型或 TypesInfo 系统中定义）。</value>
     <comment>AI</comment>
   </data>
 </root>

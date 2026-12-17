@@ -173,7 +173,7 @@
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ReportChat_DockPanel_Text" xml:space="preserve">
-    <value>رفيق قائم على الذكاء الاصطناعي</value>
+    <value>مساعد الذكاء الاصطناعي</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.AIInputSuggestExpression" xml:space="preserve">
@@ -245,11 +245,11 @@
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ReportDesignAnalyzer_SmartTagDisplayName" xml:space="preserve">
-    <value>إصلاح المشكلات باستخدام الذكاء الصناعي</value>
+    <value>إصلاح المشكلات باستخدام الذكاء الاصطناعي</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ReportDesignAnalyzer_FixWithAITooltip" xml:space="preserve">
-    <value>إصلاح المشكلات باستخدام الذكاء الصناعي</value>
+    <value>إصلاح المشكلات باستخدام الذكاء الاصطناعي</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ReportGenerationWorkflow_GenerationFailed" xml:space="preserve">
@@ -346,12 +346,8 @@
     <value>جارٍ تحليل المشكلات...</value>
     <comment>AI</comment>
   </data>
-  <data name="AIIntegrationStringId.ReportDesignAnalyzer_BadgeApplied" xml:space="preserve">
-    <value>مطبّق</value>
-    <comment>AI</comment>
-  </data>
   <data name="AIIntegrationStringId.ReportDesignAnalyzer_ApplyFixesTransaction" xml:space="preserve">
-    <value>تطبيق الإصلاحات المقترحة من الذكاء الصناعي</value>
+    <value>تطبيق الإصلاحات المقترحة من الذكاء الاصطناعي</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.MenuItemCustomRequest" xml:space="preserve">
@@ -371,7 +367,7 @@
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ReportGenerationWorkflow_BuildingLayout" xml:space="preserve">
-    <value>جارٍ إنشاء مخطط التقرير...</value>
+    <value>جارٍ إنشاء تخطيط التقرير...</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.MenuItemChangeStyle" xml:space="preserve">
@@ -490,10 +486,6 @@ FIELD معرف{1}قيمة
     <value>فشل تطبيق '{0}': {1}</value>
     <comment>AI</comment>
   </data>
-  <data name="AIIntegrationStringId.ReportDesignAnalyzer_FailedToApplyBatch" xml:space="preserve">
-    <value>فشل تطبيق الدُفعة المعتمدة: {0}</value>
-    <comment>AI</comment>
-  </data>
   <data name="AIIntegrationStringId.ReportDesignAnalyzer_FailedToPrepareChange" xml:space="preserve">
     <value>فشل إعداد تغيير على '{0}': {1}</value>
     <comment>AI</comment>
@@ -511,11 +503,11 @@ FIELD معرف{1}قيمة
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.PromptToExpressionSystemPrompt" xml:space="preserve">
-    <value>أنشئ سلسلة نصية لتعبير بناءً على طلب المستخدم. استخدم صيغة لغة معايير DevExpress. اكتب السلسلة النصية للتعبير فقط، ولا يُسمح بأي تعليقات نصية. مثال: `Log([Length Cm]) + 2`. الدوال التالية متاحة: {0}; الأعمدة التالية متاحة: {1}; الثوابت التالية متاحة: {2}; المعلمات التالية متاحة: {3}; التعبير الحالي هو `{4}`; يمكنك إما إنشاء تعبير جديد أو تعديل التعبير الحالي;</value>
+    <value>أنشئ سلسلة تعبير بناءً على مطالبة المستخدم. استخدم بناء جملة لغة معايير DevExpress. اكتب سلسلة التعبير فقط، ولا يُسمح بأي تعليقات نصية. مثال: `Log([Length Cm]) + 2`. لإجراء تجميع على عمود مجموعة، استخدم `[Collection][Condition].Aggregate(Expression)`؛ يمكن أن يكون الشرط فارغًا، على سبيل المثال: `[Items][].Sum([Amount]) &gt; 100` أو `[Items][[Status] = 'Shipped'].Count() &gt; 2`. يتحقق `[Collection][Condition]` دون دالة تجميع من وجود عنصر مطابق. الدالات التالية متاحة: {0}؛ الأعمدة التالية متاحة: {1}؛ الثوابت التالية متاحة: {2}؛ المعلمات التالية متاحة: {3}؛ التعبير الحالي هو `{4}`؛ يمكنك إما إنشاء تعبير جديد أو تعديل التعبير الحالي؛</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.PromptToFilterSystemPrompt" xml:space="preserve">
-    <value>أنشئ سلسلة نصية للتصفية بناءً على طلب المستخدم. استخدم صيغة لغة معايير DevExpress. اكتب السلسلة النصية للتصفية فقط، ولا يُسمح بأي تعليقات نصية. مثال: `Log([Length Cm]) Between (10, 20) And [Hirsch Index] &gt;= 30`. الدوال التالية متاحة: {0}; الأعمدة التالية متاحة: {1}; الثوابت التالية متاحة: {2}; المعلمات التالية متاحة: {3}; السلسلة النصية الحالية للتصفية هي `{4}`; يمكنك إما إنشاء تعبير جديد أو تعديل التعبير الحالي;</value>
+    <value>أنشئ سلسلة عامل تصفية بناءً على مطالبة المستخدم. استخدم بناء جملة لغة معايير DevExpress. اكتب سلسلة عامل التصفية فقط، ولا يُسمح بأي تعليقات نصية. مثال: `Log([Length Cm]) Between (10, 20) And [Hirsch Index] &gt;= 30`. لإجراء تجميع على عمود مجموعة، استخدم `[Collection][Condition].Aggregate(Expression)`؛ يمكن أن يكون الشرط فارغًا، على سبيل المثال: `[Items][].Sum([Amount]) &gt; 100` أو `[Items][[Status] = 'Shipped'].Count() &gt; 2`. يتحقق `[Collection][Condition]` دون دالة تجميع من وجود عنصر مطابق. الدالات التالية متاحة: {0}؛ الأعمدة التالية متاحة: {1}؛ الثوابت التالية متاحة: {2}؛ المعلمات التالية متاحة: {3}؛ سلسلة عامل التصفية الحالية هي `{4}`؛ يمكنك إما إنشاء تعبير جديد أو تعديل التعبير الحالي؛</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ToolsGetTargetsToolName" xml:space="preserve">
@@ -815,6 +807,266 @@ FIELD معرف{1}قيمة
   </data>
   <data name="AIIntegrationStringId.ReportWizard_AIGeneratedLabel" xml:space="preserve">
     <value>مُنشأ بالذكاء الاصطناعي</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ChangeKindConvert" xml:space="preserve">
+    <value>تحويل</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertStructureLabel" xml:space="preserve">
+    <value>البنية</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertLocationLabel" xml:space="preserve">
+    <value>الموضع</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertSizeLabel" xml:space="preserve">
+    <value>الحجم</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertCellMappingLabel" xml:space="preserve">
+    <value>ربط الخلايا</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertOldStructureFormat" xml:space="preserve">
+    <value>{0} عناصر تحكم</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertNewStructureFormat" xml:space="preserve">
+    <value>الصفوف: {0} × الأعمدة: {1}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertRowLabelFormat" xml:space="preserve">
+    <value>صف {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertColumnLabelFormat" xml:space="preserve">
+    <value>عمود {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertCellConvertedTooltip" xml:space="preserve">
+    <value>يُستبدل عنصر التحكم بهذه الخلية: ويُنسخ نصه ومظهره إلى الخلية.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertCellMovedTooltip" xml:space="preserve">
+    <value>يُنقل عنصر التحكم إلى داخل هذه الخلية دون تغييرات.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_UnsupportedControlType" xml:space="preserve">
+    <value>نوع عنصر التحكم '{0}' غير مدعوم.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_ContainerNotFound" xml:space="preserve">
+    <value>لم يُعثر على الحاوية المستهدفة '{0}'.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_EmptyRemovedPath" xml:space="preserve">
+    <value>يجب ألا تتضمن RemovedObjectPaths مسارات فارغة.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_TooFewControls" xml:space="preserve">
+    <value>يلزم وجود عنصرَي تحكم على الأقل لإنشاء جدول.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_ControlNameRequired" xml:space="preserve">
+    <value>ControlName مطلوب.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_ControlNameExists" xml:space="preserve">
+    <value>يوجد بالفعل عنصر تحكم باسم '{0}'.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_CellNameExists" xml:space="preserve">
+    <value>يوجد بالفعل عنصر تحكم باسم '{0}'، ويحتاج الجدول إلى هذا الاسم لإحدى خلاياه.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_SourceNotFound" xml:space="preserve">
+    <value>لم يُعثر على '{0}' أو أنه ليس تابعًا مباشرًا لـ'{1}'.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_DuplicateRemovedPath" xml:space="preserve">
+    <value>ورد '{0}' في RemovedObjectPaths أكثر من مرة.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_NestedNotRemoved" xml:space="preserve">
+    <value>يُستخدم '{0}' كعنصر تحكم متداخل، لكنه غير مدرج في RemovedObjectPaths.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_NestedPlacedTwice" xml:space="preserve">
+    <value>يُوضع '{0}' داخل أكثر من خلية واحدة.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_SourceControlInvalid" xml:space="preserve">
+    <value>لا يمكن نسخ خصائص الخلية إلا من تسمية محوّلة تستخدمها خلية واحدة ولا تُنقل إلى داخل خلية: '{0}'.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_CellControlRequired" xml:space="preserve">
+    <value>يمكن للخلية أن تشير إلى عنصر تحكم واحد فقط من عناصر التحكم المحوّلة: إما لنقله (NestedControlObjectPath) أو لاستبداله (SourceControlObjectPath). وتبقى الخلية التي لا تشير إلى أي منهما فارغة.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_RowsRequired" xml:space="preserve">
+    <value>Rows مطلوب ويجب أن يحتوي على صف واحد على الأقل.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_RowNotDefined" xml:space="preserve">
+    <value>يجب أن يكون كل صف معرّفًا وأن يحتوي على خلية واحدة على الأقل.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_CellNotDefined" xml:space="preserve">
+    <value>يجب أن تكون كل خلية معرّفة.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_RowsNotUniform" xml:space="preserve">
+    <value>يجب أن يساوي مجموع عروض الخلايا في كل صف عرض الجدول.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_CellCountMismatch" xml:space="preserve">
+    <value>يجب أن يتطابق عدد الخلايا التي تشير إلى عنصر تحكم محوّل مع عدد العناصر في RemovedObjectPaths.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_SizesInvalid" xml:space="preserve">
+    <value>يجب أن تكون قيمة HeightF لكل صف موجبة وقيمة WidthF لكل خلية موجبة، وأن يساوي مجموع ارتفاعات الصفوف ارتفاع الجدول.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_RowSpanInvalid" xml:space="preserve">
+    <value>يجب أن تحل الخلية التي تمتد عبر عدة صفوف (RowSpan أكبر من 1) محل تسمية (SourceControlObjectPath)، وأن تقع ضمن حدود الجدول، وأن توجد خلية فارغة لها نفس الموضع والعرض في كل صف تمتد عبره.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_BoundsInvalid" xml:space="preserve">
+    <value>يجب أن تتضمن Properties قيمًا رقمية لكل من X وY وWidthF وHeightF.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_StyleError_StyleNotFound" xml:space="preserve">
+    <value>لم يُعثر على النمط '{0}'.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_StyleError_StylesNotSupported" xml:space="preserve">
+    <value>'{0}' لا يدعم الأنماط.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_StyleError_NotStylePriorityFlag" xml:space="preserve">
+    <value>'{0}' ليس علامة StylePriority.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_StyleError_NotAppearanceProperty" xml:space="preserve">
+    <value>'{0}' ليس خاصية مظهر لـ '{1}'.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_StyleError_NameReferenced" xml:space="preserve">
+    <value>تشير عناصر التحكم في التقرير بالفعل إلى نمط باسم '{0}'.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_ValueNone" xml:space="preserve">
+    <value>(لا شيء)</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_ValueInherited" xml:space="preserve">
+    <value>(موروث)</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_WouldChangeAppearanceFormat" xml:space="preserve">
+    <value>لم يُطبّق: من شأنه أن يغيّر مظهر التقرير ({0}).</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_NotAppliedRequirementFormat" xml:space="preserve">
+    <value>لم يُطبّق لأن "{0}"، الذي يعتمد عليه، لم يُطبّق.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_NotAppliedBatchFailedFormat" xml:space="preserve">
+    <value>لم يُطبّق بسبب فشل تغيير آخر في الخطوة نفسها: {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardApplyStyleFormat" xml:space="preserve">
+    <value>تطبيق النمط: {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardMoveToContainerFormat" xml:space="preserve">
+    <value>نقل التنسيق المشترك إلى {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardRemoveOwnValuesFormat" xml:space="preserve">
+    <value>إزالة القيم المحلية لـ {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardStyleControlsFormat" xml:space="preserve">
+    <value>السماح للأنماط بتعيين {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardControlsLabelFormat" xml:space="preserve">
+    <value>عناصر التحكم ({0})</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardMoreFormat" xml:space="preserve">
+    <value>{0} و{1} أخرى</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardRelyOnStyleFormat" xml:space="preserve">
+    <value>الاعتماد على النمط: {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardApplyStyleDescriptionFormat" xml:space="preserve">
+    <value>يعيّن النمط {0} لعناصر التحكم هذه: تُستمدّ منه الآن الخصائص التي يوفرها. يظل مظهر التقرير كما هو.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CleanupExplanationFormat" xml:space="preserve">
+    <value>يزيل من عناصر التحكم هذه القيم المحلية أو إعدادات أولوية النمط التي لا تؤثر على المخرجات المطبوعة، بحيث يؤدي تحرير النمط {0} إلى تغييرها. يظل مظهر التقرير كما هو.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_SmartTagDisplayName" xml:space="preserve">
+    <value>التحسين بالذكاء الصناعي</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CategoryConvertLabelsToTables" xml:space="preserve">
+    <value>تحويل عناصر التحكم المتجاورة إلى جداول</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_SelectCategories" xml:space="preserve">
+    <value>اختيار التحسينات</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_AnalyzingReport" xml:space="preserve">
+    <value>جارٍ تحليل تقريرك...</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_OptimizationFailed" xml:space="preserve">
+    <value>فشل تحسين التقرير. يُرجى إعادة المحاولة.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_ReviewWindowTitle" xml:space="preserve">
+    <value>مراجعة التغييرات</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CategoryFixDataAlignment" xml:space="preserve">
+    <value>استخدام محاذاة النص حسب النوع في أعمدة الجدول</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CategoryCreateStyles" xml:space="preserve">
+    <value>تنظيف تنسيق عناصر التحكم في التقرير</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_ResultTitle" xml:space="preserve">
+    <value>نتيجة التحسين</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_NoSuggestionsFound" xml:space="preserve">
+    <value>لا توجد اقتراحات للتحسين</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_NoSuggestionsFoundDescription" xml:space="preserve">
+    <value>لا يقترح تحليل التقرير القائم على تكنولوجيا الذكاء الصناعي أي تغييرات استنادًا إلى التكوين الحالي للتقرير ومجالات التحسين التي حددتها.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_AIGeneratedContent" xml:space="preserve">
+    <value>يحتوي على محتوى مولّد بالذكاء الصناعي</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_UnnamedControl" xml:space="preserve">
+    <value>(عنصر تحكم بلا اسم)</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_NotProposedRowsFormat" xml:space="preserve">
+    <value>{0} المتأثر: {1}.</value>
     <comment>AI</comment>
   </data>
 </root>

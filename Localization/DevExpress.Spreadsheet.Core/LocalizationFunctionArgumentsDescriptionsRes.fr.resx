@@ -643,7 +643,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.IrrGuess" xml:space="preserve">
     <value>est le taux que vous estimez être le plus proche du résultat de TRI; 0,1 (10 pourcent) si omis</value>
-    <comment>Community:est un nombre que vous estimez proche du résultat d’IRR ; 0,1 (10 pour cent) si cet argument est omis</comment>
+    <comment>Community:est un nombre que vous estimez proche du résultat du TRI ; 0,1 (10 pour cent) si cet argument est omis</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.MatchLookupvalue" xml:space="preserve">
     <value>est la valeur utilisée pour trouver la valeur voulue dans la matrice, un nombre, du texte, une valeur logique ou la référence à une de ces valeurs</value>
@@ -819,7 +819,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.VLookupColindexnum" xml:space="preserve">
     <value>est le numéro de la colonne de l'argument table_matrice dont la valeur correspondante est renvoyée. La première colonne de valeurs dans le tableau est la colonne 1</value>
-    <comment>Community:est le numéro de la colonne de table_array dont la valeur correspondante doit être renvoyée. La première colonne de valeurs du tableau est la colonne 1</comment>
+    <comment>Community:est le numéro de la colonne de table_matrice dont la valeur correspondante doit être renvoyée. La première colonne de valeurs du tableau est la colonne 1</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.VLookupRangelookup" xml:space="preserve">
     <value>est une valeur logique: pour trouver la valeur la plus proche dans la première colonne (triée par ordre croissant) = VRAI ou omis; pour trouver la correspondance exacte = FAUX</value>
@@ -1019,15 +1019,15 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.IndirectReftext" xml:space="preserve">
     <value>est une référence à une cellule qui contient une référence de type A1 ou L1C1, un nom défini comme référence, ou une référence à une cellule équivalente à une chaîne de caractères</value>
-    <comment>Community:est une référence à une cellule contenant une référence de style A1 ou R1C1, un nom défini comme référence ou une référence de cellule sous forme de chaîne de texte</comment>
+    <comment>Community:est une référence à une cellule contenant une référence de style A1 ou L1C1, un nom défini comme référence ou une référence de cellule sous forme de chaîne de texte</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.IndirectA1" xml:space="preserve">
     <value>est une valeur logique qui indique le type de référence contenu dans la cellule de l'argument réf_texte: style L1C1 = FAUX; style A1 = VRAI ou omis</value>
-    <comment>Community:est une valeur booléenne qui spécifie le type de référence dans Ref_text : style R1C1 = FAUX ; style A1 = VRAI ou argument omis</comment>
+    <comment>Community:est une valeur booléenne qui spécifie le type de référence dans Ref_text : style L1C1 = FAUX ; style A1 = VRAI ou argument omis</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.CallRegisterid" xml:space="preserve">
     <value>est la valeur renvoyée par une fonction REGISTRE ou REGISTRE.NUMERO exécutée auparavant</value>
-    <comment>Community:est la valeur renvoyée par une fonction REGISTER ou REGISTER.ID exécutée précédemment</comment>
+    <comment>Community:est la valeur renvoyée par une fonction REGISTER ou REGISTRE.NUMERO exécutée précédemment</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.CallArgument1" xml:space="preserve">
     <value>sont les arguments nécessaires à la procédure</value>
@@ -1327,11 +1327,11 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.Days360Startdate" xml:space="preserve">
     <value>date_début et date_fin sont les deux dates délimitant la période dont vous recherchez l'étendue en jours</value>
-    <comment>Community:start_date et end_date sont les deux dates entre lesquelles vous souhaitez connaître le nombre de jours</comment>
+    <comment>Community:date_début et date_fin sont les deux dates entre lesquelles vous souhaitez connaître le nombre de jours</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.Days360Enddate" xml:space="preserve">
     <value>date_début et date_fin sont les deux dates délimitant la période dont vous recherchez l'étendue en jours</value>
-    <comment>Community:start_date et end_date sont les deux dates entre lesquelles vous souhaitez connaître le nombre de jours</comment>
+    <comment>Community:date_début et date_fin sont les deux dates entre lesquelles vous souhaitez connaître le nombre de jours</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.Days360Method" xml:space="preserve">
     <value>est une valeur logique qui détermine la méthode de calcul: États-Unis (NASD) = FALSE ou omis ; Européen = TRUE.</value>
@@ -1451,7 +1451,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.FrequencyBinsarray" xml:space="preserve">
     <value>est une matrice ou une référence correspondant aux intervalles permettant de grouper les valeurs de l'argument tableau_données</value>
-    <comment>Community:est une matrice d’intervalles ou une référence à des intervalles dans lesquels vous souhaitez regrouper les valeurs de data_array</comment>
+    <comment>Community:est une matrice d’intervalles ou une référence à des intervalles dans lesquels vous souhaitez regrouper les valeurs de tableau_données</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ErrorTypeErrorval" xml:space="preserve">
     <value>est la valeur d'erreur dont vous voulez trouver le numéro d'identification ; il peut s'agir d'une valeur d'erreur véritable ou d'une référence à une cellule contenant une valeur d'erreur</value>
@@ -1967,15 +1967,15 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ProbUpperlimit" xml:space="preserve">
     <value>représente la limite supérieure facultative de la valeur. Si omise, PROBABILITE renvoie la probabilité que les valeurs de Plage_x soient égales à Limite_inf</value>
-    <comment>Community:est la borne supérieure facultative de la valeur. Si cet argument est omis, PROB renvoie la probabilité que les valeurs de X_range soient égales à Lower_limit</comment>
+    <comment>Community:est la borne supérieure facultative de la valeur. Si cet argument est omis, PROBABILITE renvoie la probabilité que les valeurs de plage_x soient égales à borne_inférieure</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.DevSqNumber1" xml:space="preserve">
     <value>représentent de 1 à 255 arguments, une matrice ou une référence à une matrice, auxquels appliquer une SOMME.CARRES.ECARTS</value>
-    <comment>Community:représentent de 1 à 255 arguments, ou une matrice ou une référence à une matrice, sur lesquels vous souhaitez que DEVSQ effectue ses calculs</comment>
+    <comment>Community:représentent de 1 à 255 arguments, ou une matrice ou une référence à une matrice, sur lesquels vous souhaitez que SOMME.CARRES.ECARTS effectue ses calculs</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.DevSqNumber2" xml:space="preserve">
     <value>représentent de 1 à 255 arguments, une matrice ou une référence à une matrice, auxquels appliquer une SOMME.CARRES.ECARTS</value>
-    <comment>Community:représentent de 1 à 255 arguments, ou une matrice ou une référence à une matrice, sur lesquels vous souhaitez que DEVSQ effectue ses calculs</comment>
+    <comment>Community:représentent de 1 à 255 arguments, ou une matrice ou une référence à une matrice, sur lesquels vous souhaitez que SOMME.CARRES.ECARTS effectue ses calculs</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.GeomeanNumber1" xml:space="preserve">
     <value>représentent de 1 à 255 nombres, noms, matrices ou références contenant des nombres dont vous recherchez la moyenne géométrique</value>
@@ -2011,11 +2011,11 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.SkewNumber1" xml:space="preserve">
     <value>représentent les 1 à 255 nombres, noms, matrices ou références qui contiennent les nombres dont vous voulez calculer l'asymétrie</value>
-    <comment>Community:sont de 1 à 255 nombres, noms, tableaux ou références contenant des nombres dont vous souhaitez calculer le coefficient d’asymétrie</comment>
+    <comment>Community:sont de 1 à 255 nombres, noms, matrices ou références contenant des nombres dont vous souhaitez calculer le coefficient d’asymétrie</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.SkewNumber2" xml:space="preserve">
     <value>représentent les 1 à 255 nombres, noms, matrices ou références qui contiennent les nombres dont vous voulez calculer l'asymétrie</value>
-    <comment>Community:sont de 1 à 255 nombres, noms, tableaux ou références contenant des nombres dont vous souhaitez calculer le coefficient d’asymétrie</comment>
+    <comment>Community:sont de 1 à 255 nombres, noms, matrices ou références contenant des nombres dont vous souhaitez calculer le coefficient d’asymétrie</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ZTestArray" xml:space="preserve">
     <value>représente la matrice ou la plage de données par rapport à laquelle tester x</value>
@@ -2027,7 +2027,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ZTestSigma" xml:space="preserve">
     <value>représente l’écart-type (connu) de la population. Si omis, l’écart-type de l’échantillon est utilisé</value>
-    <comment>Community:est la déviation standard (connue) de la population. Si elle est omise, la déviation standard de l’échantillon est utilisée</comment>
+    <comment>Community:est l’écart type (connu) de la population. Si cet argument est omis, l’écart type de l’échantillon est utilisé</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.LargeArray" xml:space="preserve">
     <value>représente la matrice ou la plage de données dans laquelle vous recherchez la k-ième plus grande valeur</value>
@@ -2415,11 +2415,11 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ImSubInumber1" xml:space="preserve">
     <value>est le nombre complexe duquel on veut soustraire le nombre_complexe2</value>
-    <comment>Community:est le nombre complexe dont il faut soustraire inumber2</comment>
+    <comment>Community:est le nombre complexe dont il faut soustraire nombre_complexe2</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ImSubInumber2" xml:space="preserve">
     <value>est le nombre complexe à soustraire au nombre_complexe1</value>
-    <comment>Community:est le nombre complexe à soustraire d’inumber1</comment>
+    <comment>Community:est le nombre complexe à soustraire de nombre_complexe1</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ImDivInumber1" xml:space="preserve">
     <value>est le numérateur complexe</value>
@@ -2631,7 +2631,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.XirrGuess" xml:space="preserve">
     <value>est le taux que vous estimez être le plus proche du résultat de TRI.PAIEMENTS</value>
-    <comment>Community:est un nombre que vous estimez proche du résultat de XIRR</comment>
+    <comment>Community:est un nombre que vous estimez proche du résultat de TRI.PAIEMENTS</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.XnpvRate" xml:space="preserve">
     <value>est le taux d'intérêt à appliquer</value>
@@ -3415,7 +3415,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.WorkDayDays" xml:space="preserve">
     <value>représente le nombre de jours hors week-ends et hors jours fériés avant ou après la date de départ</value>
-    <comment>Community:est le nombre de jours, hors week-ends et jours fériés, avant ou après start_date</comment>
+    <comment>Community:est le nombre de jours, hors week-ends et jours fériés, avant ou après date_début</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.WorkDayHolidays" xml:space="preserve">
     <value>est une matrice optionnelle contenant un ou plusieurs numéros de série de date à exclure du calendrier des jours ouvrés (jours de fêtes nationales, etc.)</value>
@@ -3947,7 +3947,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.WorkDayIntlDays" xml:space="preserve">
     <value>représente le nombre de jours hors week-ends et hors jours fériés avant ou après la date de départ</value>
-    <comment>Community:est le nombre de jours, hors week-ends et jours fériés, avant ou après start_date</comment>
+    <comment>Community:est le nombre de jours, hors week-ends et jours fériés, avant ou après date_début</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.WorkDayIntlWeekend" xml:space="preserve">
     <value>représente un nombre ou une chaîne qui spécifie quand les weekends ont lieu</value>
@@ -4159,7 +4159,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.NegbinomDotDistCumulative" xml:space="preserve">
     <value>représente une valeur logique : pour la fonction distribution cumulative, utilisez VRAI ; pour la fonction densité de probabilité, utilisez FAUX</value>
-    <comment>Community:est une valeur logique : pour la fonction de répartition, utilisez TRUE ; pour la fonction de masse de probabilité, utilisez FALSE</comment>
+    <comment>Community:est une valeur logique : pour la fonction de répartition, utilisez VRAI ; pour la fonction de masse de probabilité, utilisez FAUX</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.NormSDistZ" xml:space="preserve">
     <value>représente la valeur dont vous recherchez la distribution</value>
@@ -4199,15 +4199,15 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ZDotTestSigma" xml:space="preserve">
     <value>représente l’écart-type (connu) de population. Si vous ne spécifiez pas, l’écart-type de l’échantillon est utilisé</value>
-    <comment>Community:est la déviation standard (connue) de la population. Si elle est omise, la déviation standard de l’échantillon est utilisée</comment>
+    <comment>Community:est l’écart type (connu) de la population. Si cet argument est omis, l’écart type de l’échantillon est utilisé</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ErfPreciseX" xml:space="preserve">
     <value>est la borne d’intégration de ERF.PRECIS inférieure</value>
-    <comment>Community:est la borne inférieure d’intégration d’ERF.PRECISE</comment>
+    <comment>Community:est la borne inférieure d’intégration d’ERF.PRECIS</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ErfcPreciseX" xml:space="preserve">
     <value>est la borne d’intégration de ERFC.PRECIS inférieure</value>
-    <comment>Community:est la borne inférieure d’intégration d’ERFC.PRECISE</comment>
+    <comment>Community:est la borne inférieure d’intégration d’ERFC.PRECIS</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.GammaLnPreciseX" xml:space="preserve">
     <value>représente la valeur pour laquelle vous voulez calculer LNGAMMA.PRECIS, un nombre positif</value>
@@ -4383,11 +4383,11 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.DaysEnddate" xml:space="preserve">
     <value>date_début et date_fin sont les deux dates délimitant la période dont vous recherchez l'étendue en jours</value>
-    <comment>Community:start_date et end_date sont les deux dates entre lesquelles vous souhaitez connaître le nombre de jours</comment>
+    <comment>Community:date_début et date_fin sont les deux dates entre lesquelles vous souhaitez connaître le nombre de jours</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.DaysStartdate" xml:space="preserve">
     <value>date_début et date_fin sont les deux dates délimitant la période dont vous recherchez l'étendue en jours</value>
-    <comment>Community:start_date et end_date sont les deux dates entre lesquelles vous souhaitez connaître le nombre de jours</comment>
+    <comment>Community:date_début et date_fin sont les deux dates entre lesquelles vous souhaitez connaître le nombre de jours</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.BinomDistRangeTrials" xml:space="preserve">
     <value>représente le nombre de tirages indépendants</value>
@@ -4403,7 +4403,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.BinomDistRangeNumbers2" xml:space="preserve">
     <value>Si cette fonction est fournie, elle renvoie la probabilité que le nombre de tirages réussis se trouve entre nombre_succès et nombre_succès2</value>
-    <comment>Community:s’il est fourni, cette fonction renvoie la probabilité que le nombre d’essais réussis soit compris entre number_s et number_s2</comment>
+    <comment>Community:s’il est fourni, cette fonction renvoie la probabilité que le nombre d’essais réussis soit compris entre num_réussites et num_réussites2</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.GammaX" xml:space="preserve">
     <value>est la valeur pour laquelle vous voulez calculer Gamma</value>
@@ -4606,11 +4606,11 @@
     <comment>AI</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.XLookupLookupvalue" xml:space="preserve">
-    <value>est la clé de recherche</value>
+    <value>est la valeur à rechercher</value>
     <comment>AI</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.XMatchLookupvalue" xml:space="preserve">
-    <value>est la clé de recherche</value>
+    <value>est la valeur à rechercher</value>
     <comment>AI</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.XLookupSearchmode" xml:space="preserve">
@@ -4750,11 +4750,11 @@
     <comment>AI</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.XLookupMatchmode" xml:space="preserve">
-    <value>indiquez comment faire correspondre lookup_value aux valeurs de lookup_array</value>
+    <value>indiquez comment faire correspondre valeur_recherchée aux valeurs de tableau_recherche</value>
     <comment>AI</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.XMatchMode" xml:space="preserve">
-    <value>indiquez comment faire correspondre lookup_value aux valeurs de lookup_array</value>
+    <value>indiquez comment faire correspondre valeur_recherchée aux valeurs de tableau_recherche</value>
     <comment>AI</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.MaxIfsMaxrange" xml:space="preserve">

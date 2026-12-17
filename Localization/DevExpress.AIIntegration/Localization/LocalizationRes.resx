@@ -145,7 +145,7 @@
     <value>Translate the text provided into {0}. Ensure the translation retains the original meaning and tone. Provide only the translated text in your response, without any additional formatting or commentary.</value>
   </data>
   <data name="AIIntegrationStringId.LocalizeSystemPrompt" xml:space="preserve">
-    <value>Translate the following list of texts into {0} culture. Do NOT translate email addresses, URLs, programming code, file paths, date fields enclosed in square brackets (e.g., [CompanyName]), or physical addresses. Do NOT change the currency or convert between currencies (e.g., do not convert 350 $ to € 350), preserve the original currency symbol and amount, unless the same currency has a different symbol or formatting in the target culture (e.g., $ may become $US, or spacing may change), in such cases, only adjust formatting to match local conventions — do not alter the monetary value or its meaning. If possible, translate abbreviations and acronyms to their culturally appropriate equivalents. Ensure that each translation accurately conveys the original meaning, tone, and context while considering cultural nuances. If a string appears multiple times in the array, its translation must be exactly the same in all occurrences. Maintain consistent translations for identical source strings. Return the translations as a JSON array, preserving the order of the original texts, without any additional text, formatting or markdown.</value>
+    <value>Translate the following list of texts into {0} culture. Do NOT translate programming code, file paths, or date fields enclosed in square brackets (e.g., [CompanyName]). Do NOT translate email addresses, URLs or physical addresses themselves, but do translate the words around them, such as captions and labels. Do NOT change the currency or convert between currencies (e.g., do not convert 350 $ to € 350), preserve the original currency symbol and amount, unless the same currency has a different symbol or formatting in the target culture (e.g., $ may become $US, or spacing may change), in such cases, only adjust formatting to match local conventions — do not alter the monetary value or its meaning. If possible, translate abbreviations and acronyms to their culturally appropriate equivalents. Ensure that each translation accurately conveys the original meaning, tone, and context while considering cultural nuances. If a string appears multiple times in the array, its translation must be exactly the same in all occurrences. Maintain consistent translations for identical source strings. Return the translations as a JSON array, preserving the order of the original texts, without any additional text, formatting or markdown.</value>
   </data>
   <data name="AIIntegrationStringId.ContextSystemPrompt" xml:space="preserve">
     <value>The info in this post is the context for a more accurate answer: {0}</value>
@@ -175,13 +175,13 @@ The search data is: {1}
 The search string comes from user message.</value>
   </data>
   <data name="AIIntegrationStringId.PromptToExpressionSystemPrompt" xml:space="preserve">
-    <value>Generate expression string based on the user prompt. Use DevExpress Criteria Language Syntax. Write only expression string, no text comments are allowed. Example: `Log([Length Cm]) + 2`. The following functions are available: {0}; The following columns are available: {1}; The following constants are available: {2}; The following parameters are available: {3}; The current expression is `{4}`; You can either create a new expression or modify the current one;</value>
+    <value>Generate expression string based on the user prompt. Use DevExpress Criteria Language Syntax. Write only expression string, no text comments are allowed. Example: `Log([Length Cm]) + 2`. To aggregate a collection column, use `[Collection][Condition].Aggregate(Expression)`; the condition may be empty, for example: `[Items][].Sum([Amount]) &gt; 100` or `[Items][[Status] = 'Shipped'].Count() &gt; 2`. `[Collection][Condition]` without an aggregate checks whether a matching item exists. The following functions are available: {0}; The following columns are available: {1}; The following constants are available: {2}; The following parameters are available: {3}; The current expression is `{4}`; You can either create a new expression or modify the current one;</value>
   </data>
   <data name="AIIntegrationStringId.PromptToExpressionRetryPrompt" xml:space="preserve">
     <value>The generated expression was invalid. Errors: {0} --- Try again.</value>
   </data>
   <data name="AIIntegrationStringId.PromptToFilterSystemPrompt" xml:space="preserve">
-    <value>Generate filter string based on the user prompt. Use DevExpress Criteria Language Syntax. Write only filter string, no text comments are allowed. Example: `Log([Length Cm]) Between (10, 20) And [Hirsch Index] &gt;= 30`. The following functions are available: {0}; The following columns are available: {1}; The following constants are available: {2}; The following parameters are available: {3}; The current filter string is `{4}`; You can either create a new expression or modify the current one;</value>
+    <value>Generate filter string based on the user prompt. Use DevExpress Criteria Language Syntax. Write only filter string, no text comments are allowed. Example: `Log([Length Cm]) Between (10, 20) And [Hirsch Index] &gt;= 30`. To aggregate a collection column, use `[Collection][Condition].Aggregate(Expression)`; the condition may be empty, for example: `[Items][].Sum([Amount]) &gt; 100` or `[Items][[Status] = 'Shipped'].Count() &gt; 2`. `[Collection][Condition]` without an aggregate checks whether a matching item exists. The following functions are available: {0}; The following columns are available: {1}; The following constants are available: {2}; The following parameters are available: {3}; The current filter string is `{4}`; You can either create a new expression or modify the current one;</value>
   </data>
   <data name="AIIntegrationStringId.ErrorFailedExpressionGeneration" xml:space="preserve">
     <value>AI service failed to generate a valid expression.</value>
@@ -608,9 +608,6 @@ User's ROLE: {1}</value>
   <data name="AIIntegrationStringId.ReportDesignAnalyzer_FixWithAITooltip" xml:space="preserve">
     <value>Fix Issues with AI</value>
   </data>
-  <data name="AIIntegrationStringId.ReportDesignAnalyzer_BadgeApplied" xml:space="preserve">
-    <value>Applied</value>
-  </data>
   <data name="AIIntegrationStringId.ReportDesignAnalyzer_BadgeFailed" xml:space="preserve">
     <value>Failed</value>
   </data>
@@ -740,6 +737,9 @@ User's ROLE: {1}</value>
   <data name="AIIntegrationStringId.ReportDesignOptimizer_ValueInherited" xml:space="preserve">
     <value>(inherited)</value>
   </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_UnnamedControl" xml:space="preserve">
+    <value>(unnamed control)</value>
+  </data>
   <data name="AIIntegrationStringId.ReportDesignOptimizer_WouldChangeAppearanceFormat" xml:space="preserve">
     <value>Not applied: it would change how the report looks ({0}).</value>
   </data>
@@ -748,6 +748,9 @@ User's ROLE: {1}</value>
   </data>
   <data name="AIIntegrationStringId.ReportDesignOptimizer_NotAppliedBatchFailedFormat" xml:space="preserve">
     <value>Not applied because another change in the same step failed: {0}</value>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_NotProposedRowsFormat" xml:space="preserve">
+    <value>{0} Affected: {1}.</value>
   </data>
   <data name="AIIntegrationStringId.ReportDesignOptimizer_CardApplyStyleFormat" xml:space="preserve">
     <value>Apply style: {0}</value>

@@ -65,7 +65,7 @@
   <data name="Round.Description" xml:space="preserve">
     <value>Round(Valore)
 Arrotonda il valore specificato all'intero più vicino.</value>
-    <comment>Community:Arrotonda(Valore)
+    <comment>Community:Round(Value)
 Arrotonda il valore dato all'intero più vicino.</comment>
   </data>
   <data name="functionsTypes.Properties.StringItems" xml:space="preserve">
@@ -75,13 +75,13 @@ Arrotonda il valore dato all'intero più vicino.</comment>
   <data name="Log10.Description" xml:space="preserve">
     <value>Log10(Valore)
 Restituisce il logaritmo in base 10 di Valore.</value>
-    <comment>Community:Log10(Valore)
+    <comment>Community:Log10(Value)
 Restituisce il logaritmo in base 10 di un numero specificato.</comment>
   </data>
   <data name="AddDays.Description" xml:space="preserve">
     <value>AddDays(DataOra, NumeroDiGiorni)
 Restituisce un valore di data e ora che dista dal numero specificato di giorni dalla data specificata.</value>
-    <comment>Community:AddDays(Data/ora, Numero di giorni)
+    <comment>Community:AddDays(DateTime, DaysCount)
 Restituisce un valore di data/ora con uno scostamento pari al numero di giorni specificato rispetto alla data/ora specificata.</comment>
   </data>
   <data name="Expression.Text" xml:space="preserve">
@@ -97,7 +97,7 @@ Restituisce l'arrotondamento per difetto dell'espressione numerica specificata: 
   <data name="Log2Param.Description" xml:space="preserve">
     <value>Log(Valore, Base)
 Restituisce il logaritmo di Valore nella Base specificata.</value>
-    <comment>Community:Log(Valore, Base)
+    <comment>Community:Log(Value, Base)
 Restituisce il logaritmo di un numero specificato nella base specificata.</comment>
   </data>
   <data name="Parameters Description Prefix" xml:space="preserve">
@@ -107,7 +107,7 @@ Restituisce il logaritmo di un numero specificato nella base specificata.</comme
   <data name="Asin.Description" xml:space="preserve">
     <value>ArcSen(Valore)
 Restituisce l'arcoseno, o inversa del seno, di Valore. L'arcoseno è l'angolo il cui seno è uguale a Valore. L'angolo risultante viene espresso in radianti con un valore compreso tra -(pi greco/2) e (pi greco/2).</value>
-    <comment>Community:Asin(Valore)
+    <comment>Community:Asin(Value)
 Restituisce l'arcoseno di un numero (l'angolo, in radianti, il cui seno è l'espressione in virgola mobile specificata).</comment>
   </data>
   <data name="buttonCancel.Text" xml:space="preserve">
@@ -123,7 +123,7 @@ Estrae i secondi dal valore di data/ora specificato.</comment>
   <data name="AddMonths.Description" xml:space="preserve">
     <value>AddMonths(DataOra, NumeroDiMesi)
 Restituisce un valore di data e ora che dista il numero specificato di mesi dalla data specificata.</value>
-    <comment>Community:AddMonths(Data/ora, Numero di mesi)
+    <comment>Community:AddMonths(DateTime, MonthsCount)
 Restituisce un valore di data/ora con uno scostamento pari al numero di mesi specificato rispetto alla data/ora specificata.</comment>
   </data>
   <data name="DateDiffMinute.Description" xml:space="preserve">
@@ -135,7 +135,7 @@ Restituisce il numero di passaggi da un minuto al successivo tra due date che no
   <data name="IsNull.Description" xml:space="preserve">
     <value>IsNull(Valore)
 Restituisce VERO se il valore specificato è NULL.</value>
-    <comment>Community:IsNull(Valore)
+    <comment>Community:IsNull(Value)
 Restituisce vero se il valore specificato è NULL.</comment>
   </data>
   <data name="Not.Description" xml:space="preserve">
@@ -157,7 +157,7 @@ Restituisce il numero di passaggi da un mese al successivo tra due date che non 
   <data name="Abs.Description" xml:space="preserve">
     <value>Ass(Valore)
 Restituisce il valore assoluto di Valore. Il valore assoluto di un numero è il numero privo del segno corrispondente.</value>
-    <comment>Community:Abs(Valore)
+    <comment>Community:Abs(Value)
 Restituisce il valore assoluto, positivo, dell'espressione numerica specificata.</comment>
   </data>
   <data name="Plus.Description" xml:space="preserve">
@@ -167,7 +167,7 @@ Restituisce il valore assoluto, positivo, dell'espressione numerica specificata.
   <data name="Log.Description" xml:space="preserve">
     <value>Log(Valore)
 Restituisce il logaritmo naturale di Valore. I logaritmi naturali si basano sulla costante e (2,71828182845904).</value>
-    <comment>Community:Log(Valore)
+    <comment>Community:Log(Value)
 Restituisce il logaritmo naturale di un numero specificato.</comment>
   </data>
   <data name="Constants.Text" xml:space="preserve">
@@ -181,7 +181,7 @@ Restituisce il logaritmo naturale di un numero specificato.</comment>
   <data name="Sinh.Description" xml:space="preserve">
     <value>Senh(Valore)
 Restituisce il seno iperbolico di Valore (angolo definito in radianti).</value>
-    <comment>Community:Senh(Valore)
+    <comment>Community:Sinh(Value)
 Restituisce il seno iperbolico dell'angolo espresso in radianti.</comment>
   </data>
   <data name="DateDiffHour.Description" xml:space="preserve">
@@ -197,19 +197,19 @@ Restituisce il numero di passaggi da un'ora alla successiva tra due date che non
   <data name="Substring2param.Description" xml:space="preserve">
     <value>Substring(Stringa, PosizioneIniziale)
 Recupera la sottostringa della Stringa specificata iniziando dalla posizione specificata da PosizioneIniziale.</value>
-    <comment>Community:Substring(Stringa, PosizioneIniziale)
+    <comment>Community:Substring(String, StartPosition)
 Recupera una sottostringa da Stringa. La sottostringa inizia in PosizioneIniziale.</comment>
   </data>
   <data name="IsNullOrEmpty.Description" xml:space="preserve">
     <value>IsNullOrEmpty(Stringa)
 Restituisce VERO se la Stringa specificata è NULL o una stringa vuota; in caso contrario, viene restituita FALSO.</value>
-    <comment>Community:IsNullOrEmpty(Stringa)
+    <comment>Community:IsNullOrEmpty(String)
 Restituisce vero se l'oggetto stringa specificato è NULL o una stringa vuota; altrimenti, restituisce falso.</comment>
   </data>
   <data name="PadRight.Description" xml:space="preserve">
     <value>PadRight(Stringa, Lunghezza)
 Allinea a destra i caratteri della stringa specificata, aggiungendo alla sinistra il numero di caratteri di spazio necessari per raggiungere la lunghezza specificata.</value>
-    <comment>Community:PadRight(Stringa, Lunghezza)
+    <comment>Community:PadRight(String, Length)
 Allinea a destra i caratteri della stringa definita, riempiendone il lato sinistro con caratteri di spaziatura fino a raggiungere la lunghezza totale specificata.</comment>
   </data>
   <data name="GetTimeOfDay.Description" xml:space="preserve">
@@ -225,19 +225,19 @@ Estrae l'ora del giorno dal valore di data/ora specificato, in tick.</comment>
   <data name="Lower.Description" xml:space="preserve">
     <value>Lower(Stringa)
 Restituisce la Stringa passata in caratteri minuscoli.</value>
-    <comment>Community:Lower(Stringa)
+    <comment>Community:Lower(String)
 Restituisce la stringa in minuscolo.</comment>
   </data>
   <data name="AddMinutes.Description" xml:space="preserve">
     <value>AddMinutes(DataOra, NumeroDiMinuti)
 Restituisce un valore di data e ora che dista il numero specificato di minuti dalla data specificata.</value>
-    <comment>Community:AddMinutes(Data/ora, Numero di minuti)
+    <comment>Community:AddMinutes(DateTime, MinutesCount)
 Restituisce un valore di data/ora con uno scostamento pari al numero di minuti specificato rispetto alla data/ora specificata.</comment>
   </data>
   <data name="Substring3param.Description" xml:space="preserve">
     <value>Substring(Stringa, PosizioneIniziale, Lunghezza)
 Recupera la sottostringa della Stringa specificata, di lunghezza specificata da Lunghezza, iniziando dalla posizione specificata da PosizioneIniziale.</value>
-    <comment>Community:Substring(Stringa, PosizioneIniziale, Lunghezza)
+    <comment>Community:Substring(String, StartPosition, Length)
 Recupera una sottostringa da Stringa. La sottostringa inizia in PosizioneIniziale e ha la Lunghezza specificata.</comment>
   </data>
   <data name="BitwiseOr.Description" xml:space="preserve">
@@ -247,7 +247,7 @@ Recupera una sottostringa da Stringa. La sottostringa inizia in PosizioneInizial
   <data name="Ascii.Description" xml:space="preserve">
     <value>Ascii(Stringa)
 Restituisce il valore del codice ASCII del carattere a sinistra della Stringa specificata.</value>
-    <comment>Community:Ascii(Stringa)
+    <comment>Community:Ascii(String)
 Restituisce il valore del codice ASCII del carattere più a sinistra in un'espressione di caratteri.</comment>
   </data>
   <data name="Divide.Description" xml:space="preserve">
@@ -257,13 +257,13 @@ Restituisce il valore del codice ASCII del carattere più a sinistra in un'espre
   <data name="AddYears.Description" xml:space="preserve">
     <value>AddYears(DataOra, NumeroDiAnni)
 Restituisce un valore di data e ora che dista il numero specificato di anni dalla data specificata.</value>
-    <comment>Community:AddYears(Data/ora, Numero di anni)
+    <comment>Community:AddYears(DateTime, YearsCount)
 Restituisce un valore di data/ora con uno scostamento pari al numero di anni specificato rispetto alla data/ora specificata.</comment>
   </data>
   <data name="Trim.Description" xml:space="preserve">
     <value>Trim(Stringa)
 Rimuove tutti i caratteri di spazio iniziali e finali da Stringa.</value>
-    <comment>Community:Trim(Stringa)
+    <comment>Community:Trim(String)
 Rimuove tutti i caratteri SPAZIO iniziali e finali da Stringa.</comment>
   </data>
   <data name="DateDiffMilliSecond.Description" xml:space="preserve">
@@ -275,13 +275,13 @@ Restituisce il numero di passaggi da un millisecondo al successivo tra due date 
   <data name="Sign.Description" xml:space="preserve">
     <value>Sign(Valore)
 Restituisce il segno positivo (+ 1), zero (0) o negativo (-1) dell'espressione specificata.</value>
-    <comment>Community:Segno(Valore)
+    <comment>Community:Sign(Value)
 Restituisce il segno positivo (+1), nullo (0) o negativo (-1) dell'espressione data.</comment>
   </data>
   <data name="Tan.Description" xml:space="preserve">
     <value>Tan(Valore)
 Restituisce la tangente di Valore (angolo definito in radianti).</value>
-    <comment>Community:Tan(Valore)
+    <comment>Community:Tan(Value)
 Restituisce la tangente dell'angolo espresso in radianti.</comment>
   </data>
   <data name="GetMilliSecond.Description" xml:space="preserve">
@@ -293,7 +293,7 @@ Estrae i millisecondi dal valore di data/ora specificato.</comment>
   <data name="ToStr.Description" xml:space="preserve">
     <value>ToStr(Valore)
 Restituisce una rappresentazione di stringa di un oggetto.</value>
-    <comment>Community:ToStr(Valore)
+    <comment>Community:ToStr(Value)
 Restituisce una rappresentazione di un oggetto sotto forma di stringa.</comment>
   </data>
   <data name="Equal.Description" xml:space="preserve">
@@ -321,7 +321,7 @@ Restituisce la data e l'ora correnti del sistema.</comment>
   <data name="AddTicks.Description" xml:space="preserve">
     <value>AddTicks(DataOra, NumeroDiTick)
 Restituisce un valore di data e ora che dista il numero di Tick dalla data specificata.</value>
-    <comment>Community:AddTicks(Data/ora, Numero di tick)
+    <comment>Community:AddTicks(DateTime, TicksCount)
 Restituisce un valore di data/ora con uno scostamento pari al numero di tick specificato rispetto alla data/ora specificata.</comment>
   </data>
   <data name="Like.Description" xml:space="preserve">
@@ -337,7 +337,7 @@ Estrae il giorno dell'anno dal valore di data/ora specificato.</comment>
   <data name="PadRight3Param.Description" xml:space="preserve">
     <value>PadRight(Stringa, Lunghezza, Carattere)
 Allinea a destra i caratteri della stringa specificata, aggiungendo alla sinistra tanti caratteri uguali al carattere specificato necessari per raggiungere la lunghezza specificata.</value>
-    <comment>Community:PadRight(Stringa, Lunghezza, Carattere)
+    <comment>Community:PadRight(String, Length, Char)
 Allinea a destra i caratteri della stringa definita, riempiendone il lato sinistro con il carattere specificato fino a raggiungere la lunghezza totale specificata.</comment>
   </data>
   <data name="functionsTypes.Properties.DateTimeItems" xml:space="preserve">
@@ -347,19 +347,19 @@ Allinea a destra i caratteri della stringa definita, riempiendone il lato sinist
   <data name="Tanh.Description" xml:space="preserve">
     <value>Tanh(Valore)
 Restituisce la tangente iperbolica di Valore (angolo definito in radianti).</value>
-    <comment>Community:Tanh(Valore)
+    <comment>Community:Tanh(Value)
 Restituisce la tangente iperbolica dell'angolo espresso in radianti.</comment>
   </data>
   <data name="Acos.Description" xml:space="preserve">
     <value>ArcCos(Valore)
 Restituisce l'arcocoseno, o inversa del coseno. L'arcocoseno è l'angolo il cui coseno è uguale al Valore. L'angolo risultante viene espresso in radianti con un valore compreso tra 0 (zero) e pi.</value>
-    <comment>Community:Acos(Valore)
+    <comment>Community:Acos(Value)
 Restituisce l'arcocoseno di un numero (l'angolo, in radianti, il cui coseno è l'espressione in virgola mobile specificata).</comment>
   </data>
   <data name="Max.Description" xml:space="preserve">
     <value>Max(Valore1, Valore2)
 Restituisce il valore più grande tra Valore1 e Valore2.</value>
-    <comment>Community:Max(Valore1, Valore2)
+    <comment>Community:Max(Value1, Value2)
 Restituisce il valore massimo tra i valori specificati.</comment>
   </data>
   <data name="UnboundColumn.Caption" xml:space="preserve">
@@ -375,19 +375,20 @@ Restituisce il valore esponenziale dell'espressione in virgola mobile specificat
   <data name="BigMul.Description" xml:space="preserve">
     <value>BigMul(Valore1, Valore2)
 Restituisce un Int64 contenente il prodotto completo di due numeri specificati a 32 bit.</value>
-    <comment>Community:BigMul(Valore1, Valore2)
+    <comment>Community:BigMul(Value1, Value2)
 Restituisce un numero intero a 64 bit contenente il prodotto completo dei due numeri a 32 bit specificati.</comment>
   </data>
   <data name="Char.Description" xml:space="preserve">
     <value>Char(Numero)
 Converte un valore intero nel corrispondente carattere ASCII.</value>
-    <comment>Community:Char(Numero)
+    <comment>Community:Char(Number)
 Converte un codice ASCII intero in un carattere.</comment>
   </data>
   <data name="Reverse.Description" xml:space="preserve">
     <value>Reverse(Stringa)
 Inverte l'ordine degli elementi all'interno di una stringa.</value>
-    <comment>Approved</comment>
+    <comment>Community:Reverse(String)
+Inverte l'ordine degli elementi all'interno di una stringa.</comment>
   </data>
   <data name="functionsTypes.Properties.AllItems" xml:space="preserve">
     <value>(Tutte)</value>
@@ -414,7 +415,7 @@ Verifica se un valore appartiene all'insieme specificato.</comment>
   <data name="Power.Description" xml:space="preserve">
     <value>Power(Valore, Potenza)
 Restituisce il numero specificato elevato alla potenza specificata.</value>
-    <comment>Community:Potenza(Valore, Esponente)
+    <comment>Community:Power(Value, Power)
 Restituisce un numero specificato elevato a una potenza specificata.</comment>
   </data>
   <data name="GetMonth.Description" xml:space="preserve">
@@ -432,7 +433,7 @@ Estrae il giorno dal valore di data/ora specificato.</comment>
   <data name="Sqr.Description" xml:space="preserve">
     <value>Sqr(Valore)
 Restituisce la radice quadrata del numero specificato.</value>
-    <comment>Community:Radq(Valore)
+    <comment>Community:Sqr(Value)
 Restituisce la radice quadrata di un numero dato.</comment>
   </data>
   <data name="DateDiffTick.Description" xml:space="preserve">
@@ -449,7 +450,7 @@ Restituisce il numero di passaggi da un tick al successivo tra due date che non 
     <value>UtcNow()
 Restituisce la data e ora corrente del sistema, espressi come ora UTC (Coordinated Universal Time).</value>
     <comment>Community:UtcNow()
-Restituisce la data e l'ora correnti del sistema, espresse in Coordinated Universal Time (UTC).</comment>
+Restituisce la data e l'ora correnti del sistema, espresse in tempo coordinato universale (UTC).</comment>
   </data>
   <data name="Null.Description" xml:space="preserve">
     <value>Rappresenta un riferimento NULL, uno che non fa riferimento a nessun oggetto.</value>
@@ -462,7 +463,7 @@ Restituisce la data e l'ora correnti del sistema, espresse in Coordinated Univer
   <data name="Len.Description" xml:space="preserve">
     <value>Len(Valore)
 Restituisce un valore intero pari al numero di caratteri di una stringa o al numero nominale di byte necessari per memorizzare una variabile.</value>
-    <comment>Community:Len(Valore)
+    <comment>Community:Len(Value)
 Restituisce un numero intero contenente il numero di caratteri in una stringa oppure il numero nominale di byte necessari per memorizzare una variabile.</comment>
   </data>
   <data name="GetYear.Description" xml:space="preserve">
@@ -488,19 +489,19 @@ Restituisce il numero di passaggi da un anno al successivo tra due date che non 
   <data name="Atn.Description" xml:space="preserve">
     <value>ArcTan(Valore)
 Restituisce l'arcotangente, o inversa della tangente, di Valore. L'arcotangente è l'angolo la cui tangente è uguale a Valore. L'angolo risultante viene espresso in radianti con un valore compreso tra -(pi greco/2) e (pi greco/2).</value>
-    <comment>Community:Atn(Valore)
+    <comment>Community:Atn(Value)
 Restituisce l'arcotangente di un numero (l'angolo, in radianti, la cui tangente è l'espressione in virgola mobile specificata).</comment>
   </data>
   <data name="Concat.Description" xml:space="preserve">
     <value>Concat(Stringa1, ... , StringaN)
 Restituisce un valore di stringa contenente la concatenazione della stringa corrente con tutte le stringhe aggiuntive.</value>
-    <comment>Community:Concat(Stringa1, ... , StringaN)
+    <comment>Community:Concat(String1, ... , StringN)
 Restituisce un valore stringa contenente la concatenazione della stringa corrente con eventuali stringhe aggiuntive.</comment>
   </data>
   <data name="PadLeft.Description" xml:space="preserve">
     <value>PadLeft(Stringa, Lunghezza)
 Allinea a sinistra i caratteri della stringa specificata, aggiungendo alla sinistra il numero di caratteri di spazio necessari per raggiungere la lunghezza specificata.</value>
-    <comment>Community:PadLeft(Stringa, Lunghezza)
+    <comment>Community:PadLeft(String, Length)
 Allinea a sinistra i caratteri della stringa definita, riempiendone il lato sinistro con caratteri di spaziatura fino a raggiungere la lunghezza totale specificata.</comment>
   </data>
   <data name="And.Description" xml:space="preserve">
@@ -514,7 +515,7 @@ Allinea a sinistra i caratteri della stringa definita, riempiendone il lato sini
   <data name="Rnd.Description" xml:space="preserve">
     <value>Rnd()
 Restituisce un numero casuale che è inferiore a 1, ma maggiore o uguale a zero.</value>
-    <comment>Community:Casuale()
+    <comment>Community:Rnd()
 Restituisce un numero casuale minore di 1, ma maggiore o uguale a zero.</comment>
   </data>
   <data name="NotEqual.Description" xml:space="preserve">
@@ -544,8 +545,8 @@ Estrae il giorno della settimana dal valore di data/ora specificato.</comment>
   <data name="Replace.Description" xml:space="preserve">
     <value>Replace(Stringa1, SottoStringa1, Stringa2)
 Restituisce una copia di Stringa1, in cui SottoStringa1 è stata sostituita con Stringa2.</value>
-    <comment>Community:Sostituisci(Stringa, Sottostringa2, Stringa3)
-Restituisce una copia di Stringa1, in cui Sottostringa2 è stata sostituita con Stringa3.</comment>
+    <comment>Community:Replace(String, SubString2, String3)
+Restituisce una copia di String1, in cui SubString2 è stata sostituita con String3.</comment>
   </data>
   <data name="DateDiffSecond.Description" xml:space="preserve">
     <value>DateDiffSecond(DataOraInizio, DataOraFine)
@@ -570,7 +571,7 @@ Restituisce il numero di passaggi da un giorno al successivo tra due date che no
   <data name="PadLeft3Param.Description" xml:space="preserve">
     <value>PadLeft(Stringa, Lunghezza, Carattere)
 Allinea a sinistra i caratteri della stringa specificata, aggiungendo alla sinistra tanti caratteri uguali al carattere specificato necessari per raggiungere la lunghezza specificata.</value>
-    <comment>Community:PadLeft(Stringa, Lunghezza, Carattere)
+    <comment>Community:PadLeft(String, Length, Char)
 Allinea a sinistra i caratteri della stringa definita, riempiendone il lato sinistro con il carattere specificato fino a raggiungere la lunghezza totale specificata.</comment>
   </data>
   <data name="GetHour.Description" xml:space="preserve">
@@ -586,20 +587,20 @@ Estrae l'ora dal valore di data/ora specificato.</comment>
   <data name="AddHours.Description" xml:space="preserve">
     <value>AddHours(DataOra, NumeroDiOre)
 Restituisce un valore di data e ora che dista il numero specificato di ore dalla data specificata.</value>
-    <comment>Community:AddHours(Data/ora, Numero di ore)
+    <comment>Community:AddHours(DateTime, HoursCount)
 Restituisce un valore di data/ora con uno scostamento pari al numero di ore specificato rispetto alla data/ora specificata.</comment>
   </data>
   <data name="Sin.Description" xml:space="preserve">
     <value>Sen(Valore)
 Restituisce il seno di Valore (angolo definito in radianti).</value>
-    <comment>Community:Sen(Valore)
+    <comment>Community:Sin(Value)
 Restituisce il seno dell'angolo espresso in radianti.</comment>
   </data>
   <data name="CharIndex3Param.Description" xml:space="preserve">
     <value>CharIndex(Stringa1, Stringa2, IndiceInizioRicerca)
 Restituisce la posizione iniziale di Stringa1 all'interno di Stringa2, iniziando la ricerca dal carattere che si trova nella posizione IndiceInizioRicerca della Stringa2.</value>
-    <comment>Community:CharIndex(Stringa1, Stringa2, Posizione iniziale)
-Restituisce la posizione iniziale di Stringa1 all'interno di Stringa2, effettuando la ricerca dalla posizione del carattere indicata da Posizione iniziale fino alla fine della stringa.</comment>
+    <comment>Community:CharIndex(String1, String2, StartLocation)
+Restituisce la posizione iniziale di String1 all'interno di String2, effettuando la ricerca dalla posizione del carattere indicata da StartLocation fino alla fine della stringa.</comment>
   </data>
   <data name="Operators.Text" xml:space="preserve">
     <value>Operatori</value>
@@ -608,13 +609,13 @@ Restituisce la posizione iniziale di Stringa1 all'interno di Stringa2, effettuan
   <data name="AddTimeSpan.Description" xml:space="preserve">
     <value>AddTimeSpan(DataOra, IntervalloDiTempo)
 Restituisce un valore di data e ora che dista il numero specificato di secondi dalla data specificata.</value>
-    <comment>Community:AddTimeSpan(Data/ora, Intervallo di tempo)
+    <comment>Community:AddTimeSpan(DateTime, TimeSpan)
 Restituisce un valore di data/ora con uno scostamento pari all'intervallo di tempo indicato rispetto alla data/ora specificata.</comment>
   </data>
   <data name="AddMilliSeconds.Description" xml:space="preserve">
     <value>AddMilliSeconds(DataOra, NumeroDiMillisecondi)
 Restituisce un valore di data e ora che dista il numero specificato di millisecondi dalla data specificata.</value>
-    <comment>Community:AddMilliSeconds(Data/ora, Numero di millisecondi)
+    <comment>Community:AddMilliSeconds(DateTime, MilliSecondsCount)
 Restituisce un valore di data/ora con uno scostamento pari al numero di millisecondi specificato rispetto alla data/ora specificata.</comment>
   </data>
   <data name="Greater.Description" xml:space="preserve">
@@ -646,13 +647,13 @@ Il tipo di questo campo è: {2}</comment>
   <data name="Min.Description" xml:space="preserve">
     <value>Min(Valore1, Valore2)
 Restituisce il valore più piccolo tra Valore1 e Valore2.</value>
-    <comment>Community:Min(Valore1, Valore2)
+    <comment>Community:Min(Value1, Value2)
 Restituisce il valore minimo tra i valori specificati.</comment>
   </data>
   <data name="AddSeconds.Description" xml:space="preserve">
     <value>AddSeconds(DataOra, NumeroDiSecondi)
 Restituisce un valore di data e ora che dista il numero specificato di secondi dalla data specificata.</value>
-    <comment>Community:AddSeconds(Data/ora, Numero di secondi)
+    <comment>Community:AddSeconds(DateTime, SecondsCount)
 Restituisce un valore di data/ora con uno scostamento pari al numero di secondi specificato rispetto alla data/ora specificata.</comment>
   </data>
   <data name="Iif.Description" xml:space="preserve">
@@ -668,13 +669,13 @@ Restituisce TruePart o FalsePart, a seconda della valutazione dell'espressione l
   <data name="Upper.Description" xml:space="preserve">
     <value>Upper(Stringa)
 Restituisce l'oggetto Stringa in caratteri maiuscoli.</value>
-    <comment>Community:Upper(Stringa)
+    <comment>Community:Upper(String)
 Restituisce Stringa in maiuscolo.</comment>
   </data>
   <data name="Cosh.Description" xml:space="preserve">
     <value>Cosh(Valore)
 Restituisce il coseno iperbolico di Valore (angolo definito in radianti).</value>
-    <comment>Community:Cosh(Valore)
+    <comment>Community:Cosh(Value)
 Restituisce il coseno iperbolico dell'angolo espresso in radianti.</comment>
   </data>
   <data name="Condition.Text" xml:space="preserve">
@@ -688,7 +689,7 @@ Restituisce il coseno iperbolico dell'angolo espresso in radianti.</comment>
   <data name="Atn2.Description" xml:space="preserve">
     <value>ArcTan2(x,y)
 Restituisce l'arcotangente, o inversa della tangente, delle coordinate x e y specificate. L'arcotangente è l'angolo compreso tra l'asse x e una linea contenente l'origine (0; 0) e un punto con coordinate (x; y). L'angolo viene espresso in radianti con valori compresi tra -(pi greco) e (pi greco), ad esclusione di -(pi greco).</value>
-    <comment>Community:Atn2(Valore1, Valore2)
+    <comment>Community:Atn2(Value1, Value2)
 Restituisce, in radianti, l'angolo la cui tangente è il quoziente dei due numeri specificati.</comment>
   </data>
   <data name="Multiply.Description" xml:space="preserve">
@@ -702,37 +703,37 @@ Restituisce, in radianti, l'angolo la cui tangente è il quoziente dei due numer
   <data name="Ceiling.Description" xml:space="preserve">
     <value>Ceiling(Valore)
 Restituisce l'intero più piccolo che è maggiore o uguale all'espressione numerica specificata.</value>
-    <comment>Community:Ceiling(Valore)
+    <comment>Community:Ceiling(Value)
 Restituisce il più piccolo numero intero maggiore o uguale all'espressione numerica specificata.</comment>
   </data>
   <data name="Cos.Description" xml:space="preserve">
     <value>Cos(Valore)
 Restituisce il coseno di Valore (angolo definito in radianti).</value>
-    <comment>Community:Cos(Valore)
+    <comment>Community:Cos(Value)
 Restituisce il coseno dell'angolo espresso in radianti.</comment>
   </data>
   <data name="CharIndex.Description" xml:space="preserve">
     <value>CharIndex(Stringa1, Stringa2)
 Restituisce la posizione iniziale di Stringa1 all'interno di Stringa2, iniziando la ricerca dal primo carattere della Stringa2.</value>
-    <comment>Community:CharIndex(Stringa1, Stringa2)
-Restituisce la posizione iniziale di Stringa1 all'interno di Stringa2, effettuando la ricerca dalla posizione zero fino alla fine della stringa.</comment>
+    <comment>Community:CharIndex(String1, String2)
+Restituisce la posizione iniziale di String1 all'interno di String2, effettuando la ricerca dalla posizione zero fino alla fine della stringa.</comment>
   </data>
   <data name="ToLong.Description" xml:space="preserve">
     <value>ComeInteroGrande(Valore)
 Converte Valore in un equivalente numero intero con segno a 64 bit.</value>
-    <comment>Community:ToLong(Valore)
+    <comment>Community:ToLong(Value)
 Converte Valore in un intero equivalente con segno a 64 bit.</comment>
   </data>
   <data name="Round2Param.Description" xml:space="preserve">
     <value>Arrotonda (Valore, Precisione)
 Arrotonda Valore dato all'intero più vicino, o al numero di posizioni decimali specificato da Precisione.</value>
-    <comment>Community:Arrotonda(Valore, Precisione)
+    <comment>Community:Round(Value, Precision)
 Arrotonda il valore dato all'intero più vicino o a un numero specificato di cifre decimali.</comment>
   </data>
   <data name="ToInt.Description" xml:space="preserve">
     <value>ComeIntero(Valore)
 Converte Valore in un equivalente numero intero con segno a 32-bit.</value>
-    <comment>Community:ToInt(Valore)
+    <comment>Community:ToInt(Value)
 Converte Valore in un intero equivalente con segno a 32 bit.</comment>
   </data>
   <data name="EndsWith.Description" xml:space="preserve">
@@ -744,32 +745,32 @@ Restituisce vero se la parte finale di String coincide con EndString; in caso co
   <data name="ToDecimal.Description" xml:space="preserve">
     <value>ComeDecimale(Valore)
 Converte Valore in un numero decimale equivalente.</value>
-    <comment>Community:ToDecimal(Valore)
+    <comment>Community:ToDecimal(Value)
 Converte Valore in un numero decimale equivalente.</comment>
   </data>
   <data name="StartsWith.Description" xml:space="preserve">
     <value>IniziaCon(Stringa, StringaIniziale)
 Restituisce Vero se Stringa inizia con StringaIniziale; in caso contrario, restituisce Falso.</value>
-    <comment>Community:StartsWith(Stringa, StringaIniziale)
+    <comment>Community:StartsWith(String, StartString)
 Restituisce vero se l'inizio di Stringa corrisponde a StringaIniziale; altrimenti, restituisce falso.</comment>
   </data>
   <data name="ToFloat.Description" xml:space="preserve">
     <value>ComeVirgolaMobile(Value)
 Converte il Valore in un equivalente numero in virgola mobile a 32 bit a precisione singola.</value>
-    <comment>Community:ToFloat(Valore)
+    <comment>Community:ToFloat(Value)
 Converte Valore in un numero equivalente a virgola mobile a precisione singola a 32 bit.</comment>
   </data>
   <data name="ToDouble.Description" xml:space="preserve">
     <value>ComeDecimaleDoppio(Valore)
 Converte Valore in un equivalente numero in virgola mobile e precisione doppia 64-bit.</value>
-    <comment>Community:ToDouble(Valore)
+    <comment>Community:ToDouble(Value)
 Converte Valore in un numero equivalente a virgola mobile a precisione doppia a 64 bit.</comment>
   </data>
   <data name="Contains.Description" xml:space="preserve">
     <value>Contiene (Stringa, SottoStringa)
 Restituisce Vero se SottoStringa si verifica all'interno di Stringa; in caso contrario, viene restituito Falso.</value>
-    <comment>Community:Contains(Stringa, Sottostringa)
-Restituisce vero se Sottostringa è presente all'interno di Stringa; altrimenti, restituisce falso.</comment>
+    <comment>Community:Contains(String, SubString)
+Restituisce vero se SubString è presente all'interno di String; altrimenti, restituisce falso.</comment>
   </data>
   <data name="SingleAggregate.Description" xml:space="preserve">
     <value>Single()
@@ -810,7 +811,7 @@ Restituisce un valore di data/ora corrispondente al momento attuale.</comment>
   <data name="IsThisYear.Description" xml:space="preserve">
     <value>IsThisYear(DateTime)
 Restituisce Vero se la data specificata cade nell'anno corrente.</value>
-    <comment>Community:IsThisYear(Data/ora)
+    <comment>Community:IsThisYear(DateTime)
 Restituisce vero se la data specificata cade nell'anno corrente.</comment>
   </data>
   <data name="LocalDateTimeThisMonth.Description" xml:space="preserve">
@@ -822,7 +823,7 @@ Restituisce un valore di data/ora corrispondente al primo giorno del mese corren
   <data name="MinAggregate.Description" xml:space="preserve">
     <value>Min(Value)
 Restituisce il valore di espressione minimo in un insieme.</value>
-    <comment>Community:Min(Valore)
+    <comment>Community:Min(Value)
 Restituisce il valore minimo dell'espressione in una raccolta.</comment>
   </data>
   <data name="LocalDateTimeDayAfterTomorrow.Description" xml:space="preserve">
@@ -834,7 +835,7 @@ Restituisce un valore di data/ora corrispondente a dopodomani.</comment>
   <data name="SumAggregate.Description" xml:space="preserve">
     <value>Sum(Value)
 Restituisce la somma di tutte le espressioni dell'insieme.</value>
-    <comment>Community:Somma(Valore)
+    <comment>Community:Sum(Value)
 Restituisce la somma di tutti i valori dell'espressione nella raccolta.</comment>
   </data>
   <data name="LocalDateTimeNextMonth.Description" xml:space="preserve">
@@ -846,7 +847,7 @@ Restituisce un valore di data/ora corrispondente al primo giorno del mese prossi
   <data name="IsThisWeek.Description" xml:space="preserve">
     <value>IsThisWeek(DateTime)
 Restiruisce Vero se la data specificate cade nella settimana corrente.</value>
-    <comment>Community:IsThisWeek(Data/ora)
+    <comment>Community:IsThisWeek(DateTime)
 Restituisce vero se la data specificata cade nella settimana corrente.</comment>
   </data>
   <data name="LocalDateTimeNextYear.Description" xml:space="preserve">
@@ -870,7 +871,7 @@ Restituisce un valore di data/ora corrispondente al primo giorno dell'anno corre
   <data name="IsThisMonth.Description" xml:space="preserve">
     <value>IsThisMonth(DateTime)
 Restituiscce Vero se la data specificata cade nel mese corrente.</value>
-    <comment>Community:IsThisMonth(Data/ora)
+    <comment>Community:IsThisMonth(DateTime)
 Restituisce vero se la data specificata cade nel mese corrente.</comment>
   </data>
   <data name="CountAggregate.Description" xml:space="preserve">
@@ -904,13 +905,13 @@ Restituisce un valore di data/ora corrispondente a ieri.</comment>
   <data name="AvgAggregate.Description" xml:space="preserve">
     <value>Avg(Value)
 Restituisce la media dei valori nell'insieme.</value>
-    <comment>Community:Avg(Valore)
+    <comment>Community:Avg(Value)
 Calcola la media dei valori nella raccolta.</comment>
   </data>
   <data name="MaxAggregate.Description" xml:space="preserve">
     <value>Max(Value)
 Restituisce il valore massimo in una collezione.</value>
-    <comment>Community:Max(Valore)
+    <comment>Community:Max(Value)
 Restituisce il valore massimo dell'espressione in una raccolta.</comment>
   </data>
   <data name="&gt;&gt;$this.Name" xml:space="preserve">
@@ -992,7 +993,7 @@ Restituisce il valore massimo dell'espressione in una raccolta.</comment>
     <value>buttonOK</value>
   </data>
   <data name="ConvertToTimeZone.Description" xml:space="preserve">
-    <value>ConvertToTimeZone(Data/ora con scostamento, Stringa)
+    <value>ConvertToTimeZone(DateTimeOffset, String)
 Converte un valore di data/ora con scostamento nel valore corrispondente nel fuso orario specificato.</value>
     <comment>AI</comment>
   </data>
@@ -1071,92 +1072,92 @@ Restituisce True se l'orario specificato rientra nell'intervallo tra gli argomen
     <comment>AI</comment>
   </data>
   <data name="IsApril.Description" xml:space="preserve">
-    <value>IsApril(Data/ora)
+    <value>IsApril(DateTime)
 Restituisce vero se la data specificata cade nel mese di aprile.</value>
     <comment>AI</comment>
   </data>
   <data name="IsAugust.Description" xml:space="preserve">
-    <value>IsAugust(Data/ora)
+    <value>IsAugust(DateTime)
 Restituisce vero se la data specificata cade nel mese di agosto.</value>
     <comment>AI</comment>
   </data>
   <data name="IsDecember.Description" xml:space="preserve">
-    <value>IsDecember(Data/ora)
+    <value>IsDecember(DateTime)
 Restituisce vero se la data specificata cade nel mese di dicembre.</value>
     <comment>AI</comment>
   </data>
   <data name="IsFebruary.Description" xml:space="preserve">
-    <value>IsFebruary(Data/ora)
+    <value>IsFebruary(DateTime)
 Restituisce vero se la data specificata cade nel mese di febbraio.</value>
     <comment>AI</comment>
   </data>
   <data name="IsJanuary.Description" xml:space="preserve">
-    <value>IsJanuary(Data/ora)
+    <value>IsJanuary(DateTime)
 Restituisce vero se la data specificata cade nel mese di gennaio.</value>
     <comment>AI</comment>
   </data>
   <data name="IsJuly.Description" xml:space="preserve">
-    <value>IsJuly(Data/ora)
+    <value>IsJuly(DateTime)
 Restituisce vero se la data specificata cade nel mese di luglio.</value>
     <comment>AI</comment>
   </data>
   <data name="IsJune.Description" xml:space="preserve">
-    <value>IsJune(Data/ora)
+    <value>IsJune(DateTime)
 Restituisce vero se la data specificata cade nel mese di giugno.</value>
     <comment>AI</comment>
   </data>
   <data name="IsLastMonth.Description" xml:space="preserve">
-    <value>IsLastMonth(Data/ora)
+    <value>IsLastMonth(DateTime)
 Restituisce vero se la data specificata cade nel mese precedente.</value>
     <comment>AI</comment>
   </data>
   <data name="IsLastYear.Description" xml:space="preserve">
-    <value>IsLastYear(Data/ora)
+    <value>IsLastYear(DateTime)
 Restituisce vero se la data specificata cade nell'anno precedente.</value>
     <comment>AI</comment>
   </data>
   <data name="IsMarch.Description" xml:space="preserve">
-    <value>IsMarch(Data/ora)
+    <value>IsMarch(DateTime)
 Restituisce vero se la data specificata cade nel mese di marzo.</value>
     <comment>AI</comment>
   </data>
   <data name="IsMay.Description" xml:space="preserve">
-    <value>IsMay(Data/ora)
+    <value>IsMay(DateTime)
 Restituisce vero se la data specificata cade nel mese di maggio.</value>
     <comment>AI</comment>
   </data>
   <data name="IsNextMonth.Description" xml:space="preserve">
-    <value>IsNextMonth(Data/ora)
+    <value>IsNextMonth(DateTime)
 Restituisce vero se la data specificata cade nel mese successivo.</value>
     <comment>AI</comment>
   </data>
   <data name="IsNextYear.Description" xml:space="preserve">
-    <value>IsNextYear(Data/ora)
+    <value>IsNextYear(DateTime)
 Restituisce vero se la data specificata cade nell'anno successivo.</value>
     <comment>AI</comment>
   </data>
   <data name="IsNovember.Description" xml:space="preserve">
-    <value>IsNovember(Data/ora)
+    <value>IsNovember(DateTime)
 Restituisce vero se la data specificata cade nel mese di novembre.</value>
     <comment>AI</comment>
   </data>
   <data name="IsOctober.Description" xml:space="preserve">
-    <value>IsOctober(Data/ora)
+    <value>IsOctober(DateTime)
 Restituisce vero se la data specificata cade nel mese di ottobre.</value>
     <comment>AI</comment>
   </data>
   <data name="IsSameDay.Description" xml:space="preserve">
-    <value>IsSameDay(Data/ora, Data/ora)
+    <value>IsSameDay(DateTime, DateTime)
 Restituisce vero se i valori di data/ora specificati cadono nello stesso giorno.</value>
     <comment>AI</comment>
   </data>
   <data name="IsSeptember.Description" xml:space="preserve">
-    <value>IsSeptember(Data/ora)
+    <value>IsSeptember(DateTime)
 Restituisce vero se la data specificata cade nel mese di settembre.</value>
     <comment>AI</comment>
   </data>
   <data name="IsYearToDate.Description" xml:space="preserve">
-    <value>IsYearToDate(Data/ora)
+    <value>IsYearToDate(DateTime)
 Restituisce vero se la data specificata cade nel periodo da inizio anno alla data corrente (dal primo giorno dell'anno corrente fino alla data corrente).</value>
     <comment>AI</comment>
   </data>
@@ -1276,27 +1277,27 @@ Restituisce un valore di data/ora corrispondente al giorno di un anno fa.</value
     <comment>AI</comment>
   </data>
   <data name="OutOfTimeRange.Description" xml:space="preserve">
-    <value>OutOfTimeRange(Ora, OraIniziale, OraFinale)
-Restituisce vero se l'ora specificata è al di fuori dell'intervallo compreso tra gli argomenti OraIniziale e OraFinale, anche quando l'intervallo attraversa la mezzanotte.</value>
+    <value>OutOfTimeRange(Time, FromTime, ToTime)
+Restituisce vero se l'ora specificata è al di fuori dell'intervallo compreso tra gli argomenti FromTime e ToTime, anche quando l'intervallo attraversa la mezzanotte.</value>
     <comment>AI</comment>
   </data>
   <data name="Remove2Param.Description" xml:space="preserve">
-    <value>Remove(Stringa, PosizioneIniziale)
+    <value>Remove(String, StartPosition)
 Elimina tutti i caratteri da questa istanza, a partire da una posizione specificata.</value>
     <comment>AI</comment>
   </data>
   <data name="Remove3Param.Description" xml:space="preserve">
-    <value>Remove(Stringa, PosizioneIniziale, Lunghezza)
+    <value>Remove(String, StartPosition, Length)
 Elimina un numero specificato di caratteri da questa istanza, a partire da una posizione specificata.</value>
     <comment>AI</comment>
   </data>
   <data name="SwitchOffset.Description" xml:space="preserve">
-    <value>SwitchOffset(DataOraConScostamento, Scostamento)
+    <value>SwitchOffset(DateTimeOffset, Offset)
 Restituisce un valore di data e ora con scostamento in cui lo scostamento di fuso orario memorizzato è stato sostituito con un nuovo scostamento di fuso orario specificato.</value>
     <comment>AI</comment>
   </data>
   <data name="ToDateTime.Description" xml:space="preserve">
-    <value>ToDateTime(Valore)
+    <value>ToDateTime(Value)
 Converte Valore in un valore di data/ora equivalente.</value>
     <comment>AI</comment>
   </data>
@@ -1305,8 +1306,8 @@ Converte Valore in un valore di data/ora equivalente.</value>
     <comment>AI</comment>
   </data>
   <data name="ToDateTimeOffset.Description" xml:space="preserve">
-    <value>ToDateTimeOffset(Valore, Scostamento)
-Convertire un valore di data e ora in un valore di data e ora con scostamento. Specificare la data e l'ora originali come Valore. Specificare Scostamento come numero intero (in minuti) o stringa (ad esempio '+04:00'). Per preservare l'istante temporale quando si modifica lo scostamento o il fuso orario, utilizzare SwitchOffset() o ConvertToTimeZone().</value>
+    <value>ToDateTimeOffset(Value, Offset)
+Converti un valore di data e ora in un valore di data e ora con scostamento. Specifica la data e l'ora originali come Value. Specifica Offset come numero intero (in minuti) o stringa (ad esempio '+04:00'). Per preservare l'istante temporale quando si modifica lo scostamento o il fuso orario, utilizza SwitchOffset() o ConvertToTimeZone().</value>
     <comment>AI</comment>
   </data>
 </root>

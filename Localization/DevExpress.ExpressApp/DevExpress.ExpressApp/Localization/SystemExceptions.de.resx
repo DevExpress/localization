@@ -169,10 +169,6 @@
     <value>Die updatingReadOnlyDataStore.AutoCreateOption ist {0}</value>
     <comment>Community:updatingReadOnlyDataStore.AutoCreateOption hat den Wert {0}</comment>
   </data>
-  <data name="CannotAccessCollectionCollectionSourceIsBeingIntialized" xml:space="preserve">
-    <value>Sie können nicht auf die Collection Eigenschaften, weil die Collection Source initialisiert wurde. Dieser Fehler kann auftreten, zum Beispiel, wenn Sie auf die Collection Eigenschaften in der OnActivated Methode eines ViewController zuzugreifen. Um diesen Fehler zu vermeiden ist es notwendig, auf die Collection Eigenschaften zu einem späteren Zeitpunkt zuzugreifen, wenn die Collection Source bereits initialisiert wurde. Der beste Weg dies zu tun ist, das CollectionChanged Ereignis zu behandeln. Bitte beachten Sie die Produkt-Dokumentation für weitere Informationen über diese Klassen und Methoden. Wenn dies nicht hilft, kontaktieren Sie bitte unser Support Team unter https://supportcenter.devexpress.com/</value>
-    <comment>Community:Sie können nicht auf die Eigenschaft Collection zugreifen, da die Auflistungsquelle gerade initialisiert wird. Dieser Fehler kann beispielsweise auftreten, wenn Sie versuchen, in der Methode OnActivated eines ViewController auf die Eigenschaft Collection zuzugreifen. Um diesen Fehler zu vermeiden, müssen Sie zu einem späteren Zeitpunkt auf die Eigenschaft Collection zugreifen, wenn die Auflistungsquelle bereits initialisiert ist. Am besten behandeln Sie dazu das Ereignis CollectionChanged. Weitere Informationen zu diesen Klassen und Methoden finden Sie in der Produktdokumentation. Falls dies nicht hilft, wenden Sie sich bitte an unser Supportteam unter https://supportcenter.devexpress.com/</comment>
-  </data>
   <data name="CannotAddCollectionProperty" xml:space="preserve">
     <value>Kann die '{0}' Kollektion nicht zuordnen</value>
     <comment>Community:Die Auflistung '{0}' kann nicht hinzugefügt werden</comment>
@@ -214,6 +210,7 @@ Bei einer ASP.NET-Anwendung müssen diese Ordner die Assembly enthalten, die Ihr
   </data>
   <data name="CannotFindTheMemberWithinTheClass" xml:space="preserve">
     <value>Das Element '{0}' kann nicht in der Klasse '{1}' gefunden werden.</value>
+    <comment>Community:Die Suche nach dem Member '{0}' in der Klasse '{1}' war erfolglos</comment>
   </data>
   <data name="CannotFindThePropertyWithinTheClass" xml:space="preserve">
     <value>Finde nicht '{0}' Eigenschaften mit '{1}' Klasse</value>
@@ -321,7 +318,7 @@ Bei einer ASP.NET-Anwendung müssen diese Ordner die Assembly enthalten, die Ihr
   </data>
   <data name="IncompatibleParametersCombinationOnViewChanged" xml:space="preserve">
     <value>Inkompatible Parameter-Kombination. Der PopupWindow hat die gleiche ObjectSpace wie Haupt-Übersicht. Allerdings ist die SaveOnAccept Eigenschaft des Popup-Fensters DialogController auf true gesetzt. Verwenden Sie eine neue ObjectSpace für das aufgerufene Popup-Fenster oder setzen Sie die DialogController. SaveOnAccept-Eigenschaft auf false.</value>
-    <comment>Community:Unvereinbare Parameterkombination. Das Popup-Fenster verwendet denselben ObjectSpace wie die Hauptansicht.  Die Eigenschaft SaveOnAccept des DialogController des Popup-Fensters ist jedoch auf wahr gesetzt. Verwenden Sie für das aufgerufene Popup-Fenster einen neuen ObjectSpace oder setzen Sie die Eigenschaft DialogController.SaveOnAccept auf falsch.</comment>
+    <comment>Community:Unvereinbare Parameterkombination. Das Popup-Fenster verwendet denselben ObjectSpace wie die Hauptansicht.  Die Eigenschaft SaveOnAccept des DialogController des Popup-Fensters ist jedoch auf true gesetzt. Verwenden Sie für das aufgerufene Popup-Fenster einen neuen ObjectSpace oder setzen Sie die Eigenschaft DialogController.SaveOnAccept auf false.</comment>
   </data>
   <data name="IncorrectConfigFile" xml:space="preserve">
     <value>Die übergebene Konfigurationsdatei '{0}' enthält nicht den '&lt;add key = "Module"' Knoten</value>
@@ -333,6 +330,7 @@ Bei einer ASP.NET-Anwendung müssen diese Ordner die Assembly enthalten, die Ihr
   </data>
   <data name="InfiniteRecursionDetectedInGenerateColumns" xml:space="preserve">
     <value>Während der Erzeugung von Spalten für die Listenansicht der Klasse '{0}' wurde eine endlose Rekursion festgestellt. Die Verschachtelungstiefe ist grösser als der Grenzwert {1} (konfiguriert durch die Eigenschaft MaxRekursionsTiefe). Bitte prüfen Sie die Struktur Ihres Datenmodells.</value>
+    <comment>Community:Endlose Rekursion beim Generieren der Spalten für die Listenansicht der Klasse '{0}' erkannt. Die Anzahl der Schachtelungen überschreitet den Grenzwert von {1} (angegeben über die Eigenschaft MaxRecursionDepth). Bitte überprüfen Sie die Struktur des Datenmodells.</comment>
   </data>
   <data name="InvalidApplicationVersion" xml:space="preserve">
     <value>Ungültige Version der Anwendung auf '{0}'</value>
@@ -340,7 +338,7 @@ Bei einer ASP.NET-Anwendung müssen diese Ordner die Assembly enthalten, die Ihr
   </data>
   <data name="InvalidParametrizedActionValueType" xml:space="preserve">
     <value>Ungültiger Wert-Typ ist der '{0}' parametrisierten Aktion zugeordnet. Stellen Sie anstelle Int, Datensatz oder DateTime-Typ.</value>
-    <comment>Community:Der parametrisierten Aktion '{0}' ist ein ungültiger Datentyp zugewiesen. Legen Sie stattdessen den Typ Ganzzahl, Zeichenfolge oder Datum/Uhrzeit fest.</comment>
+    <comment>Community:Der parametrisierten Aktion '{0}' ist ein ungültiger Werttyp zugewiesen. Legen Sie stattdessen den Typ Int, String oder DateTime fest.</comment>
   </data>
   <data name="InvalidValueOfEnumProperty" xml:space="preserve">
     <value>Die {0} Objekt {1} Eigenschaft hat einen falschen Wert von {2}. Initialisieren Sie die Eigenschaft mit einem korrekten {3} Enumerationswert in der {4} Business Class 'AfterConstruction' Methode.</value>
@@ -377,10 +375,6 @@ Bei einer ASP.NET-Anwendung müssen diese Ordner die Assembly enthalten, die Ihr
   <data name="NameAndValueCollectionsShouldHaveEqualLengths" xml:space="preserve">
     <value>Namen und Werte Sammlungen sollten gleich lang sein</value>
     <comment>Community:Die Namens- und Wertesammlungen sollten gleich viele Einträge enthalten</comment>
-  </data>
-  <data name="NodeContainsDuplicatedChildNodes" xml:space="preserve">
-    <value>Der '{0}' Knoten enthält zwei untergeordnete Knoten mit dem '{1}' Wert im Schlüssel-Attribut. \r\n Knoten1: '{2}' \r\n Knoten2: '{3}'</value>
-    <comment>Community:Der Knoten '{0}' enthält zwei untergeordnete Knoten mit dem Wert '{1}' im Schlüsselattribut. \r\n  Knoten1: '{2}'\r\n  Knoten2: '{3}'</comment>
   </data>
   <data name="NodeWasNotFound" xml:space="preserve">
     <value>Der '{0}' Knoten wurde nicht gefunden</value>
@@ -483,9 +477,6 @@ Bei einer ASP.NET-Anwendung müssen diese Ordner die Assembly enthalten, die Ihr
     <comment>Community:Für das Format '{0}' ist bereits ein Erzeuger registriert</comment>
   </data>
   <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
-  <data name="TheSourceNodeCannotAddressToSeveralNodes" type="System.Resources.ResXNullRef, System.Windows.Forms">
-    <value />
-  </data>
   <data name="TheTypeAttributeCannotBeEmpty" xml:space="preserve">
     <value>Das 'Type' Attribut darf nicht leer sein</value>
     <comment>Community:Das Attribut 'Type' darf nicht leer sein</comment>
@@ -612,15 +603,26 @@ Bei einer ASP.NET-Anwendung müssen diese Ordner die Assembly enthalten, die Ihr
   </data>
   <data name="ValidationCannotFindTheAssociatedMemberInTargetClassForCollectionProperty" xml:space="preserve">
     <value>Die Listeneigenschaft {0} der Klasse {1} hat kein entsprechendes Element in der Zielobjektklasse {2}</value>
+    <comment>Community:Die Auflistungseigenschaft {0} der Klasse {1} hat kein zugeordnetes Member in der Zielobjektklasse {2}</comment>
   </data>
   <data name="InvalidStreamDataException" xml:space="preserve">
     <value>Fehler beim Laden des Cache. Für weitere Details kontaktieren Sie Ihren Administrator.</value>
+    <comment>Community:Fehler beim Laden des Caches. Wenden Sie sich für weitere Informationen an Ihren Administrator.</comment>
   </data>
   <data name="CustomPersistentPropertiesAreNotSupported" xml:space="preserve">
     <value>Erweiterte Eigenschaften (definiert im Anwendungsmodell oder in TypesInfo) werden vom Typ '{0}' nicht unterstützt.</value>
+    <comment>Community:Benutzerdefinierte persistente Eigenschaften (die im Anwendungsmodell oder direkt im TypesInfo-System definiert werden) werden für den Typ '{0}' nicht unterstützt.</comment>
   </data>
   <data name="DuplicatedVisibleInDashboardsClassCaption" xml:space="preserve">
     <value>Der Typ '{0}' und der Typ '{1}' haben beide die gleiche Beschriftung '{2}' und können daher nicht im Dashboards-Modul verwendet werden. Alle Typen, die mit dem VisibleInDashboards-Attribut versehen sind, müssen über eindeutige Beschriftungen verfügen.</value>
     <comment>Community:Der Typ '{0}' und der Typ '{1}' haben beide dieselbe Beschriftung '{2}' und können daher nicht im Dashboards-Modul verwendet werden. Alle mit dem Attribut VisibleInDashboards versehenen Typen müssen eindeutige Beschriftungen haben.</comment>
+  </data>
+  <data name="SharedPartIncorrectRegistration" xml:space="preserve">
+    <value>Die Schnittstelle '{0}' ist als Shared Part registriert. Mindestens eine Schnittstelle, die von ihr erbt, sollte als Entität registriert sein.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="TenantNotFound" xml:space="preserve">
+    <value>Der Mandant '{0}' existiert nicht.</value>
+    <comment>AI</comment>
   </data>
 </root>

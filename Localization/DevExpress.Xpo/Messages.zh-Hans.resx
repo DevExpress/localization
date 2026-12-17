@@ -57,7 +57,7 @@
   </data>
   <data name="Session_TypeNotFound">
     <value>ID = '{0}'的类型无法查找到</value>
-    <comment>Community:无法查找到标识符 = '{0}' 的类型。</comment>
+    <comment>Community:找不到标识符 = '{0}' 的类型。</comment>
   </data>
   <data name="Session_TypeFieldIsEmpty">
     <value>'{0}' 字段为空 (基本类型 '{1}')</value>
@@ -181,7 +181,7 @@
   </data>
   <data name="ConnectionProvider_KeysAutogenerationNonSupportedTypeException">
     <value>密匙自动产生并仅支持Int32和Guid数据类型.类类型: '{0}'</value>
-    <comment>Community:类类型“{0}”不支持自动生成键。仅支持 32 位整数、64 位整数和全局唯一标识符数据类型。</comment>
+    <comment>Community:类类型“{0}”不支持自动生成键。仅支持 Int32、Int64 和 Guid 数据类型。</comment>
   </data>
   <data name="Session_CannotLoadInvalidType">
     <value>无法加载无效类型'{0}'</value>
@@ -273,11 +273,11 @@
   </data>
   <data name="Metadata_PersistentAliasCircular">
     <value>'{0}'类型的'{1}'特性被持久别名和错误的'{2}'表达式标记.因为它涉及到了它本身所以就产生了周期</value>
-    <comment>Community:类 '{0}' 的属性 '{1}' 应用了 PersistentAlias 属性，该属性使用以下表达式：'{2}'。此表达式会导致无限循环。</comment>
+    <comment>Community:类 '{0}' 的属性 '{1}' 应用了 PersistentAlias 特性，该特性使用以下表达式：'{2}'。此表达式会导致无限循环。</comment>
   </data>
   <data name="Metadata_AssociationInvalid_AssociationAttributeOnlyForListOrReference">
     <value>联合属性不能被'{1}.{2}'成员所使用.一个参照或列表被执行</value>
-    <comment>Community:关联属性不能用于成员 '{1}.{2}'。应为引用或列表。</comment>
+    <comment>Community:关联特性不能用于成员 '{1}.{2}'。应为引用或列表。</comment>
   </data>
   <data name="Metadata_AssociationInvalid_MoreThenOneAssociatedMemberFound">
     <value>联合'{0}'不明确类'{1}'中的'{2}'和'{3}'中的成员</value>
@@ -289,7 +289,7 @@
   </data>
   <data name="Metadata_AssociationInvalid_TwoAssociationListsInAssociation">
     <value>在'{1}.{2}'和'{3}.{4}'列表之间存在一个畸形的联合'{0}'.使用多对多属性或者XPCollection类型列表表示多对多关系</value>
-    <comment>Community:列表/集合 '{1}.{2}' 和 '{3}.{4}' 之间的关联 '{0}' 定义有误。对于多对多关系，请使用 ManyToManyAlias 属性或 XPCollection 类型的列表/集合。</comment>
+    <comment>Community:列表/集合 '{1}.{2}' 和 '{3}.{4}' 之间的关联 '{0}' 定义有误。对于多对多关系，请使用 ManyToManyAlias 特性或 XPCollection 类型的列表/集合。</comment>
   </data>
   <data name="Metadata_AssociationInvalid_UseAssociationNameAsIntermediateTableNameMismatch">
     <value>使用联合名称作为媒体表名称值应当使联合'{0}'的'{1}.{2}'和'{3}.{4}'两边相等</value>
@@ -302,18 +302,6 @@
   <data name="Metadata_AssociationInvalid_NotFound">
     <comment>Community:关联 '{0}' 定义有误。无法在类 '{3}' 中找到 '{1}.{2}' 的关联成员。</comment>4
 		<value>存在一个畸形的关联'{0}'. 无法找到类'{3}'中的关联成员'{1}.{2}'</value></data>
-  <data name="">
-    <value></value>
-  </data>
-  <data name="">
-    <value></value>
-  </data>
-  <data name="">
-    <value></value>
-  </data>
-  <data name="">
-    <value></value>
-  </data>
   <data name="Async_CanChangeProperties" xml:space="preserve">
     <value>是不可能更改 InstantFeedback 源属性，当它已经由网格使用。</value>
     <comment>Community:InstantFeedback 数据源已被网格使用时，无法更改其属性。</comment>
@@ -353,27 +341,6 @@
   <data name="Common_MethodOrOperationNotImplemented" xml:space="preserve">
     <value>未实现的方法或操作。</value>
     <comment>Community:尚未实现该方法或操作。</comment>
-  </data>
-  <data name="ConnectionProvider_TheAutoIncrementedKeyWithX0TypeIsNotSuppor" xml:space="preserve">
-    <value>与 '{0}' 类型不支持 '{1}' 自动递增键</value>
-  </data>
-  <data name="CriteriaAnalizer_ClassesAreNotAssignable" xml:space="preserve">
-    <value>类 '{0}' 和 '{1}' 不可相互转让。</value>
-  </data>
-  <data name="CriteriaAnalizer_EmptyJoinOperandId" xml:space="preserve">
-    <value>JoinOperandId 是空的。</value>
-  </data>
-  <data name="CriteriaAnalizer_NullJoinClassInfo" xml:space="preserve">
-    <value>JoinClassInfo 是 null。</value>
-  </data>
-  <data name="CriteriaAnalizer_NullTransitionMemberInfo" xml:space="preserve">
-    <value>过渡 MemberInfo 是 null。</value>
-  </data>
-  <data name="CriteriaAnalizer_PathNotFound" xml:space="preserve">
-    <value>无法找到路径 {0} → {1}.</value>
-  </data>
-  <data name="CriteriaAnalizer_TopLevelAggregateNotSupported" xml:space="preserve">
-    <value>顶级聚合不能用于条件。</value>
   </data>
   <data name="DataView_ReferenceMembersWithCompoundKeyAreNotSupported" xml:space="preserve">
     <value>不支持类与结构成员。</value>
@@ -422,9 +389,6 @@
   <data name="InMemory_CannotFindParentRelationForNode" xml:space="preserve">
     <value>找不到父节点"{0}"的关系。格式不正确的查询或内部 XPO 错误。</value>
     <comment>Community:无法找到节点 '{0}' 的父关系。查询格式错误或 XPO 内部错误。</comment>
-  </data>
-  <data name="InMemory_DataSetUncommited" xml:space="preserve">
-    <value>'数据' 参数包含一个数据集与未提交的更改。在创建 DataSetDataStore 类的一个新实例之前调用 DataSet.AcceptChanges 方法</value>
   </data>
   <data name="InMemory_IsReadOnly" xml:space="preserve">
     <value>不支持写入。</value>
@@ -666,9 +630,6 @@
     <value>PersistentAttribute，NonPersistentAttribute 和 PersistentAliasAttribute 是排斥的。他们中的只有一个可以应用于成员 ' {0}。{1}'.</value>
     <comment>Community:PersistentAttribute、NonPersistentAttribute 和 PersistentAliasAttribute 互斥。只能将其中一个应用于成员 '{0}.{1}'。</comment>
   </data>
-  <data name="Metadata_NonpesistentKey" xml:space="preserve">
-    <value>非持久性密钥 ' {0}。{1}' 发现。</value>
-  </data>
   <data name="Metadata_NotCollection" xml:space="preserve">
     <value>'{0}.{1}' 不是一个集合.</value>
     <comment>Community:'{0}.{1}' 不是集合。</comment>
@@ -687,7 +648,7 @@
   </data>
   <data name="Metadata_SuppressSuspiciousMemberInheritanceCheckError" xml:space="preserve">
     <value>成员 ' {0}。{1}' 和其属性 '{2}' 将被忽略。'{3}' 基类中已经声明具有相同名称的成员。为了制止此异常将 DevExpress.Xpo.Metadata.ReflectionClassInfo.SuppressSuspiciousMemberInheritanceCheck 设置为 True。</value>
-    <comment>Community:成员 '{0}.{1}' 及其属性 '{2}' 已被忽略。基类 '{3}' 中已声明同名成员。要抑制此异常，请将 DevExpress.Xpo.Metadata.ReflectionClassInfo.SuppressSuspiciousMemberInheritanceCheck 设置为 True。</comment>
+    <comment>Community:成员 '{0}.{1}' 及其特性 '{2}' 已被忽略。基类 '{3}' 中已声明同名成员。要抑制此异常，请将 DevExpress.Xpo.Metadata.ReflectionClassInfo.SuppressSuspiciousMemberInheritanceCheck 设置为 True。</comment>
   </data>
   <data name="Metadata_WrongObjectType" xml:space="preserve">
     <value>使用 ClassInfo {2} 创建对象 {0} 返回不正确的 ClassInfo {1}.</value>
@@ -696,9 +657,6 @@
   <data name="MsSql_RootIsNotInsertStatement" xml:space="preserve">
     <value>内部错误： 根不是 InsertStatement.</value>
     <comment>Community:内部错误：Root 不是 InsertStatement。</comment>
-  </data>
-  <data name="NestedSession_NotClonable" xml:space="preserve">
-    <value>对象层次结构不能克隆，因为成员 ' {0}。{1}' 在操作过程中改变了。</value>
   </data>
   <data name="Object_CorrectPIinUOW" xml:space="preserve">
     <value>持久性接口。改为使用单位的工作。</value>
@@ -760,9 +718,6 @@
     <value>提交操作禁止的验证规则。</value>
     <comment>Community:安全规则禁止执行提交操作。</comment>
   </data>
-  <data name="SerializableObjectLayer_OLDoesNotImplementptISerializableObjectLayerEx" xml:space="preserve">
-    <value>对象层未实现 ISerializableObjectLayerEx.</value>
-  </data>
   <data name="SerializableObjectLayer_OptimisticLockFieldInDLNotExists" xml:space="preserve">
     <value>ClassInfo '{0}' 已定义没有 OptimisticLockFieldInDataLayer.</value>
     <comment>Community:类信息 '{0}' 未定义 OptimisticLockFieldInDataLayer。</comment>
@@ -775,9 +730,6 @@
     <value>内部错误： NestedParentMap 和 ParentNestedMap 是 null。</value>
     <comment>Community:内部错误：NestedParentMap 和 ParentNestedMap 均为 null。</comment>
   </data>
-  <data name="ServerModeGridSource_GroupAndAddOrRemoveIsNotAllwed" xml:space="preserve">
-    <value>不允许同时组和添加/删除项目。</value>
-  </data>
   <data name="ServerModeGridSource_SummaryItemTypeNotSupported" xml:space="preserve">
     <value>内部错误: 指定的 SummaryItemType。不支持 {0}。</value>
     <comment>Community:内部错误：不支持指定的 SummaryItemType.{0}。</comment>
@@ -789,9 +741,6 @@
   <data name="Session_CrossThreadFailureDetected" xml:space="preserve">
     <value>检测到跨线程操作。'{0}' 不是线程安全的对象，请避免从不同的线程同时使用</value>
     <comment>Community:检测到跨线程操作。'{0}' 不是线程安全的对象，请避免从不同线程同时使用它</comment>
-  </data>
-  <data name="Session_DictConstractor" xml:space="preserve">
-    <value>时使用会话 （XPDictionary 字典） 的构造函数，您必须指定有效的 Session.ConnectionString 前调用 Session.Connect 方法。</value>
   </data>
   <data name="Session_EnteringTheX0StateFromTheX1StateIsProhibit" xml:space="preserve">
     <value>从状态 '{2}' 进入状态 '{0}' 状态 '{1}' '{3}' 由于禁止。</value>
@@ -825,9 +774,6 @@
     <value>指定的会话状态。不支持 {0}。</value>
     <comment>Community:不支持指定的 SessionState.{0}。</comment>
   </data>
-  <data name="View_AtLeastOneFetchProperptyShouldBeDefined" xml:space="preserve">
-    <value>应将至少一个属性定义为读取。</value>
-  </data>
   <data name="View_IsInLoading" xml:space="preserve">
     <value>虽然它异步加载数据，但不能重新加载视图。</value>
     <comment>Community:视图正在异步加载数据时，无法重新加载该视图。</comment>
@@ -842,7 +788,7 @@
   </data>
   <data name="Metadata_AssociationInvalid_NonPersistentClassInTheAssociation" xml:space="preserve">
     <value>关联属性无法用于成员 ' {0}。{1}' 因为类 '{2}' 不是持久性。</value>
-    <comment>Community:关联属性不能用于成员 '{0}.{1}'，因为类 '{2}' 不是持久化类。</comment>
+    <comment>Community:关联特性不能用于成员 '{0}.{1}'，因为类 '{2}' 不是持久化类。</comment>
   </data>
   <data name="Metadata_AssociationListExpected" xml:space="preserve">
     <value>关联列表或集合预计： ' {0}。{1}'.</value>
@@ -864,9 +810,6 @@
     <value>不支持 {0} 方法。</value>
     <comment>Approved</comment>
   </data>
-  <data name="LinqToXpo_TheDeclaringTypeAssemblyNamePropertyIsEmpt" xml:space="preserve">
-    <value>DeclaringTypeAssemblyName 属性为空。</value>
-  </data>
   <data name="LinqToXpo_TheDeclaringTypeNamePropertyIsEmpty" xml:space="preserve">
     <value>DeclaringTypeName 属性为空。</value>
     <comment>Approved</comment>
@@ -886,9 +829,6 @@
   <data name="DroneDataStore_CommitNotSupported" xml:space="preserve">
     <value>无法提交的更改，因为没有配置数据库连接 (目前使用的存根 (stub) 数据库提供程序)。请连接到数据存储区，它是描述在 https://help.devexpress.com/#CoreLibraries/CustomDocument2123</value>
     <comment>Community:无法提交更改，因为尚未配置数据库连接（当前使用的是占位数据库提供程序）。请按照 https://docs.devexpress.com/XPO/2123/connect-to-a-data-store 中的说明连接到数据存储</comment>
-  </data>
-  <data name="LinqToXpo_DoesnTSupportNestedJoinsWithLevel" xml:space="preserve">
-    <value>LinqToXpo 不支持两个以上的嵌套的联接。它不会影响到联接查询中的常见计数。</value>
   </data>
   <data name="LinqToXpo_ExpressionX0IsNotSupported" xml:space="preserve">
     <value>不支持表达式: {0}</value>
@@ -1075,7 +1015,7 @@
     <comment>AI</comment>
   </data>
   <data name="Metadata_NullableAttributeNotApplicable" xml:space="preserve">
-    <value>Nullable 属性不能应用于类 {1} 的成员 {0}，因为该成员不是持久化成员、是别名成员、是多对多别名成员或具有对象引用类型。</value>
+    <value>Nullable 特性不能应用于类 {1} 的成员 {0}，因为该成员不是持久化成员、是别名成员、是多对多别名成员或具有对象引用类型。</value>
     <comment>AI</comment>
   </data>
   <data name="NestedSession_NotCloneable" xml:space="preserve">

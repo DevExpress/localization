@@ -81,7 +81,7 @@
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ReportWizard_SelectDataSourceOption_AddDataSource" xml:space="preserve">
-    <value>Hinzufügen einer Datenquelle</value>
+    <value>Datenquelle hinzufügen</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.DocumentDialogSelectSourceSelection" xml:space="preserve">
@@ -241,7 +241,7 @@
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ReportWizard_EnterReportDescription_PromptTitle" xml:space="preserve">
-    <value>Eingabe Ihres Prompts</value>
+    <value>Geben Sie Ihren Prompt ein</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ReportDesignAnalyzer_SmartTagDisplayName" xml:space="preserve">
@@ -277,7 +277,7 @@
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ReportDesignAnalyzer_SelectedChangesCount" xml:space="preserve">
-    <value>{0} Änderungen ausgewählt</value>
+    <value>Ausgewählte Änderungen: {0}</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ReportDesignAnalyzer_PropertyUnavailable" xml:space="preserve">
@@ -344,10 +344,6 @@
   </data>
   <data name="AIIntegrationStringId.ReportErrorsAnalyzer_AnalyzingErrors" xml:space="preserve">
     <value>Probleme werden analysiert...</value>
-    <comment>AI</comment>
-  </data>
-  <data name="AIIntegrationStringId.ReportDesignAnalyzer_BadgeApplied" xml:space="preserve">
-    <value>Übernommen</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ReportDesignAnalyzer_ApplyFixesTransaction" xml:space="preserve">
@@ -490,10 +486,6 @@ Der Suchtext stammt aus der Benutzernachricht.</value>
     <value>'{0}' konnte nicht übernommen werden: {1}</value>
     <comment>AI</comment>
   </data>
-  <data name="AIIntegrationStringId.ReportDesignAnalyzer_FailedToApplyBatch" xml:space="preserve">
-    <value>Das genehmigte Paket konnte nicht übernommen werden: {0}</value>
-    <comment>AI</comment>
-  </data>
   <data name="AIIntegrationStringId.ReportDesignAnalyzer_FailedToPrepareChange" xml:space="preserve">
     <value>Eine Änderung an '{0}' konnte nicht vorbereitet werden: {1}</value>
     <comment>AI</comment>
@@ -511,11 +503,11 @@ Der Suchtext stammt aus der Benutzernachricht.</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.PromptToExpressionSystemPrompt" xml:space="preserve">
-    <value>Generieren Sie eine Ausdruckszeichenfolge auf Grundlage der Benutzeranweisung. Verwenden Sie die Syntax der DevExpress Criteria Language. Geben Sie nur die Ausdruckszeichenfolge aus; Textkommentare sind nicht zulässig. Beispiel: `Log([Length Cm]) + 2`. Die folgenden Funktionen sind verfügbar: {0}; Die folgenden Spalten sind verfügbar: {1}; Die folgenden Konstanten sind verfügbar: {2}; Die folgenden Parameter sind verfügbar: {3}; Der aktuelle Ausdruck ist `{4}`; Sie können entweder einen neuen Ausdruck erstellen oder den aktuellen ändern;</value>
+    <value>Generieren Sie anhand der Benutzeranfrage eine Ausdruckszeichenfolge. Verwenden Sie die Syntax der DevExpress Criteria Language. Geben Sie nur die Ausdruckszeichenfolge aus; Textkommentare sind nicht zulässig. Beispiel: `Log([Length Cm]) + 2`. Um eine Sammlungsspalte zu aggregieren, verwenden Sie `[Collection][Condition].Aggregate(Expression)`; die Bedingung kann leer sein, zum Beispiel: `[Items][].Sum([Amount]) &gt; 100` oder `[Items][[Status] = 'Shipped'].Count() &gt; 2`. `[Collection][Condition]` ohne Aggregatfunktion prüft, ob ein passendes Element vorhanden ist. Die folgenden Funktionen sind verfügbar: {0}; Die folgenden Spalten sind verfügbar: {1}; Die folgenden Konstanten sind verfügbar: {2}; Die folgenden Parameter sind verfügbar: {3}; Der aktuelle Ausdruck lautet `{4}`; Sie können entweder einen neuen Ausdruck erstellen oder den aktuellen ändern;</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.PromptToFilterSystemPrompt" xml:space="preserve">
-    <value>Generieren Sie eine Filterzeichenfolge auf Grundlage der Benutzeranweisung. Verwenden Sie die Syntax der DevExpress Criteria Language. Geben Sie nur die Filterzeichenfolge aus; Textkommentare sind nicht zulässig. Beispiel: `Log([Length Cm]) Between (10, 20) And [Hirsch Index] &gt;= 30`. Die folgenden Funktionen sind verfügbar: {0}; Die folgenden Spalten sind verfügbar: {1}; Die folgenden Konstanten sind verfügbar: {2}; Die folgenden Parameter sind verfügbar: {3}; Die aktuelle Filterzeichenfolge ist `{4}`; Sie können entweder einen neuen Ausdruck erstellen oder den aktuellen ändern;</value>
+    <value>Generieren Sie anhand der Benutzeranfrage eine Filterzeichenfolge. Verwenden Sie die Syntax der DevExpress Criteria Language. Geben Sie nur die Filterzeichenfolge aus; Textkommentare sind nicht zulässig. Beispiel: `Log([Length Cm]) Between (10, 20) And [Hirsch Index] &gt;= 30`. Um eine Sammlungsspalte zu aggregieren, verwenden Sie `[Collection][Condition].Aggregate(Expression)`; die Bedingung kann leer sein, zum Beispiel: `[Items][].Sum([Amount]) &gt; 100` oder `[Items][[Status] = 'Shipped'].Count() &gt; 2`. `[Collection][Condition]` ohne Aggregatfunktion prüft, ob ein passendes Element vorhanden ist. Die folgenden Funktionen sind verfügbar: {0}; Die folgenden Spalten sind verfügbar: {1}; Die folgenden Konstanten sind verfügbar: {2}; Die folgenden Parameter sind verfügbar: {3}; Die aktuelle Filterzeichenfolge lautet `{4}`; Sie können entweder einen neuen Ausdruck erstellen oder den aktuellen ändern;</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ToolsGetTargetsToolName" xml:space="preserve">
@@ -607,11 +599,11 @@ Der Suchtext stammt aus der Benutzernachricht.</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.AIInputHelpTextFilter" xml:space="preserve">
-    <value>Drücken Sie Ctrl+Enter, um eine Filterzeichenfolge zu generieren</value>
+    <value>Drücken Sie Strg+Eingabetaste, um eine Filterzeichenfolge zu generieren</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.AIInputHelpTextExpression" xml:space="preserve">
-    <value>Drücken Sie Ctrl+Enter, um einen Ausdruck zu generieren</value>
+    <value>Drücken Sie Strg+Eingabetaste, um einen Ausdruck zu generieren</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ReportTestData_ButtonToolTip" xml:space="preserve">
@@ -815,6 +807,266 @@ ROLLE des Benutzers: {1}</value>
   </data>
   <data name="AIIntegrationStringId.ReportWizard_AIGeneratedLabel" xml:space="preserve">
     <value>KI-generiert</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ChangeKindConvert" xml:space="preserve">
+    <value>Konvertiert</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertStructureLabel" xml:space="preserve">
+    <value>Struktur</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertLocationLabel" xml:space="preserve">
+    <value>Position</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertSizeLabel" xml:space="preserve">
+    <value>Grösse</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertCellMappingLabel" xml:space="preserve">
+    <value>Zellenzuordnung</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertOldStructureFormat" xml:space="preserve">
+    <value>{0} Steuerelemente</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertNewStructureFormat" xml:space="preserve">
+    <value>Zeilen: {0} × Spalten: {1}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertRowLabelFormat" xml:space="preserve">
+    <value>Zeile {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertColumnLabelFormat" xml:space="preserve">
+    <value>Sp. {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertCellConvertedTooltip" xml:space="preserve">
+    <value>Das Steuerelement wird durch diese Zelle ersetzt: Sein Text und sein Erscheinungsbild werden in die Zelle kopiert.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertCellMovedTooltip" xml:space="preserve">
+    <value>Das Steuerelement wird unverändert in diese Zelle verschoben.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_UnsupportedControlType" xml:space="preserve">
+    <value>Nicht unterstützter Steuerelementtyp '{0}'.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_ContainerNotFound" xml:space="preserve">
+    <value>Der Zielcontainer '{0}' wurde nicht gefunden.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_EmptyRemovedPath" xml:space="preserve">
+    <value>RemovedObjectPaths darf keine leeren Pfade enthalten.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_TooFewControls" xml:space="preserve">
+    <value>Zum Erstellen einer Tabelle sind mindestens zwei Steuerelemente erforderlich.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_ControlNameRequired" xml:space="preserve">
+    <value>ControlName ist erforderlich.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_ControlNameExists" xml:space="preserve">
+    <value>Ein Steuerelement namens '{0}' ist bereits vorhanden.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_CellNameExists" xml:space="preserve">
+    <value>Ein Steuerelement namens '{0}' ist bereits vorhanden, und die Tabelle benötigt diesen Namen für eine ihrer Zellen.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_SourceNotFound" xml:space="preserve">
+    <value>'{0}' wurde nicht gefunden oder ist kein direktes untergeordnetes Element von '{1}'.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_DuplicateRemovedPath" xml:space="preserve">
+    <value>'{0}' ist in RemovedObjectPaths mehr als einmal aufgeführt.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_NestedNotRemoved" xml:space="preserve">
+    <value>'{0}' wird als verschachteltes Steuerelement verwendet, ist aber nicht in RemovedObjectPaths aufgeführt.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_NestedPlacedTwice" xml:space="preserve">
+    <value>'{0}' wird in mehr als einer Zelle platziert.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_SourceControlInvalid" xml:space="preserve">
+    <value>Die Eigenschaften einer Zelle können nur von einem konvertierten Beschriftungsfeld kopiert werden, das von einer einzigen Zelle verwendet und nicht in eine Zelle verschoben wird: '{0}'.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_CellControlRequired" xml:space="preserve">
+    <value>Eine Zelle kann nur auf ein konvertiertes Steuerelement verweisen: entweder zum Verschieben (NestedControlObjectPath) oder zum Ersetzen (SourceControlObjectPath). Eine Zelle, die auf keines verweist, bleibt leer.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_RowsRequired" xml:space="preserve">
+    <value>Rows ist erforderlich und muss mindestens eine Zeile enthalten.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_RowNotDefined" xml:space="preserve">
+    <value>Jede Zeile muss definiert sein und mindestens eine Zelle enthalten.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_CellNotDefined" xml:space="preserve">
+    <value>Jede Zelle muss definiert sein.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_RowsNotUniform" xml:space="preserve">
+    <value>Die Summe der Zellenbreiten jeder Zeile muss der Breite der Tabelle entsprechen.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_CellCountMismatch" xml:space="preserve">
+    <value>Die Anzahl der Zellen, die auf ein konvertiertes Steuerelement verweisen, muss mit der Anzahl der Einträge in RemovedObjectPaths übereinstimmen.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_SizesInvalid" xml:space="preserve">
+    <value>Jede Zeile muss einen positiven Wert für HeightF und jede Zelle einen positiven Wert für WidthF haben, und die Summe der Zeilenhöhen muss der Höhe der Tabelle entsprechen.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_RowSpanInvalid" xml:space="preserve">
+    <value>Eine Zelle, die sich über mehrere Zeilen erstreckt (RowSpan grösser als 1), muss ein Beschriftungsfeld ersetzen (SourceControlObjectPath), in die Tabelle passen und in jeder Zeile, über die sie sich erstreckt, eine leere Zelle an derselben Position und mit derselben Breite haben.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_BoundsInvalid" xml:space="preserve">
+    <value>Properties muss numerische Werte für X, Y, WidthF und HeightF enthalten.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_StyleError_StyleNotFound" xml:space="preserve">
+    <value>Stil '{0}' wurde nicht gefunden.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_StyleError_StylesNotSupported" xml:space="preserve">
+    <value>'{0}' unterstützt keine Stile.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_StyleError_NotStylePriorityFlag" xml:space="preserve">
+    <value>'{0}' ist kein StylePriority-Flag.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_StyleError_NotAppearanceProperty" xml:space="preserve">
+    <value>'{0}' ist keine Darstellungseigenschaft von '{1}'.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_StyleError_NameReferenced" xml:space="preserve">
+    <value>Berichtssteuerelemente verweisen bereits auf einen Stil namens '{0}'.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_ValueNone" xml:space="preserve">
+    <value>(nicht vorhanden)</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_ValueInherited" xml:space="preserve">
+    <value>(geerbt)</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_WouldChangeAppearanceFormat" xml:space="preserve">
+    <value>Nicht angewendet: Dies würde das Aussehen des Berichts verändern ({0}).</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_NotAppliedRequirementFormat" xml:space="preserve">
+    <value>Nicht angewendet, weil "{0}", wovon diese Änderung abhängt, nicht angewendet wurde.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_NotAppliedBatchFailedFormat" xml:space="preserve">
+    <value>Nicht angewendet, weil eine andere Änderung im selben Schritt fehlgeschlagen ist: {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardApplyStyleFormat" xml:space="preserve">
+    <value>Stil anwenden: {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardMoveToContainerFormat" xml:space="preserve">
+    <value>Gemeinsame Formatierung nach {0} verschieben</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardRemoveOwnValuesFormat" xml:space="preserve">
+    <value>Lokale Festlegung von {0} entfernen</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardStyleControlsFormat" xml:space="preserve">
+    <value>{0} durch Stile festlegen lassen</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardControlsLabelFormat" xml:space="preserve">
+    <value>Steuerelemente ({0})</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardMoreFormat" xml:space="preserve">
+    <value>{0} und {1} weitere</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardRelyOnStyleFormat" xml:space="preserve">
+    <value>Auf Stil zurückgreifen: {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardApplyStyleDescriptionFormat" xml:space="preserve">
+    <value>Weist diesen Steuerelementen den Stil {0} zu: Die vom Stil bereitgestellten Einstellungen werden nun aus diesem übernommen. Das Aussehen des Berichts bleibt unverändert.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CleanupExplanationFormat" xml:space="preserve">
+    <value>Entfernt lokale Werte oder Stilprioritätseinstellungen dieser Steuerelemente, die sich nicht auf die Druckausgabe auswirken, sodass eine Bearbeitung des Stils {0} diese Steuerelemente verändert. Das Aussehen des Berichts bleibt unverändert.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_SmartTagDisplayName" xml:space="preserve">
+    <value>Mit KI optimieren</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CategoryConvertLabelsToTables" xml:space="preserve">
+    <value>Benachbarte Steuerelemente in Tabellen umwandeln</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_SelectCategories" xml:space="preserve">
+    <value>Optimierungen auswählen</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_AnalyzingReport" xml:space="preserve">
+    <value>Ihr Bericht wird analysiert...</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_OptimizationFailed" xml:space="preserve">
+    <value>Die Berichtsoptimierung ist fehlgeschlagen. Bitte versuchen Sie es erneut.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_ReviewWindowTitle" xml:space="preserve">
+    <value>Änderungen überprüfen</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CategoryFixDataAlignment" xml:space="preserve">
+    <value>Typbasierte Textausrichtung in Tabellenspalten verwenden</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CategoryCreateStyles" xml:space="preserve">
+    <value>Formatierung der Berichtssteuerelemente bereinigen</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_ResultTitle" xml:space="preserve">
+    <value>Optimierungsergebnis</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_NoSuggestionsFound" xml:space="preserve">
+    <value>Keine Optimierungsvorschläge</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_NoSuggestionsFoundDescription" xml:space="preserve">
+    <value>Die KI-gestützte Berichtsanalyse schlägt auf Grundlage der aktuellen Berichtskonfiguration und der von Ihnen ausgewählten Optimierungsbereiche keine Änderungen vor.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_AIGeneratedContent" xml:space="preserve">
+    <value>Enthält KI-generierte Inhalte</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_UnnamedControl" xml:space="preserve">
+    <value>(unbenanntes Steuerelement)</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_NotProposedRowsFormat" xml:space="preserve">
+    <value>{0} Betroffen: {1}.</value>
     <comment>AI</comment>
   </data>
 </root>

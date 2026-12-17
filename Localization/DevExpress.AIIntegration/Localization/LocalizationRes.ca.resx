@@ -41,7 +41,7 @@
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.CustomDialogCopyToClipboardTooltipCaption" xml:space="preserve">
-    <value>Copieu</value>
+    <value>Copia</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.DocumentDialogCopyButtonText" xml:space="preserve">
@@ -277,7 +277,7 @@
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ReportDesignAnalyzer_SelectedChangesCount" xml:space="preserve">
-    <value>{0} canvis seleccionats</value>
+    <value>Canvis seleccionats: {0}</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ReportDesignAnalyzer_PropertyUnavailable" xml:space="preserve">
@@ -344,10 +344,6 @@
   </data>
   <data name="AIIntegrationStringId.ReportErrorsAnalyzer_AnalyzingErrors" xml:space="preserve">
     <value>Anàlisi dels problemes...</value>
-    <comment>AI</comment>
-  </data>
-  <data name="AIIntegrationStringId.ReportDesignAnalyzer_BadgeApplied" xml:space="preserve">
-    <value>Aplicat</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ReportDesignAnalyzer_ApplyFixesTransaction" xml:space="preserve">
@@ -490,10 +486,6 @@ El text de cerca prové del missatge de l'usuari.</value>
     <value>No s'ha pogut aplicar '{0}': {1}</value>
     <comment>AI</comment>
   </data>
-  <data name="AIIntegrationStringId.ReportDesignAnalyzer_FailedToApplyBatch" xml:space="preserve">
-    <value>No s'ha pogut aplicar el lot aprovat: {0}</value>
-    <comment>AI</comment>
-  </data>
   <data name="AIIntegrationStringId.ReportDesignAnalyzer_FailedToPrepareChange" xml:space="preserve">
     <value>No s'ha pogut preparar un canvi a '{0}': {1}</value>
     <comment>AI</comment>
@@ -511,11 +503,11 @@ El text de cerca prové del missatge de l'usuari.</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.PromptToExpressionSystemPrompt" xml:space="preserve">
-    <value>Genereu una cadena d'expressió a partir de la petició de l'usuari. Utilitzeu la sintaxi del llenguatge de criteris de DevExpress. Escriviu només la cadena d'expressió; no es permeten comentaris de text. Exemple: `Log([Length Cm]) + 2`. Les funcions següents estan disponibles: {0}; Les columnes següents estan disponibles: {1}; Les constants següents estan disponibles: {2}; Els paràmetres següents estan disponibles: {3}; L'expressió actual és `{4}`; Podeu crear una expressió nova o modificar l'actual;</value>
+    <value>Genereu una cadena d'expressió a partir de la petició de l'usuari. Utilitzeu la sintaxi de DevExpress Criteria Language. Escriviu només la cadena d'expressió; no es permeten comentaris de text. Exemple: `Log([Length Cm]) + 2`. Per agregar una columna de col·lecció, utilitzeu `[Collection][Condition].Aggregate(Expression)`; la condició pot ser buida, per exemple: `[Items][].Sum([Amount]) &gt; 100` o `[Items][[Status] = 'Shipped'].Count() &gt; 2`. `[Collection][Condition]` sense una funció d'agregació comprova si existeix un element que compleix la condició. Les funcions següents estan disponibles: {0}; Les columnes següents estan disponibles: {1}; Les constants següents estan disponibles: {2}; Els paràmetres següents estan disponibles: {3}; L'expressió actual és `{4}`; Podeu crear una expressió nova o modificar l'actual;</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.PromptToFilterSystemPrompt" xml:space="preserve">
-    <value>Genereu una cadena de filtre a partir de la petició de l'usuari. Utilitzeu la sintaxi del llenguatge de criteris de DevExpress. Escriviu només la cadena de filtre; no es permeten comentaris de text. Exemple: `Log([Length Cm]) Between (10, 20) And [Hirsch Index] &gt;= 30`. Les funcions següents estan disponibles: {0}; Les columnes següents estan disponibles: {1}; Les constants següents estan disponibles: {2}; Els paràmetres següents estan disponibles: {3}; La cadena de filtre actual és `{4}`; Podeu crear una expressió nova o modificar l'actual;</value>
+    <value>Genereu una cadena de filtre a partir de la petició de l'usuari. Utilitzeu la sintaxi de DevExpress Criteria Language. Escriviu només la cadena de filtre; no es permeten comentaris de text. Exemple: `Log([Length Cm]) Between (10, 20) And [Hirsch Index] &gt;= 30`. Per agregar una columna de col·lecció, utilitzeu `[Collection][Condition].Aggregate(Expression)`; la condició pot ser buida, per exemple: `[Items][].Sum([Amount]) &gt; 100` o `[Items][[Status] = 'Shipped'].Count() &gt; 2`. `[Collection][Condition]` sense una funció d'agregació comprova si existeix un element que compleix la condició. Les funcions següents estan disponibles: {0}; Les columnes següents estan disponibles: {1}; Les constants següents estan disponibles: {2}; Els paràmetres següents estan disponibles: {3}; La cadena de filtre actual és `{4}`; Podeu crear una expressió nova o modificar l'actual;</value>
     <comment>AI</comment>
   </data>
   <data name="AIIntegrationStringId.ToolsGetTargetsToolName" xml:space="preserve">
@@ -815,6 +807,266 @@ ROL de l'usuari: {1}</value>
   </data>
   <data name="AIIntegrationStringId.ReportWizard_AIGeneratedLabel" xml:space="preserve">
     <value>Generat per IA</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ChangeKindConvert" xml:space="preserve">
+    <value>Conversió</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertStructureLabel" xml:space="preserve">
+    <value>Estructura</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertLocationLabel" xml:space="preserve">
+    <value>Posició</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertSizeLabel" xml:space="preserve">
+    <value>Mida</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertCellMappingLabel" xml:space="preserve">
+    <value>Correspondència de cel·les</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertOldStructureFormat" xml:space="preserve">
+    <value>{0} controls</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertNewStructureFormat" xml:space="preserve">
+    <value>Files: {0} × Columnes: {1}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertRowLabelFormat" xml:space="preserve">
+    <value>Fila {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertColumnLabelFormat" xml:space="preserve">
+    <value>Col. {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertCellConvertedTooltip" xml:space="preserve">
+    <value>El control se substitueix per aquesta cel·la: el text i l'aparença del control es copien a la cel·la.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertCellMovedTooltip" xml:space="preserve">
+    <value>El control es mou a l'interior d'aquesta cel·la sense canvis.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_UnsupportedControlType" xml:space="preserve">
+    <value>Tipus de control '{0}' no admès.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_ContainerNotFound" xml:space="preserve">
+    <value>No s'ha trobat el contenidor de destinació '{0}'.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_EmptyRemovedPath" xml:space="preserve">
+    <value>RemovedObjectPaths no ha de contenir camins buits.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_TooFewControls" xml:space="preserve">
+    <value>Calen com a mínim dos controls per crear una taula.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_ControlNameRequired" xml:space="preserve">
+    <value>ControlName és obligatori.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_ControlNameExists" xml:space="preserve">
+    <value>Ja existeix un control anomenat '{0}'.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_CellNameExists" xml:space="preserve">
+    <value>Ja existeix un control anomenat '{0}', i la taula necessita aquest nom per a una de les seves cel·les.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_SourceNotFound" xml:space="preserve">
+    <value>No s'ha trobat '{0}' o no és un fill directe de '{1}'.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_DuplicateRemovedPath" xml:space="preserve">
+    <value>'{0}' figura a RemovedObjectPaths més d'una vegada.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_NestedNotRemoved" xml:space="preserve">
+    <value>'{0}' s'utilitza com a control imbricat, però no figura a RemovedObjectPaths.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_NestedPlacedTwice" xml:space="preserve">
+    <value>'{0}' es col·loca en més d'una cel·la.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_SourceControlInvalid" xml:space="preserve">
+    <value>Les propietats d'una cel·la només es poden copiar d'una etiqueta convertida que s'utilitzi en una única cel·la i que no es mogui a l'interior d'una cel·la: '{0}'.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_CellControlRequired" xml:space="preserve">
+    <value>Una cel·la només pot fer referència a un control convertit: o bé per moure'l (NestedControlObjectPath) o bé per substituir-lo (SourceControlObjectPath). Una cel·la que no fa referència a cap dels dos queda buida.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_RowsRequired" xml:space="preserve">
+    <value>Rows és obligatori i ha de contenir com a mínim una fila.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_RowNotDefined" xml:space="preserve">
+    <value>Cada fila ha d'estar definida i contenir com a mínim una cel·la.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_CellNotDefined" xml:space="preserve">
+    <value>Cada cel·la ha d'estar definida.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_RowsNotUniform" xml:space="preserve">
+    <value>La suma de les amplades de les cel·les de cada fila ha de ser igual a l'amplada de la taula.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_CellCountMismatch" xml:space="preserve">
+    <value>El nombre de cel·les que fan referència a un control convertit ha de coincidir amb el de RemovedObjectPaths.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_SizesInvalid" xml:space="preserve">
+    <value>Cada fila ha de tenir un valor de HeightF positiu i cada cel·la un valor de WidthF positiu, i la suma de les alçades de les files ha de ser igual a l'alçada de la taula.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_RowSpanInvalid" xml:space="preserve">
+    <value>Una cel·la que abasta diverses files (RowSpan superior a 1) ha de substituir una etiqueta (SourceControlObjectPath), cabre dins de la taula i tenir una cel·la buida amb la mateixa posició i amplada en cada fila que abasta.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignAnalyzer_ConvertError_BoundsInvalid" xml:space="preserve">
+    <value>Properties ha de contenir valors numèrics de X, Y, WidthF i HeightF.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_StyleError_StyleNotFound" xml:space="preserve">
+    <value>No s'ha trobat l'estil '{0}'.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_StyleError_StylesNotSupported" xml:space="preserve">
+    <value>'{0}' no admet estils.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_StyleError_NotStylePriorityFlag" xml:space="preserve">
+    <value>'{0}' no és un indicador de StylePriority.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_StyleError_NotAppearanceProperty" xml:space="preserve">
+    <value>'{0}' no és una propietat d'aspecte de '{1}'.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_StyleError_NameReferenced" xml:space="preserve">
+    <value>Els controls de l'informe ja fan referència a un estil anomenat '{0}'.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_ValueNone" xml:space="preserve">
+    <value>(cap)</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_ValueInherited" xml:space="preserve">
+    <value>(heretat)</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_WouldChangeAppearanceFormat" xml:space="preserve">
+    <value>No s'ha aplicat: canviaria l'aspecte de l'informe ({0}).</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_NotAppliedRequirementFormat" xml:space="preserve">
+    <value>No s'ha aplicat perquè "{0}", del qual depèn, no s'ha aplicat.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_NotAppliedBatchFailedFormat" xml:space="preserve">
+    <value>No s'ha aplicat perquè un altre canvi del mateix pas ha fallat: {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardApplyStyleFormat" xml:space="preserve">
+    <value>Apliqueu l'estil: {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardMoveToContainerFormat" xml:space="preserve">
+    <value>Moveu el format compartit a {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardRemoveOwnValuesFormat" xml:space="preserve">
+    <value>Elimineu els valors propis de {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardStyleControlsFormat" xml:space="preserve">
+    <value>Deixeu que els estils estableixin {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardControlsLabelFormat" xml:space="preserve">
+    <value>Controls ({0})</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardMoreFormat" xml:space="preserve">
+    <value>{0} i {1} més</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardRelyOnStyleFormat" xml:space="preserve">
+    <value>Baseu-vos en l'estil: {0}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CardApplyStyleDescriptionFormat" xml:space="preserve">
+    <value>Assigna l'estil {0} a aquests controls: allò que proporciona l'estil ara s'obté d'aquest. L'informe té el mateix aspecte.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CleanupExplanationFormat" xml:space="preserve">
+    <value>Elimina els valors propis o els paràmetres de prioritat d'estil d'aquests controls que no tenen cap efecte en la impressió, de manera que editar l'estil {0} els modifica. L'informe té el mateix aspecte.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_SmartTagDisplayName" xml:space="preserve">
+    <value>Optimitzeu amb IA</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CategoryConvertLabelsToTables" xml:space="preserve">
+    <value>Convertiu els controls adjacents en taules</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_SelectCategories" xml:space="preserve">
+    <value>Trieu les optimitzacions</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_AnalyzingReport" xml:space="preserve">
+    <value>S'està analitzant el vostre informe...</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_OptimizationFailed" xml:space="preserve">
+    <value>L'optimització de l'informe ha fallat. Torneu-ho a provar, si us plau.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_ReviewWindowTitle" xml:space="preserve">
+    <value>Reviseu els canvis</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CategoryFixDataAlignment" xml:space="preserve">
+    <value>Utilitzeu l'alineació del text segons el tipus a les columnes de la taula</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_CategoryCreateStyles" xml:space="preserve">
+    <value>Depureu el format dels controls de l'informe</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_ResultTitle" xml:space="preserve">
+    <value>Resultat de l'optimització</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_NoSuggestionsFound" xml:space="preserve">
+    <value>Sense suggeriments d'optimització</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_NoSuggestionsFoundDescription" xml:space="preserve">
+    <value>L'anàlisi de l'informe amb IA no suggereix cap canvi segons la configuració actual de l'informe i les àrees d'optimització que heu seleccionat.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_AIGeneratedContent" xml:space="preserve">
+    <value>Conté contingut generat per IA</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_UnnamedControl" xml:space="preserve">
+    <value>(control sense nom)</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AIIntegrationStringId.ReportDesignOptimizer_NotProposedRowsFormat" xml:space="preserve">
+    <value>{0} Afectats: {1}.</value>
     <comment>AI</comment>
   </data>
 </root>

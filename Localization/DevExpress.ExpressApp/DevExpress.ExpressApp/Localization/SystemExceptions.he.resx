@@ -165,7 +165,7 @@
     <comment>AI</comment>
   </data>
   <data name="TemplateTypeInfoMissed" xml:space="preserve">
-    <value>לא ניתן למצוא TypeInfo עבור הטיפוס '{0}'. עליך למקם את התבנית שלך במודול XAF, או לרשום אותה ידנית באמצעות השיטה XafTypesInfo.Instance.FindTypeInfo(typeof({0})).</value>
+    <value>לא ניתן למצוא TypeInfo עבור הטיפוס '{0}'. עליך למקם את התבנית שלך במודול XAF, או לרשום אותה ידנית באמצעות פעולת השירות XafTypesInfo.Instance.FindTypeInfo(typeof({0})).</value>
     <comment>AI</comment>
   </data>
   <data name="CannotGenerateContent" xml:space="preserve">
@@ -177,15 +177,15 @@
     <comment>AI</comment>
   </data>
   <data name="CannotProcessTheRequestedUrl" xml:space="preserve">
-    <value>לא ניתן לעבד את מאתר המשאבים האחיד המבוקש</value>
+    <value>לא ניתן לעבד את כתובת ה-URL המבוקשת</value>
     <comment>AI</comment>
   </data>
   <data name="CannotProcessTheRequestedUrlActionItemWasNotFound" xml:space="preserve">
-    <value>לא ניתן לעבד את מאתר המשאבים האחיד המבוקש, פריט הפעולה '{0}' לא נמצא</value>
+    <value>לא ניתן לעבד את כתובת ה-URL המבוקשת, פריט הפעולה '{0}' לא נמצא</value>
     <comment>AI</comment>
   </data>
   <data name="CannotReadDictionaryFromResource" xml:space="preserve">
-    <value>לא ניתן לקרוא מילון מהמשאב '{1}' של ההרכבה '{0}'</value>
+    <value>לא ניתן לקרוא מילון מהמשאב '{0}' של ההרכבה '{1}'</value>
     <comment>AI</comment>
   </data>
   <data name="ApplicationUpdaterDatabaseVersionIsNewer" xml:space="preserve">
@@ -213,7 +213,7 @@
     <comment>AI</comment>
   </data>
   <data name="RequiresCurrentObjectException" xml:space="preserve">
-    <value>לא ניתן לעדכן את CriteriaWrapper משום שהקריטריון משתמש בפרמטרים דינמיים, אך האובייקט הנוכחי לא צוין. כדי לעדכן את CriteriaWrapper, קרא לשיטה UpdateParametersValues(Object currentObject) והעבר את האובייקט הנוכחי כפרמטר.</value>
+    <value>לא ניתן לעדכן את CriteriaWrapper משום שהקריטריון משתמש בפרמטרים דינמיים, אך האובייקט הנוכחי לא צוין. כדי לעדכן את CriteriaWrapper, קרא לפעולת השירות UpdateParametersValues(Object currentObject) והעבר את האובייקט הנוכחי כפרמטר.</value>
     <comment>AI</comment>
   </data>
   <data name="CannotAddDuplicateProperty" xml:space="preserve">
@@ -353,11 +353,7 @@
     <comment>AI</comment>
   </data>
   <data name="MethodShouldBeUsed" xml:space="preserve">
-    <value>יש להשתמש בשיטה '{0}'</value>
-    <comment>AI</comment>
-  </data>
-  <data name="NodeContainsDuplicatedChildNodes" xml:space="preserve">
-    <value>הצומת '{0}' מכיל שני צומתי צאצא עם הערך '{1}' במאפיין המפתח. \r\n  צומת1: '{2}'\r\n  צומת2: '{3}'</value>
+    <value>יש להשתמש בפעולת השירות '{0}'</value>
     <comment>AI</comment>
   </data>
   <data name="NodeWasNotFound" xml:space="preserve">
@@ -365,7 +361,7 @@
     <comment>AI</comment>
   </data>
   <data name="InvalidValueOfEnumProperty" xml:space="preserve">
-    <value>למאפיין {1} של האובייקט {0} יש ערך שגוי: {2}. אתחל את המאפיין בערך תקין של טיפוס המנייה {3} בשיטה AfterConstruction של המחלקה העסקית {4}.</value>
+    <value>למאפיין {1} של האובייקט {0} יש ערך שגוי: {2}. אתחל את המאפיין בערך תקין של טיפוס המנייה {3} בפעולת השירות AfterConstruction של המחלקה העסקית {4}.</value>
     <comment>AI</comment>
   </data>
   <data name="NotRegisteredReadOnlyParameterException" xml:space="preserve">
@@ -381,7 +377,7 @@
     <comment>AI</comment>
   </data>
   <data name="TypeIsNotAEnum" xml:space="preserve">
-    <value>הסוג '{0}' אינו סוג נתונים מפורט</value>
+    <value>הסוג '{0}' אינו טיפוס מנייה</value>
     <comment>AI</comment>
   </data>
   <data name="ValueCannotBeStoredIntoTheProperty" xml:space="preserve">
@@ -409,7 +405,7 @@
     <comment>AI</comment>
   </data>
   <data name="TheCreateApplicationModulesManagerReturnsNull" xml:space="preserve">
-    <value>השיטה CreateApplicationModulesManager מחזירה הפניה חסרת אובייקט</value>
+    <value>פעולת השירות CreateApplicationModulesManager מחזירה null</value>
     <comment>AI</comment>
   </data>
   <data name="ParameterConflictsWithPropertyException" xml:space="preserve">
@@ -433,7 +429,7 @@
     <comment>AI</comment>
   </data>
   <data name="PassedObjectBelongsToAnotherObjectSpace" xml:space="preserve">
-    <value>האובייקט שהועבר שייך ל-ObjectSpace אחר. שגיאה זו עשויה להתרחש כאשר אתה מבצע פעולות על האובייקטים שלך באמצעות ObjectSpace שאובייקטים אלה אינם שייכים אליו. לדוגמה, שגיאה זו עשויה להופיע בעת שימוש בשיטה XafApplication.CreateDetailView, אם העברת אובייקט שהתקבל מ-ObjectSpace שונה מזה המשמש כפרמטר בשיטה זו. כדי לתקן שגיאה זו, עליך לוודא שכל האובייקטים שאתה מבצע עליהם פעולות שייכים ל-ObjectSpace אחד.\r\nברוב המקרים, כדי להימנע משגיאה זו, די לקרוא לשיטות ObjectSpace.GetObject/GetObjectByKey כדי לקבל את האובייקט שהועבר ב-ObjectSpace היעד.\r\nאם פעולה זו אינה עוזרת, פנה לצוות התמיכה שלנו בכתובת https://supportcenter.devexpress.com/</value>
+    <value>האובייקט שהועבר שייך ל-ObjectSpace אחר. שגיאה זו עשויה להתרחש כאשר אתה מבצע פעולות על האובייקטים שלך באמצעות ObjectSpace שאובייקטים אלה אינם שייכים אליו. לדוגמה, שגיאה זו עשויה להופיע בעת שימוש בפעולת השירות XafApplication.CreateDetailView, אם העברת אובייקט שהתקבל מ-ObjectSpace שונה מזה המשמש כפרמטר בפעולת שירות זו. כדי לתקן שגיאה זו, עליך לוודא שכל האובייקטים שאתה מבצע עליהם פעולות שייכים ל-ObjectSpace אחד.\r\nברוב המקרים, כדי להימנע משגיאה זו, די לקרוא לפעולות השירות ObjectSpace.GetObject/GetObjectByKey כדי לקבל את האובייקט שהועבר ב-ObjectSpace היעד.\r\nאם פעולה זו אינה עוזרת, פנה לצוות התמיכה שלנו בכתובת https://supportcenter.devexpress.com/</value>
     <comment>AI</comment>
   </data>
   <data name="AlreadyUsedObjectSpace" xml:space="preserve">
@@ -469,7 +465,7 @@
     <comment>AI</comment>
   </data>
   <data name="XPDictionaryIsNull" xml:space="preserve">
-    <value>ההפניה XPDictionary חסרת אובייקט</value>
+    <value>XPDictionary הוא null</value>
     <comment>AI</comment>
   </data>
   <data name="ThereIsAlreadyRegisteredCreatorForFormat" xml:space="preserve">
@@ -489,7 +485,7 @@
     <comment>AI</comment>
   </data>
   <data name="UnableToCast" xml:space="preserve">
-    <value>לא ניתן לבצע כפייה של אובייקט מסוג '{0}' לסוג '{1}'</value>
+    <value>לא ניתן להמיר אובייקט מסוג '{0}' לסוג '{1}'</value>
     <comment>AI</comment>
   </data>
   <data name="UnableToChangeChildrenOfNodeDueItIsLocked" xml:space="preserve">
@@ -513,7 +509,7 @@
     <comment>AI</comment>
   </data>
   <data name="UnableToCreateObjectSpace" xml:space="preserve">
-    <value>לא ניתן ליצור ObjectSpace. ההפניה dataLayer חסרת אובייקט או connectionString ריקה</value>
+    <value>לא ניתן ליצור ObjectSpace. dataLayer הוא null או ש-connectionString ריקה</value>
     <comment>AI</comment>
   </data>
   <data name="UnableToCreateUpdatingReadonlySessionAutoCreateOption" xml:space="preserve">
@@ -521,7 +517,7 @@
     <comment>AI</comment>
   </data>
   <data name="UnableToCreateUpdateSessionDataLayerIsNull" xml:space="preserve">
-    <value>לא ניתן ליצור UpdatingSession. ההפניה dataLayer חסרת אובייקט או connectionString ריקה</value>
+    <value>לא ניתן ליצור UpdatingSession. dataLayer הוא null או ש-connectionString ריקה</value>
     <comment>AI</comment>
   </data>
   <data name="UnableToCreateUpdateSessionAutoCreateOption" xml:space="preserve">
@@ -576,12 +572,36 @@
     <value>הפורמט של תבנית הודעת האימות אינו תקין: '{0}'</value>
     <comment>AI</comment>
   </data>
-  <data name="CannotAccessCollectionCollectionSourceIsBeingIntialized" xml:space="preserve">
-    <value>לא ניתן לגשת למאפיין Collection משום שמקור האוסף נמצא כעת בתהליך אתחול. שגיאה זו עשויה להתרחש, לדוגמה, כשמנסים לגשת למאפיין Collection במתודה OnActivated של ViewController. כדי למנוע שגיאה זו, יש לגשת למאפיין Collection במועד מאוחר יותר, לאחר שמקור האוסף כבר אותחל. הדרך הטובה ביותר לעשות זאת היא לטפל באירוע CollectionChanged. למידע מפורט יותר על המחלקות והמתודות האלה, עיין בתיעוד המוצר. אם הדבר אינו עוזר, פנה לצוות התמיכה שלנו בכתובת https://supportcenter.devexpress.com/</value>
-    <comment>AI</comment>
-  </data>
   <data name="YouCannotChangeCurrentAspect" xml:space="preserve">
     <value>לא ניתן לשנות את ההיבט הנוכחי. הוא תלוי בהגדרות האזור של הליך המשנה הנוכחי</value>
+    <comment>AI</comment>
+  </data>
+  <data name="CannotFindTheMemberWithinTheClass" xml:space="preserve">
+    <value>לא ניתן לאתר את האיבר '{0}' במחלקה '{1}'</value>
+    <comment>AI</comment>
+  </data>
+  <data name="SharedPartIncorrectRegistration" xml:space="preserve">
+    <value>הממשק '{0}' רשום כחלק משותף. חייב להיות לו לפחות ממשק יורש אחד הרשום כישות.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="TenantNotFound" xml:space="preserve">
+    <value>הדייר '{0}' אינו קיים.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="ValidationCannotFindTheAssociatedMemberInTargetClassForCollectionProperty" xml:space="preserve">
+    <value>למאפיין האוסף {0} של המחלקה {1} אין איבר משויך במחלקת אובייקט היעד {2}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="InfiniteRecursionDetectedInGenerateColumns" xml:space="preserve">
+    <value>זוהתה רקורסיה אינסופית בעת יצירת עמודות עבור תצוגת הרשימה של המחלקה '{0}'. מספר הקינונים חורג מהמגבלה של {1} (המוגדרת באמצעות המאפיין MaxRecursionDepth). בדוק את מבנה מודל הנתונים.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="InvalidStreamDataException" xml:space="preserve">
+    <value>שגיאה בטעינת המטמון. פנה למנהל המערכת לקבלת פרטים נוספים.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="CustomPersistentPropertiesAreNotSupported" xml:space="preserve">
+    <value>מאפיינים מתמידים מותאמים אישית (המוגדרים במודל היישום או ישירות במערכת TypesInfo) אינם נתמכים עבור הטיפוס '{0}'.</value>
     <comment>AI</comment>
   </data>
 </root>

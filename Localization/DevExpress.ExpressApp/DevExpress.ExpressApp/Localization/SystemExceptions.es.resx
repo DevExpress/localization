@@ -325,10 +325,6 @@
     <value>Los nombres y las colecciones de los valores debe tener la misma longitud</value>
     <comment>Community:Las colecciones de nombres y valores deben tener la misma longitud</comment>
   </data>
-  <data name="NodeContainsDuplicatedChildNodes" xml:space="preserve">
-    <value>La '{0}' nodo contiene dos nodos secundarios con el '{1}' valor en el atributo clave. \r\n El nodo 1: '{2}'\r\n El nodo 2: '{3}'</value>
-    <comment>Community:El nodo '{0}' contiene dos nodos secundarios con el valor '{1}' en el atributo de clave. \r\n  Nodo1: '{2}'\r\n  Nodo2: '{3}'</comment>
-  </data>
   <data name="NodeWasNotFound" xml:space="preserve">
     <value>La '{0}' nodo no se encontró</value>
     <comment>Community:No se ha encontrado el nodo '{0}'</comment>
@@ -581,10 +577,6 @@
     <value>La {0} objeto {1} la propiedad tiene un valor incorrecto de {2}. Inicializar la propiedad con una correcta {3} enumeración de valor en el {4} clase de negocios "método AfterConstruction.</value>
     <comment>Community:La propiedad {1} del objeto {0} tiene un valor incorrecto de {2}. Inicialice la propiedad con un valor correcto de la enumeración {3} en el método AfterConstruction de la clase de negocio {4}.</comment>
   </data>
-  <data name="CannotAccessCollectionCollectionSourceIsBeingIntialized" xml:space="preserve">
-    <value>Usted no puede acceder a la propiedad de colección ya que el origen de la colección se inicializa ahora. Este error puede ocurrir, por ejemplo, cuando intenta tener acceso a la propiedad de colección en el método OnActivated de un ViewController. Para evitar este error es necesario para acceder a la propiedad de colección en un momento posterior, cuando el origen de la colección ya se ha inicializado. La mejor manera de hacer esto es para controlar el evento CollectionChanged. Por favor, consulte la documentación del producto para obtener información más detallada sobre estas clases y métodos. Si esto no ayuda, por favor contacte con nuestro equipo de apoyo en https://supportcenter.devexpress.com/</value>
-    <comment>Community:No puede acceder a la propiedad Collection porque el origen de la colección se está inicializando en este momento. Este error puede producirse, por ejemplo, al intentar acceder a la propiedad Collection en el método OnActivated de un ViewController. Para evitar este error, es necesario acceder a la propiedad Collection más adelante, cuando el origen de la colección ya se haya inicializado. La mejor forma de hacerlo es controlar el evento CollectionChanged. Consulte la documentación del producto para obtener información más detallada sobre estas clases y métodos. Si esto no resuelve el problema, póngase en contacto con nuestro equipo de soporte en https://supportcenter.devexpress.com/</comment>
-  </data>
   <data name="ValidationCannotFindThePropertyWithinTheClass" xml:space="preserve">
     <value>No se puede validar la regla '{0}' usando la propiedad '{1}' porque la propiedad no existe en la class destino '{2}'</value>
     <comment>Community:No se puede comprobar la regla de validación '{0}' que utiliza la propiedad '{1}' porque esta propiedad no existe en la clase de destino '{2}'</comment>
@@ -605,6 +597,34 @@ Para una aplicación ASP.NET, estas carpetas deben contener el ensamblado que co
   </data>
   <data name="DuplicatedVisibleInDashboardsClassCaption" xml:space="preserve">
     <value>El tipo '{0}' y el tipo '{1}' tienen el mismo título, '{2}', por lo que no pueden utilizarse en el módulo de paneles. Todos los tipos que tengan el atributo VisibleInDashboards deben tener títulos únicos.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="CannotFindTheMemberWithinTheClass" xml:space="preserve">
+    <value>No se puede encontrar el miembro '{0}' en la clase '{1}'</value>
+    <comment>AI</comment>
+  </data>
+  <data name="SharedPartIncorrectRegistration" xml:space="preserve">
+    <value>La interfaz '{0}' está registrada como parte compartida. Debe tener al menos una interfaz heredada registrada como entidad.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="TenantNotFound" xml:space="preserve">
+    <value>El tenant '{0}' no existe.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="ValidationCannotFindTheAssociatedMemberInTargetClassForCollectionProperty" xml:space="preserve">
+    <value>La propiedad de colección {0} de la clase {1} no tiene un miembro asociado en la clase {2} del objeto de destino</value>
+    <comment>AI</comment>
+  </data>
+  <data name="InfiniteRecursionDetectedInGenerateColumns" xml:space="preserve">
+    <value>Se ha detectado una recursión infinita al generar columnas para la vista de lista de la clase '{0}'. El número de niveles de anidamiento supera el límite de {1} (especificado mediante la propiedad MaxRecursionDepth). Compruebe la estructura del modelo de datos.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="InvalidStreamDataException" xml:space="preserve">
+    <value>Error al cargar la caché. Póngase en contacto con su administrador para obtener más detalles.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="CustomPersistentPropertiesAreNotSupported" xml:space="preserve">
+    <value>No se admiten propiedades persistentes personalizadas (definidas directamente en el Modelo de aplicación o en el sistema TypesInfo) para el tipo '{0}'.</value>
     <comment>AI</comment>
   </data>
 </root>

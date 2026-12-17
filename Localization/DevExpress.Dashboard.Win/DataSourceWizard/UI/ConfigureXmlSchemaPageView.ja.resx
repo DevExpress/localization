@@ -62,5 +62,12 @@
     <value>データ ソース スキーマのみが指定されたオブジェクトから取得され、ダッシュボードがパブリッシュされるまで実際のデータを読み込みません。
 実際のデータを手動で取得するには、データ ソース オブジェクトのインスタンスをコードで作成して DashboardObjectDataSource.DataSource プロパティに割り当てるか、Dashboard.DataLoading イベントを処理してデータをランタイムで提供してください。
 </value>
+    <comment>Community:指定したオブジェクトからはデータ ソースのスキーマのみが取得され、公開されるまで実際のデータはダッシュボードに渡されません。
+
+実際のデータを手動で取得するには、コード内でデータ ソース オブジェクトのインスタンスを作成し、DashboardObjectDataSource.DataSource プロパティに割り当てるか、Dashboard.DataLoading イベントを処理して実行時にデータを提供してください。</comment>
+  </data>
+  <data name="noteLabel.Text" xml:space="preserve">
+    <value>DataSchema を提供した後、データ ソース コレクション エディターで DashboardObjectDataSource.DataMember の値を指定する必要があります。そうしないと、フィールド ブラウザーはデータ フィールドを認識しません。</value>
+    <comment>AI</comment>
   </data>
 </root>

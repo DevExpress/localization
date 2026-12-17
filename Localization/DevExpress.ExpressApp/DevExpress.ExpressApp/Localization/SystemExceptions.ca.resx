@@ -130,7 +130,7 @@
     <comment>AI</comment>
   </data>
   <data name="AttributeShouldStartWithSymbol" xml:space="preserve">
-    <value>L'atribut '{0}' ha de començar amb el símbol '@': '{1}'</value>
+    <value>L'atribut '{0}' ha de començar pel símbol '@': '{1}'</value>
     <comment>AI</comment>
   </data>
   <data name="AttributeModifyingFailed" xml:space="preserve">
@@ -138,7 +138,7 @@
     <comment>AI</comment>
   </data>
   <data name="ValidationCannotFindThePropertyWithinTheClass" xml:space="preserve">
-    <value>No es pot comprovar la regla de validació '{0}', que utilitza la propietat '{1}', perquè aquesta propietat no existeix a la classe de destinació '{2}'</value>
+    <value>No es pot comprovar la regla de validació '{0}', que utilitza la propietat '{1}', perquè aquesta propietat no existeix a la classe objectiu '{2}'</value>
     <comment>AI</comment>
   </data>
   <data name="CannotCreateAppropriateDetailItem" xml:space="preserve">
@@ -241,11 +241,11 @@ En el cas d'una aplicació ASP.NET, aquestes carpetes han de contenir l'assembla
     <comment>AI</comment>
   </data>
   <data name="GridColumnExists" xml:space="preserve">
-    <value>La columna '{0}' ja existeix a la graella</value>
+    <value>La columna '{0}' ja existeix a la quadrícula</value>
     <comment>AI</comment>
   </data>
   <data name="GridColumnDoesNotExist" xml:space="preserve">
-    <value>La columna '{0}' no existeix a la graella</value>
+    <value>La columna '{0}' no existeix a la quadrícula</value>
     <comment>AI</comment>
   </data>
   <data name="ConfigFileDoesNotExists" xml:space="preserve">
@@ -285,7 +285,7 @@ En el cas d'una aplicació ASP.NET, aquestes carpetes han de contenir l'assembla
     <comment>AI</comment>
   </data>
   <data name="InvalidParametrizedActionValueType" xml:space="preserve">
-    <value>S'ha assignat un tipus de valor no vàlid a l'acció parametritzada '{0}'. Establiu-hi el tipus enter, cadena o data/hora.</value>
+    <value>S'ha assignat un tipus de valor no vàlid a l'acció parametritzada '{0}'. Establiu-hi el tipus Int, String o DateTime.</value>
     <comment>AI</comment>
   </data>
   <data name="ItsImpossibleToFindPathForNode" xml:space="preserve">
@@ -345,7 +345,7 @@ En el cas d'una aplicació ASP.NET, aquestes carpetes han de contenir l'assembla
     <comment>AI</comment>
   </data>
   <data name="TheAssemblyDoesntReferAssembly" xml:space="preserve">
-    <value>L'assemblatge '{0}' no fa referència a l'assemblatge {1} ({2})</value>
+    <value>L'assemblat '{0}' no fa referència a l'assemblat {1} ({2})</value>
     <comment>AI</comment>
   </data>
   <data name="TheClassIsNotFoundInBOModel" xml:space="preserve">
@@ -354,10 +354,6 @@ En el cas d'una aplicació ASP.NET, aquestes carpetes han de contenir l'assembla
   </data>
   <data name="MethodShouldBeUsed" xml:space="preserve">
     <value>S'hauria d'utilitzar el mètode '{0}'</value>
-    <comment>AI</comment>
-  </data>
-  <data name="NodeContainsDuplicatedChildNodes" xml:space="preserve">
-    <value>El node '{0}' conté dos nodes fills amb el valor '{1}' a l'atribut clau. \r\n  Node1: '{2}'\r\n  Node2: '{3}'</value>
     <comment>AI</comment>
   </data>
   <data name="NodeWasNotFound" xml:space="preserve">
@@ -576,12 +572,36 @@ En el cas d'una aplicació ASP.NET, aquestes carpetes han de contenir l'assembla
     <value>La plantilla del missatge de validació té un format no vàlid: '{0}'</value>
     <comment>AI</comment>
   </data>
-  <data name="CannotAccessCollectionCollectionSourceIsBeingIntialized" xml:space="preserve">
-    <value>No podeu accedir a la propietat Collection perquè l'origen de la col·lecció s'està inicialitzant. Aquest error es pot produir, per exemple, quan intenteu accedir a la propietat Collection en el mètode OnActivated d'un ViewController. Per evitar aquest error, cal accedir a la propietat Collection més endavant, quan l'origen de la col·lecció ja estigui inicialitzat. La millor manera de fer-ho és gestionar l'esdeveniment CollectionChanged. Consulteu la documentació del producte per obtenir informació més detallada sobre aquestes classes i aquests mètodes. Si això no ajuda, contacteu amb el nostre equip de suport a https://supportcenter.devexpress.com/</value>
-    <comment>AI</comment>
-  </data>
   <data name="YouCannotChangeCurrentAspect" xml:space="preserve">
     <value>No podeu canviar l'aspecte actual. Depèn de la configuració regional del fil actual</value>
+    <comment>AI</comment>
+  </data>
+  <data name="CannotFindTheMemberWithinTheClass" xml:space="preserve">
+    <value>No es pot trobar el membre '{0}' dins de la classe '{1}'</value>
+    <comment>AI</comment>
+  </data>
+  <data name="SharedPartIncorrectRegistration" xml:space="preserve">
+    <value>La interfície '{0}' està registrada com a part compartida. Hauria de tenir almenys una interfície derivada registrada com a entitat.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="TenantNotFound" xml:space="preserve">
+    <value>El tenant '{0}' no existeix.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="ValidationCannotFindTheAssociatedMemberInTargetClassForCollectionProperty" xml:space="preserve">
+    <value>La propietat de col·lecció {0} de la classe {1} no té cap membre associat a la classe {2} de l'objecte de destinació</value>
+    <comment>AI</comment>
+  </data>
+  <data name="InfiniteRecursionDetectedInGenerateColumns" xml:space="preserve">
+    <value>S'ha detectat una recursió infinita en generar les columnes de la vista de llista de la classe '{0}'. El nombre de nivells d'imbricació supera el límit de {1} (especificat mitjançant la propietat MaxRecursionDepth). Comproveu l'estructura del model de dades.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="InvalidStreamDataException" xml:space="preserve">
+    <value>Error en carregar la memòria cau. Poseu-vos en contacte amb el vostre administrador per obtenir més informació.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="CustomPersistentPropertiesAreNotSupported" xml:space="preserve">
+    <value>No s'admeten les propietats persistents personalitzades (definides directament en el model de l'aplicació o en el sistema TypesInfo) per al tipus '{0}'.</value>
     <comment>AI</comment>
   </data>
 </root>

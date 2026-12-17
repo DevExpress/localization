@@ -270,7 +270,7 @@ Restituisce la tangente iperbolica dell'angolo espresso in radianti.</comment>
   <data name="ExpressionEditorStringId.Function_Exp" xml:space="preserve">
     <value>Exp(Valore)
 Restituisce il valore esponenziale dell'espressione specificata.</value>
-    <comment>Community:Exp(Valore)
+    <comment>Community:Exp(Value)
 
 Restituisce il valore esponenziale dell'espressione in virgola mobile specificata.</comment>
   </data>
@@ -284,7 +284,7 @@ Restituisce la radice quadrata del numero Value specificato.</comment>
   <data name="ExpressionEditorStringId.Function_Floor" xml:space="preserve">
     <value>Floor(Valore)
 Restituisce l'intero più grande minore o uguale all'espressione numerica specificata.</value>
-    <comment>Community:Floor(Valore)
+    <comment>Community:Floor(Value)
 
 Restituisce, mediante arrotondamento per difetto, il maggiore numero intero minore o uguale all'espressione numerica specificata.</comment>
   </data>
@@ -312,23 +312,23 @@ Arrotonda il valore Value specificato all'intero più vicino o alla precisione P
   <data name="ExpressionEditorStringId.Function_Log" xml:space="preserve">
     <value>Log(Valore)
 Restituisce il logaritmo naturale di Valore. I logaritmi naturali si basano sulla costante e (2,71828182845904).</value>
-    <comment>Community:Log(Valore)
+    <comment>Community:Log(Value)
 
 Restituisce il logaritmo naturale di un numero specificato.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_Log_2" xml:space="preserve">
     <value>Log(Valore, Base)
 Restituisce il logaritmo di Valore nella Base specificata.</value>
-    <comment>Community:Log(Valore, Base)
+    <comment>Community:Log(Value, Base)
 
-Restituisce il logaritmo del numero specificato Valore nella base specificata Base.</comment>
+Restituisce il logaritmo del numero specificato Value nella base specificata Base.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_Log10" xml:space="preserve">
     <value>Log10(Valore)
 Restituisce il logaritmo in base 10 di Valore.</value>
-    <comment>Community:Log10(Valore)
+    <comment>Community:Log10(Value)
 
-Restituisce il logaritmo in base 10 del numero specificato Valore.</comment>
+Restituisce il logaritmo in base 10 del numero specificato Value.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_Power" xml:space="preserve">
     <value>Power(Valore, Potenza)
@@ -389,7 +389,7 @@ Restituisce Vero se l'inizio della stringa String corrisponde a StartString; in 
   <data name="ExpressionEditorStringId.Function_EndsWith" xml:space="preserve">
     <value>TerminaCon(Stringa, StringaTerminale)
 Restituisce Vero se Stringa temina con StringaTerminale; in caso contrario, restituisce Falso.</value>
-    <comment>Community:EndsWith(Stringa, Stringa finale)
+    <comment>Community:EndsWith(String, EndString)
 
 Restituisce Vero se la parte finale di Stringa corrisponde a Stringa finale; in caso contrario, restituisce Falso.</comment>
   </data>
@@ -410,7 +410,7 @@ Rimuove tutti i caratteri SPAZIO iniziali e finali da String.</comment>
   <data name="ExpressionEditorStringId.Function_Len" xml:space="preserve">
     <value>Len(Valore)
 Restituisce un valore intero pari al numero di caratteri di una stringa o al numero nominale di byte necessari per memorizzare una variabile.</value>
-    <comment>Community:Len(Valore)
+    <comment>Community:Len(Value)
 
 Restituisce un numero intero che indica il numero di caratteri di una stringa oppure il numero nominale di byte necessari per memorizzare una variabile.</comment>
   </data>
@@ -424,9 +424,9 @@ Restituisce String in maiuscolo.</comment>
   <data name="ExpressionEditorStringId.Function_Lower" xml:space="preserve">
     <value>Lower(Stringa)
 Restituisce la Stringa passata in caratteri minuscoli.</value>
-    <comment>Community:Lower(Stringa)
+    <comment>Community:Lower(String)
 
-Restituisce Stringa in minuscolo.</comment>
+Restituisce String in minuscolo.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_Concat" xml:space="preserve">
     <value>Concat(Stringa1, ... , StringaN)
@@ -529,9 +529,9 @@ Restituisce una copia di String1 in cui SubString2 è stata sostituita con Strin
   <data name="ExpressionEditorStringId.Function_Insert" xml:space="preserve">
     <value>Insert(Stringa1, PosizioneIniziale, Stringa2)
 Inserisce Stringa2 in Stringa1 in corrispondenza della posizione specificata da PosizioneIniziale.</value>
-    <comment>Community:Insert(Stringa1, Posizione iniziale, Stringa2)
+    <comment>Community:Insert(String1, StartPosition, String2)
 
-Inserisce Stringa2 in Stringa1 nella posizione specificata da Posizione iniziale.</comment>
+Inserisce String2 in String1 nella posizione specificata da StartPosition.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_Substring" xml:space="preserve">
     <value>Substring(Stringa, PosizioneIniziale)
@@ -550,7 +550,7 @@ Estrae una sottostringa da String. La sottostringa inizia alla posizione StartPo
   <data name="ExpressionEditorStringId.Function_Iif" xml:space="preserve">
     <value>Iif(Espressione, ParteVera, ParteFalsa)
 Restituisce ParteVera o ParteFalsa, sulla base della valutazione dell'espressione Booleana specificata.</value>
-    <comment>Community:Iif(Prima condizione, Valore se la prima condizione è vera, ..., Ultima condizione, Valore se l'ultima condizione è vera, Valore se falso)
+    <comment>Community:Iif(FirstClause, FirstClauseTrueValue, ..., LastClause, LastClauseTrueValue, FalseValue)
 
 Restituisce il valore definito per la prima condizione logica che risulta vera, oppure l'ultimo valore se nessuna di queste condizioni risulta vera.
 
@@ -559,35 +559,35 @@ Questa funzione può accettare un numero qualsiasi di argomenti.</comment>
   <data name="ExpressionEditorStringId.Function_IsNull" xml:space="preserve">
     <value>IsNull(Valore)
 Restituisce VERO se il valore specificato è NULL.</value>
-    <comment>Community:IsNull(Valore)
+    <comment>Community:IsNull(Value)
 
 Restituisce Vero se il valore specificato è NULL.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsNullOrEmpty" xml:space="preserve">
     <value>IsNullOrEmpty(Stringa)
 Restituisce VERO se la Stringa specificata è NULL o una stringa vuota; in caso contrario, viene restituita FALSO.</value>
-    <comment>Community:IsNullOrEmpty(Stringa)
+    <comment>Community:IsNullOrEmpty(String)
 
 Restituisce Vero se l'oggetto stringa specificato è NULL o una stringa vuota; in caso contrario, restituisce Falso.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsThisWeek" xml:space="preserve">
     <value>IsThisWeek(DateTime)
 Restiruisce Vero se la data specificate cade nella settimana corrente.</value>
-    <comment>Community:IsThisWeek(Data)
+    <comment>Community:IsThisWeek(Date)
 
 Restituisce Vero se la data specificata di tipo data e ora/solo data rientra nella settimana corrente.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsThisMonth" xml:space="preserve">
     <value>IsThisMonth(DateTime)
 Restituiscce Vero se la data specificata cade nel mese corrente.</value>
-    <comment>Community:IsThisMonth(Data)
+    <comment>Community:IsThisMonth(Date)
 
 Restituisce Vero se la data specificata di tipo data e ora/solo data rientra nel mese corrente.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsThisYear" xml:space="preserve">
     <value>IsThisYear(DateTime)
 Restituisce Vero se la data specificata cade nell'anno corrente.</value>
-    <comment>Community:IsThisYear(Data)
+    <comment>Community:IsThisYear(Date)
 
 Restituisce Vero se la data specificata di tipo data e ora/solo data rientra nell'anno corrente.</comment>
   </data>
@@ -629,126 +629,126 @@ Restituisce un valore di data e ora corrispondente al giorno di un anno fa.</com
   <data name="ExpressionEditorStringId.Function_IsJanuary" xml:space="preserve">
     <value>IsJanuary(DateTime)
 Restituisce True se la data specificata rientra nel gennaio.</value>
-    <comment>Community:IsJanuary(Data)
+    <comment>Community:IsJanuary(Date)
 
 Restituisce Vero se la data specificata di tipo data e ora/solo data rientra nel mese di gennaio.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsFebruary" xml:space="preserve">
     <value>IsFebruary(DateTime)
 Restituisce True se la data specificata rientra nel febbraio.</value>
-    <comment>Community:IsFebruary(Data)
+    <comment>Community:IsFebruary(Date)
 
 Restituisce Vero se la data specificata di tipo data e ora/solo data rientra nel mese di febbraio.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsMarch" xml:space="preserve">
     <value>IsMarch(DateTime)
 Restituisce True se la data specificata rientra nel marzo.</value>
-    <comment>Community:IsMarch(Data)
+    <comment>Community:IsMarch(Date)
 
 Restituisce Vero se la data specificata di tipo data e ora/solo data rientra nel mese di marzo.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsApril" xml:space="preserve">
     <value>IsApril(DateTime)
 Restituisce True se la data specificata rientra in aprile.</value>
-    <comment>Community:IsApril(Data)
+    <comment>Community:IsApril(Date)
 
 Restituisce Vero se la data specificata di tipo data e ora/solo data rientra nel mese di aprile.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsMay" xml:space="preserve">
     <value>IsMay(DateTime)
 Restituisce True se la data specificata rientra in maggio.</value>
-    <comment>Community:IsMay(Data)
+    <comment>Community:IsMay(Date)
 
 Restituisce Vero se la data specificata di tipo data e ora/solo data rientra nel mese di maggio.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsJune" xml:space="preserve">
     <value>IsJune(DateTime)
 Restituisce True se la data specificata rientra nel giugno.</value>
-    <comment>Community:IsJune(Data)
+    <comment>Community:IsJune(Date)
 
 Restituisce Vero se la data specificata di tipo data e ora/solo data rientra nel mese di giugno.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsJuly" xml:space="preserve">
     <value>IsJuly(DateTime)
 Restituisce True se la data specificata rientra nel luglio.</value>
-    <comment>Community:IsJuly(Data)
+    <comment>Community:IsJuly(Date)
 
 Restituisce Vero se la data specificata di tipo data e ora/solo data rientra nel mese di luglio.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsAugust" xml:space="preserve">
     <value>IsAugust(DateTime)
 Restituisce True se la data specificata rientra in agosto.</value>
-    <comment>Community:IsAugust(Data)
+    <comment>Community:IsAugust(Date)
 
 Restituisce Vero se la data specificata di tipo data e ora/solo data rientra nel mese di agosto.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsSeptember" xml:space="preserve">
     <value>IsSeptember(DateTime)
 Restituisce True se la data specificata rientra nel settembre.</value>
-    <comment>Community:IsSeptember(Data)
+    <comment>Community:IsSeptember(Date)
 
 Restituisce Vero se la data specificata di tipo data e ora/solo data rientra nel mese di settembre.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsOctober" xml:space="preserve">
     <value>IsOctober(DateTime)
 Restituisce True se la data specificata rientra in ottobre.</value>
-    <comment>Community:IsOctober(Data)
+    <comment>Community:IsOctober(Date)
 
 Restituisce Vero se la data specificata di tipo data e ora/solo data rientra nel mese di ottobre.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsNovember" xml:space="preserve">
     <value>IsNovember(DateTime)
 Restituisce True se la data specificata rientra nel novembre.</value>
-    <comment>Community:IsNovember(Data)
+    <comment>Community:IsNovember(Date)
 
 Restituisce Vero se la data specificata di tipo data e ora/solo data rientra nel mese di novembre.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsDecember" xml:space="preserve">
     <value>IsDecember(DateTime)
 Restituisce True se la data specificata rientra nel dicembre.</value>
-    <comment>Community:IsDecember(Data)
+    <comment>Community:IsDecember(Date)
 
 Restituisce Vero se la data specificata di tipo data e ora/solo data rientra nel mese di dicembre.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsLastMonth" xml:space="preserve">
     <value>IsLastMonth(DateTime)
 Restituisce True se la data specificata rientra nel mese precedente.</value>
-    <comment>Community:IsLastMonth(Data)
+    <comment>Community:IsLastMonth(Date)
 
 Restituisce Vero se la data specificata di tipo data e ora/solo data rientra nel mese precedente.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsLastYear" xml:space="preserve">
     <value>IsLastYear(DateTime)
 Restituisce True se la data specificata cade entro l'anno precedente.</value>
-    <comment>Community:IsLastYear(Data)
+    <comment>Community:IsLastYear(Date)
 
 Restituisce Vero se la data specificata di tipo data e ora/solo data rientra nell'anno precedente.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsNextMonth" xml:space="preserve">
     <value>IsNextMonth(DateTime)
 Restituisce True se la data specificata cade entro il prossimo mese.</value>
-    <comment>Community:IsNextMonth(Data)
+    <comment>Community:IsNextMonth(Date)
 
 Restituisce Vero se la data specificata di tipo data e ora/solo data rientra nel mese successivo.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsNextYear" xml:space="preserve">
     <value>IsNextYear(DateTime)
 Restituisce True se la data specificata cade entro il prossimo anno.</value>
-    <comment>Community:IsNextYear(Data)
+    <comment>Community:IsNextYear(Date)
 
 Restituisce Vero se la data specificata di tipo data e ora/solo data rientra nell'anno successivo.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsYearToDate" xml:space="preserve">
     <value>IsYearToDate(DateTime)
 Restituisce True se la data specificata cade entro il periodo di anno-to-date (a partire dal primo giorno dell'anno in corso e continuando fino alla data corrente).</value>
-    <comment>Community:IsYearToDate(Data)
+    <comment>Community:IsYearToDate(Date)
 
 Restituisce Vero se la data specificata di tipo data e ora/solo data rientra nel periodo dall'inizio dell'anno a oggi (dal primo giorno dell'anno corrente fino alla data corrente).</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsSameDay" xml:space="preserve">
     <value>IsSameDay (DateTime, DateTime)
 Restituisce True se i valori di data e ora specificati rientrano nello stesso giorno.</value>
-    <comment>Community:IsSameDay(Data, Data)
+    <comment>Community:IsSameDay(Date, Date)
 
 Restituisce Vero se i valori specificati di tipo data e ora/solo data rientrano nello stesso giorno.</comment>
   </data>
@@ -909,133 +909,133 @@ Restituisce un valore di data e ora che differisce dal valore di data e ora spec
   <data name="ExpressionEditorStringId.Function_DateDiffDay" xml:space="preserve">
     <value>DateDiffDay(DataOraInizio, DataOraFine)
 Restituisce il numero di giorni tra due date non nulle.</value>
-    <comment>Community:DateDiffDay(Data iniziale, Data finale)
+    <comment>Community:DateDiffDay(StartDate, EndDate)
 
 Le differenze in giorni tra i due valori specificati di data e ora o di sola data.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateDiffHour" xml:space="preserve">
     <value>DateDiffHour(DataOraInizio, DataOraFine)
 Restituisce il numero di ore tra due date non nulle.</value>
-    <comment>Community:DateDiffHour(Ora iniziale, Ora finale)
+    <comment>Community:DateDiffHour(StartTime, EndTime)
 
 La differenza in ore tra i due valori specificati di data e ora o di sola ora. I minuti non vengono presi in considerazione.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateDiffMilliSecond" xml:space="preserve">
     <value>DateDiffMilliSecond(DataOraInizio, DataOraFine)
 Restituisce il numero di millisecondi tra due date non nulle.</value>
-    <comment>Community:DateDiffMilliSecond(Ora iniziale, Ora finale)
+    <comment>Community:DateDiffMilliSecond(StartTime, EndTime)
 
 Restituisce il numero di passaggi da un millisecondo al successivo tra due valori di data e ora o di sola ora che non ammettono valori nulli.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateDiffMinute" xml:space="preserve">
     <value>DateDiffMinute(DataOraInizio, DataOraFine)
 Restituisce il numero di minuti tra due date non nulle.</value>
-    <comment>Community:DateDiffMinute(Ora iniziale, Ora finale)
+    <comment>Community:DateDiffMinute(StartTime, EndTime)
 
 Restituisce il numero di passaggi da un minuto al successivo tra due valori di data e ora o di sola ora che non ammettono valori nulli.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateDiffMonth" xml:space="preserve">
     <value>DateDiffMonth(DataOraInizio, DataOraFine)
 Restituisce il numero di mesi tra due date non nulle.</value>
-    <comment>Community:DateDiffMonth(Data iniziale, Data finale)
+    <comment>Community:DateDiffMonth(StartDate, EndDate)
 
 Restituisce il numero di passaggi da un mese al successivo tra due valori di data e ora o di sola data che non ammettono valori nulli.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateDiffSecond" xml:space="preserve">
     <value>DateDiffSecond(DataOraInizio, DataOraFine)
 Restituisce il numero di secondi tra due date non nulle.</value>
-    <comment>Community:DateDiffSecond(Ora iniziale, Ora finale)
+    <comment>Community:DateDiffSecond(StartTime, EndTime)
 
 Restituisce il numero di passaggi da un secondo al successivo tra due valori di data e ora o di sola ora che non ammettono valori nulli.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateDiffTick" xml:space="preserve">
     <value>DateDiffTick(DataOraInizio, DataOraFine)
 Restituisce il numero di Tick tra due date non nulle.</value>
-    <comment>Community:DateDiffTick(Data iniziale, Data finale)
+    <comment>Community:DateDiffTick(StartDate, EndDate)
 
 Restituisce il numero di passaggi da un tick al successivo tra due date che non ammettono valori nulli.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateDiffYear" xml:space="preserve">
     <value>DateDiffYear(DataOraInizio, DataOraFine)
 Restituisce il numero di anni tra due date non nulle.</value>
-    <comment>Community:DateDiffYear(Data iniziale, Data finale)
+    <comment>Community:DateDiffYear(StartDate, EndDate)
 
 Restituisce il numero di passaggi da un anno al successivo tra due valori di data e ora o di sola data che non ammettono valori nulli.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetDate" xml:space="preserve">
     <value>GetDate(DataOra)
 Estrae la data dal valore DataOra specificato.</value>
-    <comment>Community:GetDate(Data)
+    <comment>Community:GetDate(Date)
 
 Estrae la data dal valore specificato di data e ora o di sola data.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetDay" xml:space="preserve">
     <value>GetDay(DataOra)
 Estrae il giorno dal valore DataOra specificato.</value>
-    <comment>Community:GetDay(Data)
+    <comment>Community:GetDay(Date)
 
 Estrae il giorno dal valore specificato di data e ora o di sola data.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetDayOfWeek" xml:space="preserve">
     <value>GetDayOfWeek(DataOra)
 Estrae il giorno della settimana dal valore DataOra specificato.</value>
-    <comment>Community:GetDayOfWeek(Data)
+    <comment>Community:GetDayOfWeek(Date)
 
 Estrae il giorno della settimana dal valore specificato di data e ora o di sola data.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetDayOfYear" xml:space="preserve">
     <value>GetDayOfYear(DataOra)
 Estrae il giorno dell'anno dal valore DataOra specificato.</value>
-    <comment>Community:GetDayOfYear(Data)
+    <comment>Community:GetDayOfYear(Date)
 
 Estrae il giorno dell'anno dal valore specificato di data e ora o di sola data.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetMilliSecond" xml:space="preserve">
     <value>GetMilliSecond(DataOra)
 Estrae i millisecondi dal valore DataOra specificato.</value>
-    <comment>Community:GetMilliSecond(Ora)
+    <comment>Community:GetMilliSecond(Time)
 
 Estrae i millisecondi dal valore specificato di data e ora o di sola ora.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetMinute" xml:space="preserve">
     <value>GetMinute(DataOra)
 Estrae i minuti dal valore DataOra specificato.</value>
-    <comment>Community:GetMinute(Ora)
+    <comment>Community:GetMinute(Time)
 
 Estrae i minuti dal valore specificato di data e ora o di sola ora.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetMonth" xml:space="preserve">
     <value>GetMonth(DataOra)
 Estrae il mese dal valore DataOra specificato.</value>
-    <comment>Community:GetMonth(Data)
+    <comment>Community:GetMonth(Date)
 
 Estrae il mese dal valore specificato di data e ora o di sola data.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetSecond" xml:space="preserve">
     <value>GetSecond(DataOra)
 Estrae i secondi dal valore DataOra specificato.</value>
-    <comment>Community:GetSecond(Ora)
+    <comment>Community:GetSecond(Time)
 
 Estrae i secondi dal valore specificato di data e ora o di sola ora.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetTimeOfDay" xml:space="preserve">
     <value>GetTimeOfDay(DataOra)
 Estrae l'ora del giorno dal valore DataOra passato, in Ticks.</value>
-    <comment>Community:GetTimeOfDay(Data e ora)
+    <comment>Community:GetTimeOfDay(DateTime)
 
 Estrae l'ora del giorno dal valore di data e ora specificato, in tick.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetYear" xml:space="preserve">
     <value>GetYear(DataOra)
 Estrae l'anno dal valore DataOra passato.</value>
-    <comment>Community:GetYear(Data)
+    <comment>Community:GetYear(Date)
 
 Estrae l'anno dal valore specificato di data e ora o di sola data</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetHour" xml:space="preserve">
     <value>GetHour(DataOra)
 Estrae l'ora dal valore DataOra specificato.</value>
-    <comment>Community:GetHour(Ora)
+    <comment>Community:GetHour(Time)
 
 Estrae l'ora dal valore specificato di data e ora o di sola ora.</comment>
   </data>
@@ -1117,7 +1117,7 @@ Restituisce un singolo oggetto dalla raccolta.</comment>
     <value>IsNull (Value1, Value2)
 
 Restituisce il secondo operando se il primo operando è null, in caso contrario, viene restituito il primo operando.</value>
-    <comment>Community:IsNull(Valore1, Valore2)
+    <comment>Community:IsNull(Value1, Value2)
 
 Restituisce il secondo operando se il primo operando è null; in caso contrario, restituisce il primo operando.</comment>
   </data>
@@ -1142,7 +1142,7 @@ Questa funzione può accettare un numero qualsiasi di argomenti.
 Esempio:
 
 FormatString('{0} - {1:c}', [Column1], [Column2])</value>
-    <comment>Community:FormatString(Formato, Valore1, ... , ValoreN)
+    <comment>Community:FormatString(Format, Value1, ... , ValueN)
 
 Restituisce la stringa specificata con i valori dei campi formattati.
 Questa funzione può accettare un numero qualsiasi di argomenti.
@@ -1155,7 +1155,7 @@ FormatString('{0} - {1:c}', [Column1], [Column2])</comment>
     <value>Join(Collection)
 
 Concatena gli elementi dell'insieme specificato, inserendo la virgola tra ogni elemento.</value>
-    <comment>Community:Join(Raccolta)
+    <comment>Community:Join(Collection)
 
 Concatena gli elementi della raccolta specificata, inserendo una virgola tra un elemento e l'altro.</comment>
   </data>
@@ -1163,7 +1163,7 @@ Concatena gli elementi della raccolta specificata, inserendo una virgola tra un 
     <value>(raccolta, separatore)
 
 Concatena gli elementi dell'insieme specificato, utilizzando il separatore specificato tra ogni elemento.</value>
-    <comment>Community:Join(Raccolta, Separatore)
+    <comment>Community:Join(Collection, Separator)
 
 Concatena gli elementi della raccolta specificata, utilizzando il separatore specificato tra un elemento e l'altro.</comment>
   </data>
@@ -1194,87 +1194,87 @@ Converte un valore di data e ora con scostamento UTC nel valore corrispondente n
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateOnlyFromParts" xml:space="preserve">
-    <value>DateOnlyFromParts(Anno, Mese, Giorno)
+    <value>DateOnlyFromParts(Year, Month, Day)
 
 Restituisce un valore di sola data costruito a partire dall'anno, dal mese e dal giorno specificati.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateTimeFromParts3" xml:space="preserve">
-    <value>DateTimeFromParts(Anno, Mese, Giorno)
+    <value>DateTimeFromParts(Year, Month, Day)
 
 Restituisce un valore di data costruito a partire dall'anno, dal mese e dal giorno specificati.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateTimeFromParts4" xml:space="preserve">
-    <value>DateTimeFromParts(Anno, Mese, Giorno, Ora)
+    <value>DateTimeFromParts(Year, Month, Day, Hour)
 
 Restituisce un valore di data costruito a partire dall'anno, dal mese, dal giorno e dall'ora specificati.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateTimeFromParts5" xml:space="preserve">
-    <value>DateTimeFromParts(Anno, Mese, Giorno, Ora, Minuto)
+    <value>DateTimeFromParts(Year, Month, Day, Hour, Minute)
 
 Restituisce un valore di data costruito a partire dall'anno, dal mese, dal giorno, dall'ora e dal minuto specificati.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateTimeFromParts6" xml:space="preserve">
-    <value>DateTimeFromParts(Anno, Mese, Giorno, Ora, Minuto, Secondo)
+    <value>DateTimeFromParts(Year, Month, Day, Hour, Minute, Second)
 
 Restituisce un valore di data costruito a partire dall'anno, dal mese, dal giorno, dall'ora, dal minuto e dal secondo specificati.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateTimeOffsetFromParts8" xml:space="preserve">
-    <value>DateTimeOffsetFromParts(Anno, Mese, Giorno, Ora, Minuto, Secondo, Millisecondo, Scostamento)
+    <value>DateTimeOffsetFromParts(Year, Month, Day, Hour, Minute, Second, Millisecond, Offset)
 
 Restituisce un valore di data e ora con scostamento orario costruito a partire dall'anno, dal mese, dal giorno, dall'ora, dal minuto, dal secondo, dal millisecondo e dallo scostamento specificati.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateTimeOffsetFromParts7" xml:space="preserve">
-    <value>DateTimeOffsetFromParts(Anno, Mese, Giorno, Ora, Minuto, Secondo, Scostamento)
+    <value>DateTimeOffsetFromParts(Year, Month, Day, Hour, Minute, Second, Offset)
 
 Restituisce un valore di data e ora con scostamento orario costruito a partire dall'anno, dal mese, dal giorno, dall'ora, dal minuto, dal secondo e dallo scostamento specificati.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetOffset" xml:space="preserve">
-    <value>GetOffset(Data e ora con scostamento orario)
+    <value>GetOffset(DateTimeOffset)
 
 Estrae la differenza dall'ora UTC in minuti dal valore specificato di data e ora con scostamento orario o dalla stringa specificata.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetOffsetTimeSpan" xml:space="preserve">
-    <value>GetOffsetTimeSpan(Data e ora con scostamento orario)
+    <value>GetOffsetTimeSpan(DateTimeOffset)
 
 Estrae la differenza dall'ora UTC come intervallo di tempo dal valore specificato di data e ora con scostamento orario o dalla stringa specificata.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetOffsetTimeSpan2" xml:space="preserve">
-    <value>GetOffsetTimeSpan(Ore, Minuti)
+    <value>GetOffsetTimeSpan(Hours, Minutes)
 
 Restituisce una differenza dall'ora UTC sotto forma di intervallo di tempo costruito a partire dalle ore e dai minuti specificati.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetTime" xml:space="preserve">
-    <value>GetTime(Data)
+    <value>GetTime(Date)
 
 Estrae l'orario dal valore specificato di data e ora o di sola ora.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_InDateRange" xml:space="preserve">
-    <value>InDateRange(Data, Data iniziale, Data finale)
+    <value>InDateRange(Date, FromDate, ToDate)
 
-Restituisce Vero se la data specificata rientra nell'intervallo tra gli argomenti Data iniziale e Data finale.</value>
+Restituisce Vero se la data specificata rientra nell'intervallo tra gli argomenti FromDate e ToDate.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_InRange" xml:space="preserve">
-    <value>InRange(Valore, Valore iniziale, Valore finale)
+    <value>InRange(Value, FromValue, ToValue)
 
-Restituisce Vero se il valore specificato rientra nell'intervallo tra gli argomenti Valore iniziale e Valore finale.</value>
+Restituisce Vero se il valore specificato rientra nell'intervallo tra gli argomenti FromValue e ToValue.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_InTimeRange" xml:space="preserve">
-    <value>InTimeRange(Orario, Orario iniziale, Orario finale)
+    <value>InTimeRange(Time, FromTime, ToTime)
 
-Restituisce Vero se l'orario specificato rientra nell'intervallo tra gli argomenti Orario iniziale e Orario finale, anche quando l'intervallo attraversa la mezzanotte.</value>
+Restituisce Vero se l'orario specificato rientra nell'intervallo tra gli argomenti FromTime e ToTime, anche quando l'intervallo attraversa la mezzanotte.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Exception_InvalidDateTimeLiteral" xml:space="preserve">
@@ -1294,73 +1294,73 @@ Restituisce Vero se l'orario specificato rientra nell'intervallo tra gli argomen
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsAfternoon" xml:space="preserve">
-    <value>IsAfternoon(Ora)
+    <value>IsAfternoon(Time)
 
 Restituisce Vero se l'orario specificato, ricavato da un valore di tipo data e ora/solo ora, è compreso tra le 12:00 e le 18:00.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsEvening" xml:space="preserve">
-    <value>IsEvening(Ora)
+    <value>IsEvening(Time)
 
 Restituisce Vero se l'orario specificato, ricavato da un valore di tipo data e ora/solo ora, è compreso tra le 18:00 e le 21:00.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsFreeTime" xml:space="preserve">
-    <value>IsFreeTime(Ora)
+    <value>IsFreeTime(Time)
 
 Restituisce Vero se l'orario specificato, ricavato da un valore di tipo data e ora/solo ora, rientra nell'orario non lavorativo.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsLastHour" xml:space="preserve">
-    <value>IsLastHour(Ora)
+    <value>IsLastHour(Time)
 
 Restituisce Vero se l'orario specificato, ricavato da un valore di tipo data e ora/solo ora, rientra nell'ora precedente.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsLunchTime" xml:space="preserve">
-    <value>IsLunchTime(Ora)
+    <value>IsLunchTime(Time)
 
 Restituisce Vero se l'orario specificato, ricavato da un valore di tipo data e ora/solo ora, rientra nell'orario di pranzo.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsMorning" xml:space="preserve">
-    <value>IsMorning(Ora)
+    <value>IsMorning(Time)
 
 Restituisce Vero se l'orario specificato, ricavato da un valore di tipo data e ora/solo ora, è compreso tra le 06:00 e le 12:00.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsNextHour" xml:space="preserve">
-    <value>IsNextHour(Ora)
+    <value>IsNextHour(Time)
 
 Restituisce Vero se l'orario specificato, ricavato da un valore di tipo data e ora/solo ora, rientra nell'ora successiva.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsNight" xml:space="preserve">
-    <value>IsNight(Ora)
+    <value>IsNight(Time)
 
 Restituisce Vero se l'orario specificato, ricavato da un valore di tipo data e ora/solo ora, è compreso tra le 21:00 e le 09:00.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsSameHour" xml:space="preserve">
-    <value>IsSameHour(Ora)
+    <value>IsSameHour(Time)
 
 Restituisce Vero se l'orario specificato, ricavato da un valore di tipo data e ora/solo ora, rientra nella stessa ora.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsSameTime" xml:space="preserve">
-    <value>IsSameTime(Ora)
+    <value>IsSameTime(Time)
 
 Restituisce Vero se l'orario specificato, ricavato da un valore di tipo data e ora/solo ora, corrisponde allo stesso orario del giorno (ora e minuto).</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsThisHour" xml:space="preserve">
-    <value>IsThisHour(Ora)
+    <value>IsThisHour(Time)
 
 Restituisce Vero se l'orario specificato, ricavato da un valore di tipo data e ora/solo ora, rientra nell'ora corrente.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsWorkTime" xml:space="preserve">
-    <value>IsWorkTime(Ora)
+    <value>IsWorkTime(Time)
 
 Restituisce Vero se l'orario specificato, ricavato da un valore di tipo data e ora/solo ora, rientra nell'orario lavorativo.</value>
     <comment>AI</comment>
@@ -1532,7 +1532,7 @@ Converte Value in un valore di data e ora equivalente.</value>
   <data name="ExpressionEditorStringId.Function_ToDateTimeOffset" xml:space="preserve">
     <value>ToDateTimeOffset(Value, Offset)
 
-Converte un valore DateTime in un valore DateTimeOffset. Specificare la data e l'ora originali come Value. Specificare Offset come numero intero (in minuti) o come stringa (ad esempio '+04:00'). Per mantenere invariato l'istante quando si modifica la differenza oraria o il fuso orario, utilizzare SwitchOffset() o ConvertToTimeZone().</value>
+Converte un valore DateTime in un valore DateTimeOffset. Specifica la data e l'ora originali come Value. Specifica Offset come numero intero (in minuti) o come stringa (ad esempio '+04:00'). Per mantenere invariato l'istante quando si modifica la differenza oraria o il fuso orario, utilizza SwitchOffset() o ConvertToTimeZone().</value>
     <comment>AI</comment>
   </data>
 </root>

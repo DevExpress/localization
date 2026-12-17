@@ -99,26 +99,66 @@
   </resheader>
   <data name="ConnectionProvider_AtLeastOneColumnExpected" xml:space="preserve">
     <value>預期的至少一列</value>
+    <comment>Community:至少需要一個資料行</comment>
   </data>
   <data name="ConnectionProvider_ColumnNameTooLong" xml:space="preserve">
     <value>無法創建表格列 '{1}' 表 '{0}'。列的名稱過長 （超過 64 個字元）</value>
+    <comment>Community:無法建立資料表 '{0}' 的資料行 '{1}'。資料行名稱太長 (超過 64 個字元)</comment>
   </data>
   <data name="ConnectionProvider_Locking" xml:space="preserve">
     <value>不能保持物件。它已被修改或刪除由另一個應用程式 （清除）。</value>
+    <comment>Community:無法儲存物件。另一個應用程式已修改或刪除 (清除) 此物件。</comment>
   </data>
   <data name="ConnectionProvider_SchemaCorrectionNeeded" xml:space="preserve">
     <value>架構需要進行更新。請與您的系統管理員聯繫。Sql 文本： {0}</value>
+    <comment>Community:結構描述需要更新。請聯絡系統管理員。SQL 文字: {0}</comment>
   </data>
   <data name="ConnectionProvider_SqlExecutionError" xml:space="preserve">
     <value>執行 Sql '{0}' 參數 '{1}' 例外 '{2}'</value>
+    <comment>Community:以參數 '{1}' 執行 SQL '{0}' 時發生例外狀況 '{2}'</comment>
   </data>
   <data name="ConnectionProvider_TableNameTooLong" xml:space="preserve">
     <value>無法創建資料庫表 '{0}'。表的名稱過長 （超過 64 個字元）</value>
+    <comment>Community:無法建立資料庫資料表 '{0}'。資料表名稱太長 (超過 64 個字元)</comment>
   </data>
   <data name="ConnectionProvider_TypeMappingMissing" xml:space="preserve">
     <value>資料庫提供程式不能處理的 '{0}' 類型，因為它不映射到鹽田的資料庫的類型。請使用另一種類型。</value>
+    <comment>Community:資料庫提供者無法處理 '{0}' 型別，因為此型別未對應至底層資料庫的型別。請使用其他型別。</comment>
   </data>
   <data name="ConnectionProvider_UnableToCreateDBObject" xml:space="preserve">
     <value>無法創建 '{0}' ' {1'。父： '{2}'。錯誤: {3}</value>
+    <comment>Community:無法建立 '{0}' '{1}'。父代: '{2}'。錯誤: {3}</comment>
+  </data>
+  <data name="IsExactTypeFunction_ShouldNotBeCalledExplicitly" xml:space="preserve">
+    <value>不應直接呼叫此方法。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="IsInstanceOfTypeFunction_ShouldNotBeCalledExplicitly" xml:space="preserve">
+    <value>不應直接呼叫此方法。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="CommandChannelHelper_CannotDeserializeResponse" xml:space="preserve">
+    <value>由於 Mono 執行階段下的 XmlSerializer 實作有限制，無法還原序列化 '{0}' 作業的回應。若需要還原序列化少量資料，請將 DevExpress.Xpo.Helpers.CommandChannelHelper.EnableMonoDeserializationFixForSmallAmountsOfData 屬性設為 'true'，然後再試一次。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="ConnectionProviderSql_ParameterValueSizeExceedsMaximumSize" xml:space="preserve">
+    <value>無法建立參數 '{1}'。SQL: {0}。值的長度 ({2}) 超過參數大小 ({3})。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="IsInstanceOfTypeFunction_ClassNotFound" xml:space="preserve">
+    <value>'{0}' 函式找不到指定的型別: '{1}'。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="IsInstanceOfTypeFunction_ParametersMustBeConstants" xml:space="preserve">
+    <value>'{0}' 函式的 'typeName' 引數必須是常數值。提供的是運算式。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="IsInstanceOfTypeFunction_InvalidArgument_TypeName" xml:space="preserve">
+    <value>'{0}' 函式的 'typeName' 引數必須是字串值。提供的值為 '{1}' 型別。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="ConnectionProvider_UnableToOpenDatabase" xml:space="preserve">
+    <value>無法開啟資料庫。連接字串: '{0}'; 錯誤: '{1}'</value>
+    <comment>AI</comment>
   </data>
 </root>

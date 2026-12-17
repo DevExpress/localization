@@ -138,7 +138,7 @@
     <comment>AI</comment>
   </data>
   <data name="ValidationCannotFindThePropertyWithinTheClass" xml:space="preserve">
-    <value>Det går inte att kontrollera verifieringsuttrycket '{0}' som använder egenskapen '{1}' eftersom egenskapen inte finns i målklassen '{2}'</value>
+    <value>Det går inte att kontrollera verifieringsregeln '{0}' som använder egenskapen '{1}' eftersom egenskapen inte finns i målklassen '{2}'</value>
     <comment>AI</comment>
   </data>
   <data name="CannotCreateAppropriateDetailItem" xml:space="preserve">
@@ -157,7 +157,7 @@
     <value>Det går inte att hitta en klass som ärver från XafApplication för att identifiera programmets inställningar i följande mapp(ar):
 {0}
 För ett Windows Forms-program måste denna eller dessa mappar innehålla programmets körbara fil.
-För ett ASP.NET-program måste denna eller dessa mappar innehålla den assembly som innehåller din klass som ärver från WebApplication.</value>
+För ett ASP.NET-program måste denna eller dessa mappar innehålla den sammansättning som innehåller din klass som ärver från WebApplication.</value>
     <comment>AI</comment>
   </data>
   <data name="CannotFindThePropertyWithinTheClass" xml:space="preserve">
@@ -185,7 +185,7 @@ För ett ASP.NET-program måste denna eller dessa mappar innehålla den assembly
     <comment>AI</comment>
   </data>
   <data name="CannotReadDictionaryFromResource" xml:space="preserve">
-    <value>Det går inte att läsa uppslagstabellen från resursen '{1}' i assemblyn '{0}'</value>
+    <value>Det går inte att läsa uppslagstabellen från resursen '{0}' i assemblyn '{1}'</value>
     <comment>AI</comment>
   </data>
   <data name="ApplicationUpdaterDatabaseVersionIsNewer" xml:space="preserve">
@@ -356,10 +356,6 @@ För ett ASP.NET-program måste denna eller dessa mappar innehålla den assembly
     <value>Metoden '{0}' bör användas</value>
     <comment>AI</comment>
   </data>
-  <data name="NodeContainsDuplicatedChildNodes" xml:space="preserve">
-    <value>Noden '{0}' innehåller två underordnade noder med värdet '{1}' i nyckelattributet. \r\n  Nod1: '{2}'\r\n  Nod2: '{3}'</value>
-    <comment>AI</comment>
-  </data>
   <data name="NodeWasNotFound" xml:space="preserve">
     <value>Noden '{0}' hittades inte</value>
     <comment>AI</comment>
@@ -393,7 +389,7 @@ För ett ASP.NET-program måste denna eller dessa mappar innehålla den assembly
     <comment>AI</comment>
   </data>
   <data name="ApplicationUpdaterAssemblyDoesNotExist" xml:space="preserve">
-    <value>Programmet kan inte uppdateras eftersom assemblyn '{1}' inte finns i mappen '{0}'.</value>
+    <value>Programmet kan inte uppdateras eftersom sammansättningen '{1}' inte finns i mappen '{0}'.</value>
     <comment>AI</comment>
   </data>
   <data name="TheAspectIsNotPresentInAspectsCollection" xml:space="preserve">
@@ -561,7 +557,7 @@ För ett ASP.NET-program måste denna eller dessa mappar innehålla den assembly
     <comment>AI</comment>
   </data>
   <data name="UnknownException" xml:space="preserve">
-    <value>Ett okänt fel inträffar. Det går inte att hämta felinformationen</value>
+    <value>Ett okänt fel inträffade. Det går inte att hämta felinformationen</value>
     <comment>AI</comment>
   </data>
   <data name="UnknownValue" xml:space="preserve">
@@ -576,12 +572,36 @@ För ett ASP.NET-program måste denna eller dessa mappar innehålla den assembly
     <value>Mallen för valideringsmeddelanden har ett ogiltigt format: '{0}'</value>
     <comment>AI</comment>
   </data>
-  <data name="CannotAccessCollectionCollectionSourceIsBeingIntialized" xml:space="preserve">
-    <value>Du kan inte komma åt egenskapen Collection eftersom Collection Source håller på att initieras. Det här felet kan till exempel uppstå när du försöker komma åt egenskapen Collection i metoden OnActivated i en ViewController. För att undvika det här felet måste du komma åt egenskapen Collection vid ett senare tillfälle, när Collection Source redan har initierats. Det bästa sättet att göra detta är att hantera händelsen CollectionChanged. Mer detaljerad information om dessa klasser och metoder finns i produktens dokumentation. Om detta inte hjälper kan du kontakta vårt supportteam på https://supportcenter.devexpress.com/</value>
-    <comment>AI</comment>
-  </data>
   <data name="YouCannotChangeCurrentAspect" xml:space="preserve">
     <value>Du kan inte ändra den aktuella aspekten. Den beror på den aktuella trådens nationella inställningar</value>
+    <comment>AI</comment>
+  </data>
+  <data name="CannotFindTheMemberWithinTheClass" xml:space="preserve">
+    <value>Det går inte att hitta medlemmen '{0}' i klassen '{1}'</value>
+    <comment>AI</comment>
+  </data>
+  <data name="SharedPartIncorrectRegistration" xml:space="preserve">
+    <value>Gränssnittet '{0}' är registrerat som en delad del. Det bör finnas minst ett gränssnitt som ärver från det och är registrerat som en entitet.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="TenantNotFound" xml:space="preserve">
+    <value>Klientorganisationen '{0}' finns inte.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="ValidationCannotFindTheAssociatedMemberInTargetClassForCollectionProperty" xml:space="preserve">
+    <value>Samlingsegenskapen {0} i klassen {1} saknar en associerad medlem i målobjektets klass {2}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="InfiniteRecursionDetectedInGenerateColumns" xml:space="preserve">
+    <value>Oändlig rekursion upptäcktes vid generering av kolumner för listvyn för klassen '{0}'. Antalet kapslingar överskrider gränsen på {1} (anges med egenskapen MaxRecursionDepth). Kontrollera datamodellens struktur.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="InvalidStreamDataException" xml:space="preserve">
+    <value>Fel vid inläsning av cachen. Kontakta administratören för mer information.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="CustomPersistentPropertiesAreNotSupported" xml:space="preserve">
+    <value>Anpassade persistenta egenskaper (definierade i applikationsmodellen eller direkt i TypesInfo-systemet) stöds inte för typen '{0}'.</value>
     <comment>AI</comment>
   </data>
 </root>

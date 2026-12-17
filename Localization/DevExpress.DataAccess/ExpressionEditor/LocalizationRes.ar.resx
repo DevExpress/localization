@@ -409,7 +409,7 @@ Returns the base 10 logarithm of a specified number.</value>
   <data name="ExpressionEditorStringId.Function_Len" xml:space="preserve">
     <value>Len(Value)
 Returns an integer containing either the number of characters in a string or the nominal number of bytes required to store a variable.</value>
-    <comment>Community:Len(القيمة)
+    <comment>Community:Len(Value)
 
 تُرجع عددًا صحيحًا يمثل إما عدد الأحرف في سلسلة نصية أو العدد الاسمي للبايتات اللازمة لتخزين متغير.</comment>
   </data>
@@ -551,32 +551,32 @@ Returns either TruePart or FalsePart, depending on the evaluation of the Boolean
   <data name="ExpressionEditorStringId.Function_IsNull" xml:space="preserve">
     <value>IsNull(Value)
 Returns True if the specified Value is NULL.</value>
-    <comment>Community:IsNull(القيمة)
+    <comment>Community:IsNull(Value)
 
 تُرجع «صحيح» إذا كانت القيمة المحددة NULL.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsNullOrEmpty" xml:space="preserve">
     <value>IsNullOrEmpty(String)
 Returns True if the specified String object is NULL or an empty string; otherwise, False is returned.</value>
-    <comment>Community:IsNullOrEmpty(سلسلة نصية)
+    <comment>Community:IsNullOrEmpty(String)
 
 تُرجع «صحيح» إذا كان كائن السلسلة النصية المحدد NULL أو سلسلة نصية فارغة؛ وإلا فتُرجع «خطأ».</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsThisWeek" xml:space="preserve">
     <value>IsThisWeek</value>
-    <comment>Community:IsThisWeek(التاريخ)
+    <comment>Community:IsThisWeek(Date)
 
 تُرجع «صحيح» إذا وقع التاريخ المحدد من نوع تاريخ ووقت/تاريخ فقط في الأسبوع الحالي.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsThisMonth" xml:space="preserve">
     <value>IsThisMonth</value>
-    <comment>Community:IsThisMonth(التاريخ)
+    <comment>Community:IsThisMonth(Date)
 
 تُرجع «صحيح» إذا وقع التاريخ المحدد من نوع تاريخ ووقت/تاريخ فقط في الشهر الحالي.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsThisYear" xml:space="preserve">
     <value>IsThisYear</value>
-    <comment>Community:IsThisYear(التاريخ)
+    <comment>Community:IsThisYear(Date)
 
 تُرجع «صحيح» إذا وقع التاريخ المحدد من نوع تاريخ ووقت/تاريخ فقط في السنة الحالية.</comment>
   </data>
@@ -941,7 +941,7 @@ Returns the current system date and time, expressed as Coordinated Universal Tim
     <value>Join(Collection)
 
 ويدمج عناصر المجموعة المحددة، إدراج فاصلة بين كل عنصر من عناصر-</value>
-    <comment>Community:Join(المجموعة)
+    <comment>Community:Join(Collection)
 
 تُسلسل عناصر المجموعة المحددة، مع إدراج فاصلة بين كل عنصرين.</comment>
   </data>
@@ -949,7 +949,7 @@ Returns the current system date and time, expressed as Coordinated Universal Tim
     <value>(جمع، فاصل)
 
 ويدمج عناصر المجموعة المحددة، استخدام فاصل محدد بين كل عنصر من عناصر-</value>
-    <comment>Community:Join(المجموعة, الفاصل)
+    <comment>Community:Join(Collection, Separator)
 
 تُسلسل عناصر المجموعة المحددة، باستخدام الفاصل المحدد بين كل عنصرين.</comment>
   </data>
@@ -1096,187 +1096,187 @@ FormatString('{0} - {1:c}', [Column1], [Column2])</comment>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsAfternoon" xml:space="preserve">
-    <value>IsAfternoon(الوقت)
+    <value>IsAfternoon(Time)
 
 تُرجع «صحيح» إذا وقع الوقت المحدد من قيمة تاريخ ووقت/وقت فقط بين 12:00 ظهرًا و6:00 مساءً.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsApril" xml:space="preserve">
-    <value>IsApril(التاريخ)
+    <value>IsApril(Date)
 
 تُرجع «صحيح» إذا وقع التاريخ المحدد من نوع تاريخ ووقت/تاريخ فقط في أبريل.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsAugust" xml:space="preserve">
-    <value>IsAugust(التاريخ)
+    <value>IsAugust(Date)
 
 تُرجع «صحيح» إذا وقع التاريخ المحدد من نوع تاريخ ووقت/تاريخ فقط في أغسطس.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsDecember" xml:space="preserve">
-    <value>IsDecember(التاريخ)
+    <value>IsDecember(Date)
 
 تُرجع «صحيح» إذا وقع التاريخ المحدد من نوع تاريخ ووقت/تاريخ فقط في ديسمبر.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsEvening" xml:space="preserve">
-    <value>IsEvening(الوقت)
+    <value>IsEvening(Time)
 
 تُرجع «صحيح» إذا وقع الوقت المحدد من قيمة تاريخ ووقت/وقت فقط بين 6:00 مساءً و9:00 مساءً.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsFebruary" xml:space="preserve">
-    <value>IsFebruary(التاريخ)
+    <value>IsFebruary(Date)
 
 تُرجع «صحيح» إذا وقع التاريخ المحدد من نوع تاريخ ووقت/تاريخ فقط في فبراير.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsFreeTime" xml:space="preserve">
-    <value>IsFreeTime(الوقت)
+    <value>IsFreeTime(Time)
 
 تُرجع «صحيح» إذا وقع الوقت المحدد من قيمة تاريخ ووقت/وقت فقط ضمن وقت الفراغ.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsJanuary" xml:space="preserve">
-    <value>IsJanuary(التاريخ)
+    <value>IsJanuary(Date)
 
 تُرجع «صحيح» إذا وقع التاريخ المحدد من نوع تاريخ ووقت/تاريخ فقط في يناير.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsJuly" xml:space="preserve">
-    <value>IsJuly(التاريخ)
+    <value>IsJuly(Date)
 
 تُرجع «صحيح» إذا وقع التاريخ المحدد من نوع تاريخ ووقت/تاريخ فقط في يوليو.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsJune" xml:space="preserve">
-    <value>IsJune(التاريخ)
+    <value>IsJune(Date)
 
 تُرجع «صحيح» إذا وقع التاريخ المحدد من نوع تاريخ ووقت/تاريخ فقط في يونيو.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsLastHour" xml:space="preserve">
-    <value>IsLastHour(الوقت)
+    <value>IsLastHour(Time)
 
 تُرجع «صحيح» إذا وقع الوقت المحدد من قيمة تاريخ ووقت/وقت فقط ضمن الساعة السابقة.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsLastMonth" xml:space="preserve">
-    <value>IsLastMonth(التاريخ)
+    <value>IsLastMonth(Date)
 
 تُرجع «صحيح» إذا وقع التاريخ المحدد من نوع تاريخ ووقت/تاريخ فقط في الشهر السابق.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsLastYear" xml:space="preserve">
-    <value>IsLastYear(التاريخ)
+    <value>IsLastYear(Date)
 
 تُرجع «صحيح» إذا وقع التاريخ المحدد من نوع تاريخ ووقت/تاريخ فقط في السنة السابقة.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsLunchTime" xml:space="preserve">
-    <value>IsLunchTime(الوقت)
+    <value>IsLunchTime(Time)
 
 تُرجع «صحيح» إذا وقع الوقت المحدد من قيمة تاريخ ووقت/وقت فقط ضمن وقت الغداء.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsMarch" xml:space="preserve">
-    <value>IsMarch(التاريخ)
+    <value>IsMarch(Date)
 
 تُرجع «صحيح» إذا وقع التاريخ المحدد من نوع تاريخ ووقت/تاريخ فقط في مارس.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsMay" xml:space="preserve">
-    <value>IsMay(التاريخ)
+    <value>IsMay(Date)
 
 تُرجع «صحيح» إذا وقع التاريخ المحدد من نوع تاريخ ووقت/تاريخ فقط في مايو.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsMorning" xml:space="preserve">
-    <value>IsMorning(الوقت)
+    <value>IsMorning(Time)
 
 تُرجع «صحيح» إذا وقع الوقت المحدد من قيمة تاريخ ووقت/وقت فقط بين 6:00 صباحًا و12:00 ظهرًا.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsNextHour" xml:space="preserve">
-    <value>IsNextHour(الوقت)
+    <value>IsNextHour(Time)
 
 تُرجع «صحيح» إذا وقع الوقت المحدد من قيمة تاريخ ووقت/وقت فقط ضمن الساعة التالية.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsNextMonth" xml:space="preserve">
-    <value>IsNextMonth(التاريخ)
+    <value>IsNextMonth(Date)
 
 تُرجع «صحيح» إذا وقع التاريخ المحدد من نوع تاريخ ووقت/تاريخ فقط في الشهر التالي.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsNextYear" xml:space="preserve">
-    <value>IsNextYear(التاريخ)
+    <value>IsNextYear(Date)
 
 تُرجع «صحيح» إذا وقع التاريخ المحدد من نوع تاريخ ووقت/تاريخ فقط في السنة التالية.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsNight" xml:space="preserve">
-    <value>IsNight(الوقت)
+    <value>IsNight(Time)
 
 تُرجع «صحيح» إذا وقع الوقت المحدد من قيمة تاريخ ووقت/وقت فقط بين 9:00 مساءً و9:00 صباحًا.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsNovember" xml:space="preserve">
-    <value>IsNovember(التاريخ)
+    <value>IsNovember(Date)
 
 تُرجع «صحيح» إذا وقع التاريخ المحدد من نوع تاريخ ووقت/تاريخ فقط في نوفمبر.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsNull_2" xml:space="preserve">
-    <value>IsNull(القيمة1, القيمة2)
+    <value>IsNull(Value1, Value2)
 
 تُرجع المعامل الثاني إذا كان المعامل الأول null، وإلا فتُرجع المعامل الأول.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsOctober" xml:space="preserve">
-    <value>IsOctober(التاريخ)
+    <value>IsOctober(Date)
 
 تُرجع «صحيح» إذا وقع التاريخ المحدد من نوع تاريخ ووقت/تاريخ فقط في أكتوبر.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsSameDay" xml:space="preserve">
-    <value>IsSameDay(التاريخ, التاريخ)
+    <value>IsSameDay(Date, Date)
 
 تُرجع «صحيح» إذا وقعت قيم التاريخ والوقت/التاريخ فقط المحددة في اليوم نفسه.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsSameHour" xml:space="preserve">
-    <value>IsSameHour(الوقت)
+    <value>IsSameHour(Time)
 
 تُرجع «صحيح» إذا وقع الوقت المحدد من قيمة تاريخ ووقت/وقت فقط ضمن الساعة نفسها.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsSameTime" xml:space="preserve">
-    <value>IsSameTime(الوقت)
+    <value>IsSameTime(Time)
 
 تُرجع «صحيح» إذا وافق الوقت المحدد من قيمة تاريخ ووقت/وقت فقط الوقت نفسه من اليوم (الساعة والدقيقة).</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsSeptember" xml:space="preserve">
-    <value>IsSeptember(التاريخ)
+    <value>IsSeptember(Date)
 
 تُرجع «صحيح» إذا وقع التاريخ المحدد من نوع تاريخ ووقت/تاريخ فقط في سبتمبر.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsThisHour" xml:space="preserve">
-    <value>IsThisHour(الوقت)
+    <value>IsThisHour(Time)
 
 تُرجع «صحيح» إذا وقع الوقت المحدد من قيمة تاريخ ووقت/وقت فقط ضمن الساعة الحالية.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsWorkTime" xml:space="preserve">
-    <value>IsWorkTime(الوقت)
+    <value>IsWorkTime(Time)
 
 تُرجع «صحيح» إذا وقع الوقت المحدد من قيمة تاريخ ووقت/وقت فقط ضمن وقت العمل.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsYearToDate" xml:space="preserve">
-    <value>IsYearToDate(التاريخ)
+    <value>IsYearToDate(Date)
 
 تُرجع «صحيح» إذا وقع التاريخ المحدد من نوع تاريخ ووقت/تاريخ فقط ضمن الفترة من بداية السنة حتى التاريخ الحالي (بدءًا من اليوم الأول من السنة الحالية وحتى التاريخ الحالي).</value>
     <comment>AI</comment>

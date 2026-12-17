@@ -269,7 +269,7 @@ Radyan cinsinden tanımlanan açının hiperbolik tanjantını döndürür.</com
   <data name="ExpressionEditorStringId.Function_Exp" xml:space="preserve">
     <value>Exp(Value)
 Belirtilen float ifade üstel değerini verir.</value>
-    <comment>Community:Exp(Değer)
+    <comment>Community:Exp(Value)
 
 Verilen kayan noktalı ifadenin üstel değerini döndürür.</comment>
   </data>
@@ -283,7 +283,7 @@ Verilen Value sayısının karekökünü döndürür.</comment>
   <data name="ExpressionEditorStringId.Function_Floor" xml:space="preserve">
     <value>Floor(Value)
 En büyük tamsayıyı döndürür belirtilen sayısal ifade küçük veya eşit.</value>
-    <comment>Community:Floor(Değer)
+    <comment>Community:Floor(Value)
 
 Verilen sayısal ifadeden küçük veya ona eşit olan en büyük tam sayıyı döndürür.</comment>
   </data>
@@ -388,9 +388,9 @@ String dizesinin başlangıcı StartString ile eşleşiyorsa Doğru, aksi takdir
   <data name="ExpressionEditorStringId.Function_EndsWith" xml:space="preserve">
     <value>EndsWith(String, SonString)
 Eğer SonString, String'in sonunda yer alıyorsa True döner. Yoksa False döner.</value>
-    <comment>Community:EndsWith(Dize, SonDize)
+    <comment>Community:EndsWith(String, EndString)
 
-Dize'nin sonu SonDize ile eşleşiyorsa Doğru döndürür; aksi takdirde Yanlış döndürülür.</comment>
+String'in sonu EndString ile eşleşiyorsa Doğru döndürür; aksi takdirde Yanlış döndürülür.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_Contains" xml:space="preserve">
     <value>Contains(String, SubString)
@@ -409,7 +409,7 @@ String değerinin başındaki ve sonundaki tüm BOŞLUK karakterlerini kaldırı
   <data name="ExpressionEditorStringId.Function_Len" xml:space="preserve">
     <value>Len(Value)
 Bir dize ya da nominal bir değişkeni depolamak için gereken bayt sayısını da içeren bir tamsayı karakter sayısını verir.</value>
-    <comment>Community:Len(Değer)
+    <comment>Community:Len(Value)
 
 Bir dizedeki karakter sayısını veya bir değişkeni depolamak için gereken nominal bayt sayısını içeren bir tamsayı döndürür.</comment>
   </data>
@@ -528,7 +528,7 @@ String1 dizesinin, SubString2 yerine String3 konulmuş bir kopyasını döndür�
   <data name="ExpressionEditorStringId.Function_Insert" xml:space="preserve">
     <value>Insert(String1, İlkPoizsyon, String2)
 String2'yi String1'in İlkPoizsyon'una ekler.</value>
-    <comment>Community:Insert(Dize1, BaşlangıçKonumu, Dize2)
+    <comment>Community:Replace(String1, StartPosition, String2)
 
 Dize2'yi BaşlangıçKonumu ile belirtilen konumda Dize1'e ekler.</comment>
   </data>
@@ -549,7 +549,7 @@ String dizesinden bir alt dize alır. Alt dize StartPosition konumundan başlar 
   <data name="ExpressionEditorStringId.Function_Iif" xml:space="preserve">
     <value>Iif(Ifade, DogruKesim, YanlisKesim)
 Eğer Ifade'nin mantıksal sonucu true ise DogruKesim'i, false ise YanlisKesim'i döner.</value>
-    <comment>Community:Iif(İlkKoşul, İlkKoşulDoğruDeğeri, ..., SonKoşul, SonKoşulDoğruDeğeri, YanlışDeğeri)
+    <comment>Community:Iif(FirstClause, FirstClauseTrueValue, ..., LastClause, LastClauseTrueValue, FalseValue)
 
 Doğru olan ilk mantıksal koşul için tanımlanan değeri veya bu koşulların hiçbiri Doğru değilse son değeri döndürür.
 
@@ -558,35 +558,35 @@ Bu işlev herhangi bir sayıda bağımsız değişken kabul edebilir.</comment>
   <data name="ExpressionEditorStringId.Function_IsNull" xml:space="preserve">
     <value>IsNull(Değer)
 Verilen değer NULL ise True döner.</value>
-    <comment>Community:IsNull(Değer)
+    <comment>Community:IsNull(Value)
 
 Belirtilen değer NULL ise Doğru döndürür.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsNullOrEmpty" xml:space="preserve">
     <value>IsNullOrEmpty(String)
 Verilen String NULL veya boş bir string ise True döner. Değilse False döner</value>
-    <comment>Community:IsNullOrEmpty(Dize)
+    <comment>Community:IsNullOrEmpty(String)
 
 Belirtilen dize nesnesi NULL veya boş bir dize ise Doğru, aksi takdirde Yanlış döndürür.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsThisWeek" xml:space="preserve">
     <value>IsThisWeek(TarihZaman)
 Verilen TarihZaman bu hafta içerisindeyse True döner.</value>
-    <comment>Community:IsThisWeek(Tarih)
+    <comment>Community:IsThisWeek(Date)
 
 Belirtilen tarih/saat veya tarih değeri bu hafta içindeyse Doğru döndürür.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsThisMonth" xml:space="preserve">
     <value>IsThisMonth(TarihZaman)
 Verilen TarihZaman bu ay içerisindeyse True döner.</value>
-    <comment>Community:IsThisMonth(Tarih)
+    <comment>Community:IsThisMonth(Date)
 
 Belirtilen tarih/saat veya tarih değeri bu ay içindeyse Doğru döndürür.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsThisYear" xml:space="preserve">
     <value>IsThisYear(TarihZaman)
 Verilen TarihZaman bu yıl içerisindeyse True döner.</value>
-    <comment>Community:IsThisYear(Tarih)
+    <comment>Community:IsThisYear(Date)
 
 Belirtilen tarih/saat veya tarih değeri bu yıl içindeyse Doğru döndürür.</comment>
   </data>
@@ -747,133 +747,133 @@ Belirtilen tarih/saat değerinden verilen süre kadar uzaklıkta olan bir tarih/
   <data name="ExpressionEditorStringId.Function_DateDiffDay" xml:space="preserve">
     <value>DateDiffDay(basTarih, sonTarih)
 İki null olmayan tarih arasındaki gün farkını döner.</value>
-    <comment>Community:DateDiffDay(BaşlangıçTarihi, BitişTarihi)
+    <comment>Community:DateDiffDay(StartDate, EndDate)
 
 Belirtilen iki tarih/saat veya yalnızca tarih değeri arasındaki gün cinsinden farklar.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateDiffHour" xml:space="preserve">
     <value>DateDiffHour(basTarih, sonTarih)
 İki null olmayan tarih arasındaki saat farkını döner.</value>
-    <comment>Community:DateDiffHour(BaşlangıçSaati, BitişSaati)
+    <comment>Community:DateDiffHour(StartTime, EndTime)
 
 Belirtilen iki tarih/saat veya yalnızca saat değeri arasındaki saat cinsinden fark. Dakikalar dikkate alınmaz.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateDiffMilliSecond" xml:space="preserve">
     <value>DateDiffMilliSecond(basTarih, sonTarih)
 İki null olmayan tarih arasındaki milisaniye farkını döner.</value>
-    <comment>Community:DateDiffMilliSecond(BaşlangıçSaati, BitişSaati)
+    <comment>Community:DateDiffMilliSecond(StartTime, EndTime)
 
 Null olamayan iki tarih/saat veya yalnızca saat değeri arasındaki milisaniye sınırlarının sayısını döndürür.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateDiffMinute" xml:space="preserve">
     <value>DateDiffMinute(basTarih, sonTarih)
 İki null olmayan tarih arasındaki dakika farkını döner.</value>
-    <comment>Community:DateDiffMinute(BaşlangıçSaati, BitişSaati)
+    <comment>Community:DateDiffMinute(StartTime, EndTime)
 
 Null olamayan iki tarih/saat veya yalnızca saat değeri arasındaki dakika sınırlarının sayısını döndürür.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateDiffMonth" xml:space="preserve">
     <value>DateDiffMonth(basTarih, sonTarih)
 İki null olmayan tarih arasındaki ay farkını döner.</value>
-    <comment>Community:DateDiffMonth(BaşlangıçTarihi, BitişTarihi)
+    <comment>Community:DateDiffMonth(StartDate, EndDate)
 
 Null olamayan iki tarih/saat veya yalnızca tarih değeri arasındaki ay sınırlarının sayısını döndürür.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateDiffSecond" xml:space="preserve">
     <value>DateDiffSecond(basTarih, sonTarih)
 İki null olmayan tarih arasındaki saniye farkını döner.</value>
-    <comment>Community:DateDiffSecond(BaşlangıçSaati, BitişSaati)
+    <comment>Community:DateDiffSecond(StartTime, EndTime)
 
 Null olamayan iki tarih/saat veya yalnızca saat değeri arasındaki saniye sınırlarının sayısını döndürür.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateDiffTick" xml:space="preserve">
     <value>DateDiffTick(basTarih, sonTarih)
 İki null olmayan tarih arasındaki an farkını döner.</value>
-    <comment>Community:DateDiffTick(BaşlangıçTarihi, BitişTarihi)
+    <comment>Community:DateDiffTick(StartDate, EndDate)
 
 Null olamayan iki tarih arasındaki zaman darbesi sınırlarının sayısını döndürür.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateDiffYear" xml:space="preserve">
     <value>DateDiffYear(basTarih, sonTarih)
 İki null olmayan tarih arasındaki yıl farkını döner.</value>
-    <comment>Community:DateDiffYear(BaşlangıçTarihi, BitişTarihi)
+    <comment>Community:DateDiffYear(StartDate, EndDate)
 
 Null olamayan iki tarih/saat veya yalnızca tarih değeri arasındaki yıl sınırlarının sayısını döndürür.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetDate" xml:space="preserve">
     <value>GetDate(TarihZaman)
 Verilen TarihZaman'dan Tarih alır</value>
-    <comment>Community:GetDate(Tarih)
+    <comment>Community:GetDate(Date)
 
 Belirtilen tarih/saat veya yalnızca tarih değerinden tarihi çıkarır.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetDay" xml:space="preserve">
     <value>GetDay(TarihZaman)
 Verilen TarihZaman'dan Gün alır</value>
-    <comment>Community:GetDay(Tarih)
+    <comment>Community:GetDay(Date)
 
 Belirtilen tarih/saat veya yalnızca tarih değerinden günü çıkarır.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetDayOfWeek" xml:space="preserve">
     <value>GetDayOfWeek(TarihZaman)
 Verilen TarihZaman'dan haftanın gününü alır</value>
-    <comment>Community:GetDayOfWeek(Tarih)
+    <comment>Community:GetDayOfWeek(Date)
 
 Belirtilen tarih/saat veya yalnızca tarih değerinden haftanın gününü çıkarır.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetDayOfYear" xml:space="preserve">
     <value>GetDayOfYear(TarihZaman)
 Verilen TarihZaman'dan yılın gününü alır</value>
-    <comment>Community:GetDayOfYear(Tarih)
+    <comment>Community:GetDayOfYear(Date)
 
 Belirtilen tarih/saat veya yalnızca tarih değerinden yılın gününü çıkarır.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetMilliSecond" xml:space="preserve">
     <value>GetMilliSecond(TarihZaman)
 Verilen TarihZaman'dan milisaniyeyi alır.</value>
-    <comment>Community:GetMilliSecond(Saat)
+    <comment>Community:GetMilliSecond(Time)
 
 Belirtilen tarih/saat veya yalnızca saat değerinden milisaniyeleri çıkarır.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetMinute" xml:space="preserve">
     <value>GetMinute(TarihZaman)
 Verilen TarihZaman'dan dakikayı alır.</value>
-    <comment>Community:GetMinute(Saat)
+    <comment>Community:GetMinute(Time)
 
 Belirtilen tarih/saat veya yalnızca saat değerinden dakikaları çıkarır.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetMonth" xml:space="preserve">
     <value>GetMonth(TarihZaman)
 Verilen TarihZaman'dan ayı alır.</value>
-    <comment>Community:GetMonth(Tarih)
+    <comment>Community:GetMonth(Date)
 
 Belirtilen tarih/saat veya yalnızca tarih değerinden ayı çıkarır.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetSecond" xml:space="preserve">
     <value>GetSecond(TarihZaman)
 Verilen TarihZaman'dan saniyeyi alır.</value>
-    <comment>Community:GetSecond(Saat)
+    <comment>Community:GetSecond(Time)
 
 Belirtilen tarih/saat veya yalnızca saat değerinden saniyeleri çıkarır.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetTimeOfDay" xml:space="preserve">
     <value>GetTimeOfDay(TarihZaman)
 Verilen TarihZaman'dan an olarak günün zamanını alır.</value>
-    <comment>Community:GetTimeOfDay(TarihSaat)
+    <comment>Community:GetTimeOfDay(DateTime)
 
 Belirtilen tarih/saat değerinden günün saatini zaman darbesi cinsinden çıkarır.</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetYear" xml:space="preserve">
     <value>GetYear(TarihZaman)
 Verilen TarihZaman'dan yılı alır.</value>
-    <comment>Community:GetYear(Tarih)
+    <comment>Community:GetYear(Date)
 
 Belirtilen tarih/saat veya yalnızca tarih değerinden yılı çıkarır</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetHour" xml:space="preserve">
     <value>GetHour(TarihZaman)
 Verilen TarihZaman'dan saati alır.</value>
-    <comment>Community:GetHour(Saat)
+    <comment>Community:GetHour(Time)
 
 Belirtilen tarih/saat veya yalnızca saat değerinden saati çıkarır.</comment>
   </data>
@@ -980,49 +980,49 @@ Belirtilen birden fazla çok değerli parametrenin değerlerinden bir tablo haz�
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateOnlyFromParts" xml:space="preserve">
-    <value>DateOnlyFromParts(Yıl, Ay, Gün)
+    <value>DateOnlyFromParts(Year, Month, Day)
 
 Belirtilen yıl, ay ve günden oluşturulan yalnızca tarih değerini döndürür.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateTimeFromParts3" xml:space="preserve">
-    <value>DateTimeFromParts(Yıl, Ay, Gün)
+    <value>DateTimeFromParts(Year, Month, Day)
 
 Belirtilen yıl, ay ve günden oluşturulan tarih değerini döndürür.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateTimeFromParts4" xml:space="preserve">
-    <value>DateTimeFromParts(Yıl, Ay, Gün, Saat)
+    <value>DateTimeFromParts(Year, Month, Day, Hour)
 
 Belirtilen yıl, ay, gün ve saatten oluşturulan tarih değerini döndürür.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateTimeFromParts5" xml:space="preserve">
-    <value>DateTimeFromParts(Yıl, Ay, Gün, Saat, Dakika)
+    <value>DateTimeFromParts(Year, Month, Day, Hour, Minute)
 
 Belirtilen yıl, ay, gün, saat ve dakikadan oluşturulan tarih değerini döndürür.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateTimeFromParts6" xml:space="preserve">
-    <value>DateTimeFromParts(Yıl, Ay, Gün, Saat, Dakika, Saniye)
+    <value>DateTimeFromParts(Year, Month, Day, Hour, Minute, Second)
 
 Belirtilen yıl, ay, gün, saat, dakika ve saniyeden oluşturulan tarih değerini döndürür.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateTimeOffsetFromParts8" xml:space="preserve">
-    <value>DateTimeOffsetFromParts(Yıl, Ay, Gün, Saat, Dakika, Saniye, Milisaniye, SaatFarkı)
+    <value>DateTimeOffsetFromParts(Year, Month, Day, Hour, Minute, Second, Millisecond, Offset)
 
 Belirtilen yıl, ay, gün, saat, dakika, saniye, milisaniye ve saat farkından oluşturulan saat farkı içeren tarih/saat değerini döndürür.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_DateTimeOffsetFromParts7" xml:space="preserve">
-    <value>DateTimeOffsetFromParts(Yıl, Ay, Gün, Saat, Dakika, Saniye, SaatFarkı)
+    <value>DateTimeOffsetFromParts(Year, Month, Day, Hour, Minute, Second, Offset)
 
 Belirtilen yıl, ay, gün, saat, dakika, saniye ve saat farkından oluşturulan saat farkı içeren tarih/saat değerini döndürür.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_FormatString" xml:space="preserve">
-    <value>FormatString(Biçim, Değer1, ... , DeğerN)
+    <value>FormatString(Format, Value1, ... , ValueN)
 
 Biçimlendirilmiş alan değerleriyle belirtilen dizeyi döndürür.
 Bu işlev herhangi bir sayıda bağımsız değişken kabul edebilir.
@@ -1033,43 +1033,43 @@ FormatString('{0} - {1:c}', [Column1], [Column2])</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetOffset" xml:space="preserve">
-    <value>GetOffset(SaatFarklıTarihSaat)
+    <value>GetOffset(DateTimeOffset)
 
 Belirtilen saat farkı içeren tarih/saat veya dize değerinden UTC farkını dakika cinsinden çıkarır.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetOffsetTimeSpan" xml:space="preserve">
-    <value>GetOffsetTimeSpan(SaatFarklıTarihSaat)
+    <value>GetOffsetTimeSpan(DateTimeOffset)
 
 Belirtilen saat farkı içeren tarih/saat veya dize değerinden UTC farkını süre olarak çıkarır.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetOffsetTimeSpan2" xml:space="preserve">
-    <value>GetOffsetTimeSpan(Saatler, Dakikalar)
+    <value>GetOffsetTimeSpan(Hours, Minutes)
 
 Belirtilen saat ve dakikalardan oluşturulan UTC farkını süre olarak döndürür.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_GetTime" xml:space="preserve">
-    <value>GetTime(Tarih)
+    <value>GetTime(Date)
 
 Belirtilen tarih/saat veya yalnızca saat değerinden saati çıkarır.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_InDateRange" xml:space="preserve">
-    <value>InDateRange(Tarih, BaşlangıçTarihi, BitişTarihi)
+    <value>InDateRange(Date, FromDate, ToDate)
 
 Belirtilen tarih, BaşlangıçTarihi ve BitişTarihi bağımsız değişkenleri arasındaki aralıktaysa Doğru döndürür.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_InRange" xml:space="preserve">
-    <value>InRange(Değer, BaşlangıçDeğeri, BitişDeğeri)
+    <value>InRange(Value, FromValue, ToValue)
 
 Belirtilen değer, BaşlangıçDeğeri ve BitişDeğeri bağımsız değişkenleri arasındaki aralıktaysa Doğru döndürür.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_InTimeRange" xml:space="preserve">
-    <value>InTimeRange(Saat, BaşlangıçSaati, BitişSaati)
+    <value>InTimeRange(Time, FromTime, ToTime)
 
 Aralığın gece yarısını aştığı durumlar da dahil olmak üzere, belirtilen saat BaşlangıçSaati ve BitişSaati bağımsız değişkenleri arasındaki aralıktaysa Doğru döndürür.</value>
     <comment>AI</comment>
@@ -1079,7 +1079,7 @@ Aralığın gece yarısını aştığı durumlar da dahil olmak üzere, belirtil
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Exception_InvalidGuidLiteral" xml:space="preserve">
-    <value>Geçersiz genel benzersiz tanımlayıcı değişmez değeri: "{0}".</value>
+    <value>Geçersiz GUID değişmez değeri: "{0}".</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Exception_InvalidCharacter" xml:space="preserve">
@@ -1091,199 +1091,199 @@ Aralığın gece yarısını aştığı durumlar da dahil olmak üzere, belirtil
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsAfternoon" xml:space="preserve">
-    <value>IsAfternoon(Saat)
+    <value>IsAfternoon(Time)
 
 Belirtilen tarih/saat veya saat değerindeki saat 12:00 ile 18:00 arasındaysa Doğru döndürür.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsApril" xml:space="preserve">
-    <value>IsApril(Tarih)
+    <value>IsApril(Date)
 
 Belirtilen tarih/saat veya tarih değeri nisan ayındaysa Doğru döndürür.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsAugust" xml:space="preserve">
-    <value>IsAugust(Tarih)
+    <value>IsAugust(Date)
 
 Belirtilen tarih/saat veya tarih değeri ağustos ayındaysa Doğru döndürür.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsDecember" xml:space="preserve">
-    <value>IsDecember(Tarih)
+    <value>IsDecember(Date)
 
 Belirtilen tarih/saat veya tarih değeri aralık ayındaysa Doğru döndürür.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsEvening" xml:space="preserve">
-    <value>IsEvening(Saat)
+    <value>IsEvening(Time)
 
 Belirtilen tarih/saat veya saat değerindeki saat 18:00 ile 21:00 arasındaysa Doğru döndürür.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsFebruary" xml:space="preserve">
-    <value>IsFebruary(Tarih)
+    <value>IsFebruary(Date)
 
 Belirtilen tarih/saat veya tarih değeri şubat ayındaysa Doğru döndürür.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsFreeTime" xml:space="preserve">
-    <value>IsFreeTime(Saat)
+    <value>IsFreeTime(Time)
 
 Belirtilen tarih/saat veya saat değerindeki saat mesai dışı zamana denk geliyorsa Doğru döndürür.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsJanuary" xml:space="preserve">
-    <value>IsJanuary(Tarih)
+    <value>IsJanuary(Date)
 
 Belirtilen tarih/saat veya tarih değeri ocak ayındaysa Doğru döndürür.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsJuly" xml:space="preserve">
-    <value>IsJuly(Tarih)
+    <value>IsJuly(Date)
 
 Belirtilen tarih/saat veya tarih değeri temmuz ayındaysa Doğru döndürür.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsJune" xml:space="preserve">
-    <value>IsJune(Tarih)
+    <value>IsJune(Date)
 
 Belirtilen tarih/saat veya tarih değeri haziran ayındaysa Doğru döndürür.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsLastHour" xml:space="preserve">
-    <value>IsLastHour(Saat)
+    <value>IsLastHour(Time)
 
 Belirtilen tarih/saat veya saat değerindeki saat bir önceki saat aralığındaysa Doğru döndürür.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsLastMonth" xml:space="preserve">
-    <value>IsLastMonth(Tarih)
+    <value>IsLastMonth(Date)
 
 Belirtilen tarih/saat veya tarih değeri önceki ay içindeyse Doğru döndürür.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsLastYear" xml:space="preserve">
-    <value>IsLastYear(Tarih)
+    <value>IsLastYear(Date)
 
 Belirtilen tarih/saat veya tarih değeri önceki yıl içindeyse Doğru döndürür.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsLunchTime" xml:space="preserve">
-    <value>IsLunchTime(Saat)
+    <value>IsLunchTime(Time)
 
 Belirtilen tarih/saat veya saat değerindeki saat öğle yemeği saatleri içindeyse Doğru döndürür.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsMarch" xml:space="preserve">
-    <value>IsMarch(Tarih)
+    <value>IsMarch(Date)
 
 Belirtilen tarih/saat veya tarih değeri mart ayındaysa Doğru döndürür.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsMay" xml:space="preserve">
-    <value>IsMay(Tarih)
+    <value>IsMay(Date)
 
 Belirtilen tarih/saat veya tarih değeri mayıs ayındaysa Doğru döndürür.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsMorning" xml:space="preserve">
-    <value>IsMorning(Saat)
+    <value>IsMorning(Time)
 
 Belirtilen tarih/saat veya saat değerindeki saat 06:00 ile 12:00 arasındaysa Doğru döndürür.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsNextHour" xml:space="preserve">
-    <value>IsNextHour(Saat)
+    <value>IsNextHour(Time)
 
 Belirtilen tarih/saat veya saat değerindeki saat bir sonraki saat aralığındaysa Doğru döndürür.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsNextMonth" xml:space="preserve">
-    <value>IsNextMonth(Tarih)
+    <value>IsNextMonth(Date)
 
 Belirtilen tarih/saat veya tarih değeri sonraki ay içindeyse Doğru döndürür.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsNextYear" xml:space="preserve">
-    <value>IsNextYear(Tarih)
+    <value>IsNextYear(Date)
 
 Belirtilen tarih/saat veya tarih değeri sonraki yıl içindeyse Doğru döndürür.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsNight" xml:space="preserve">
-    <value>IsNight(Saat)
+    <value>IsNight(Time)
 
 Belirtilen tarih/saat veya saat değerindeki saat 21:00 ile 09:00 arasındaysa Doğru döndürür.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsNovember" xml:space="preserve">
-    <value>IsNovember(Tarih)
+    <value>IsNovember(Date)
 
 Belirtilen tarih/saat veya tarih değeri kasım ayındaysa Doğru döndürür.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsNull_2" xml:space="preserve">
-    <value>IsNull(Değer1, Değer2)
+    <value>IsNull(Value1, Value2)
 
 İlk işlenen null ise ikinci işleneni, aksi takdirde ilk işleneni döndürür.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsOctober" xml:space="preserve">
-    <value>IsOctober(Tarih)
+    <value>IsOctober(Date)
 
 Belirtilen tarih/saat veya tarih değeri ekim ayındaysa Doğru döndürür.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsSameDay" xml:space="preserve">
-    <value>IsSameDay(Tarih, Tarih)
+    <value>IsSameDay(Date, Date)
 
 Belirtilen tarih/saat veya tarih değerleri aynı gün içindeyse Doğru döndürür.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsSameHour" xml:space="preserve">
-    <value>IsSameHour(Saat)
+    <value>IsSameHour(Time)
 
 Belirtilen tarih/saat veya saat değerindeki saat aynı saat aralığındaysa Doğru döndürür.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsSameTime" xml:space="preserve">
-    <value>IsSameTime(Saat)
+    <value>IsSameTime(Time)
 
 Belirtilen tarih/saat veya saat değerindeki saat günün aynı saatine (saat ve dakika) denk geliyorsa Doğru döndürür.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsSeptember" xml:space="preserve">
-    <value>IsSeptember(Tarih)
+    <value>IsSeptember(Date)
 
 Belirtilen tarih/saat veya tarih değeri eylül ayındaysa Doğru döndürür.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsThisHour" xml:space="preserve">
-    <value>IsThisHour(Saat)
+    <value>IsThisHour(Time)
 
 Belirtilen tarih/saat veya saat değerindeki saat bu saat aralığındaysa Doğru döndürür.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsWorkTime" xml:space="preserve">
-    <value>IsWorkTime(Saat)
+    <value>IsWorkTime(Time)
 
 Belirtilen tarih/saat veya saat değerindeki saat çalışma saatleri içindeyse Doğru döndürür.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_IsYearToDate" xml:space="preserve">
-    <value>IsYearToDate(Tarih)
+    <value>IsYearToDate(Date)
 
 Belirtilen tarih/saat veya tarih değeri yılbaşından bugüne kadar olan dönem (bu yılın ilk gününden başlayıp bugünün tarihine kadar devam eden dönem) içindeyse Doğru döndürür.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_Join" xml:space="preserve">
-    <value>Join(Koleksiyon)
+    <value>Join(Collection)
 
 Belirtilen koleksiyonun öğelerini aralarına virgül ekleyerek birleştirir.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_Join_2" xml:space="preserve">
-    <value>Join(Koleksiyon, Ayırıcı)
+    <value>Join(Collection, Separator)
 
 Belirtilen koleksiyonun öğelerini aralarında belirtilen ayırıcıyı kullanarak birleştirir.</value>
     <comment>AI</comment>
@@ -1435,7 +1435,7 @@ Bir yıl önceki güne karşılık gelen bir tarih/saat değeri döndürür.</va
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Exception_MalformedGuidLiteral" xml:space="preserve">
-    <value>Hatalı biçimlendirilmiş genel benzersiz tanımlayıcı değişmezi: kapanış "{0}" eksik.</value>
+    <value>Hatalı biçimlendirilmiş GUID değişmezi: kapanış "{0}" eksik.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Exception_MalformedProperty" xml:space="preserve">
@@ -1443,7 +1443,7 @@ Bir yıl önceki güne karşılık gelen bir tarih/saat değeri döndürür.</va
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Exception_MalformedStringLiteral" xml:space="preserve">
-    <value>Hatalı biçimlendirilmiş sabit değerli dize: kapanış "{0}" eksik.</value>
+    <value>Hatalı biçimlendirilmiş dize değişmezi: kapanış "{0}" eksik.</value>
     <comment>AI</comment>
   </data>
   <data name="ExpressionEditorStringId.Function_OutOfTimeRange" xml:space="preserve">

@@ -1,5 +1,5 @@
 using System.Windows.Forms;
 
-namespace DevExpress.Utils.UI.DXImageEditor {
+namespace DevExpress.Utils.UI {
     public class DXFontEditorForm : Form {}
 }

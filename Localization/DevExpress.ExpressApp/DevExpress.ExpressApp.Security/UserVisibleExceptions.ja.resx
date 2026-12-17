@@ -119,26 +119,59 @@
   </resheader>
   <data name="LastAdmin" xml:space="preserve">
     <value>{0}' ユーザーはシステムの最後の管理者です。管理者権限を失効できません。</value>
+    <comment>Community:ユーザー '{0}' はシステム内に残る唯一の管理者です。管理者権限を取り消すことはできません。</comment>
   </data>
   <data name="LoginFailed" xml:space="preserve">
     <value>{0}' のログインに失敗しました。{1}</value>
+    <comment>Community:'{0}' のログインに失敗しました。 {1}</comment>
   </data>
   <data name="NewPasswordIsEqualToOldPassword" xml:space="preserve">
     <value>新しいパスワードは古いパスワードと同じです。</value>
+    <comment>Approved</comment>
   </data>
   <data name="OldPasswordIsWrong" xml:space="preserve">
     <value>古いパスワードが間違っています。</value>
+    <comment>Community:古いパスワードが正しくありません。</comment>
   </data>
   <data name="PasswordsAreDifferent" xml:space="preserve">
     <value>パスワードが異なっています。</value>
+    <comment>Community:パスワードが一致しません。</comment>
   </data>
   <data name="RetypeTheInformation" xml:space="preserve">
     <value>ユーザー名を再確認の上、大文字と小文字を区別してパスワードを入力してください。</value>
+    <comment>Community:ユーザー名が正しいことを確認し、大文字と小文字を正しく区別してパスワードを再入力してください。</comment>
   </data>
   <data name="UserNameIsEmpty" xml:space="preserve">
     <value>ユーザー名を空にできません。</value>
+    <comment>Community:ユーザー名を空にすることはできません。</comment>
   </data>
   <data name="UnableToReadCurrentUserData" xml:space="preserve">
     <value>'{0}' ユーザーのパスワードを変更するための権限が不足しています。ユーザーは、ユーザーのデータの読み取りと変更の権限を持つ必要があります。</value>
+    <comment>Community:ユーザー '{0}' のパスワードを変更するための権限が不足しています。このユーザーには、少なくとも自身のデータを読み取り、保存されているパスワードを変更する権限が必要です。</comment>
+  </data>
+  <data name="UserIsNotActive" xml:space="preserve">
+    <value>'{0}' は有効ではありません。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="UserLockout" xml:space="preserve">
+    <value>ログインの失敗回数が多すぎます。{0} 秒後にもう一度お試しください。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AuthenticationTypeIsNotAllowed" xml:space="preserve">
+    <value>認証の種類 {0} ではログインできません。別の認証の種類を使用するか、管理者にお問い合わせください。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="MiddleTierServer_ServerError" xml:space="preserve">
+    <value>Middle Tier Security サーバーは要求を処理できません。詳細については、サーバーのログを確認してください。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="MiddleTierServer_UnableToConnect" xml:space="preserve">
+    <value>Middle Tier Security サーバーに接続できません。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="MiddleTierServer_UnableToConnect_Debug" xml:space="preserve">
+    <value>Middle Tier Security サーバーに接続できません。Middle Tier Security サーバーが開発者のコンピューター上にある場合は、アプリケーションとともに起動するようにサーバーが構成されていることを確認してください。 
+詳細については、ドキュメントを参照してください：https://docs.devexpress.com/eXpressAppFramework/404390。</value>
+    <comment>AI</comment>
   </data>
 </root>

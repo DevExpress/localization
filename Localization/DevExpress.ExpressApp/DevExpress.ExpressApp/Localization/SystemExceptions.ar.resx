@@ -187,11 +187,11 @@
   </data>
   <data name="UnableToFindADetailViewForType" xml:space="preserve">
     <value>قادر على العثور على طريقة عرض تفاصيل لنوع الكائن '{0}'</value>
-    <comment>Community:يتعذر العثور على عرض تفاصيل لنوع العنصر '{0}'</comment>
+    <comment>Community:يتعذر العثور على عرض تفاصيل لنوع الكائن '{0}'</comment>
   </data>
   <data name="UnableToFindAListViewForType" xml:space="preserve">
     <value>قادر على إيجاد طريقة لعرض قائمة نوع الكائن '{0}'</value>
-    <comment>Community:يتعذر العثور على عرض قائمة لنوع العنصر '{0}'</comment>
+    <comment>Community:يتعذر العثور على عرض قائمة لنوع الكائن '{0}'</comment>
   </data>
   <data name="UnableToFindPropertyInType" xml:space="preserve">
     <value>قادر على العثور على الخاصية '{0}' في نوع '{1}'</value>
@@ -203,7 +203,7 @@
   </data>
   <data name="UnableToInitializeFileDataProperty" xml:space="preserve">
     <value>قادر على تهيئة الخاصية {0} في الكائن {1}، نظراً لأن هذه الخاصية للقراءة فقط، أو نوع {2} لا يحتوي على منشئ افتراضي، أو لم يكن لديك أذونات إنشاء فإنه</value>
-    <comment>Community:يتعذر تهيئة الخاصية {0} في العنصر {1}، لأن هذه الخاصية للقراءة فقط، أو لأن النوع {2} لا يحتوي على مُنشئ افتراضي، أو لأنك لا تملك أذونات إنشائه</comment>
+    <comment>Community:يتعذر تهيئة الخاصية {0} في الكائن {1}، لأن هذه الخاصية للقراءة فقط، أو لأن النوع {2} لا يحتوي على دالة إنشائية افتراضية، أو لأنك لا تملك أذونات إنشائه</comment>
   </data>
   <data name="UnableToSetReadOnlyProperty" xml:space="preserve">
     <value>قادر على تعيين الخاصية readonly '{0}'</value>
@@ -337,11 +337,11 @@
   </data>
   <data name="CannotProcessTheRequestedUrl" xml:space="preserve">
     <value>لا يمكن معالجة url المطلوب</value>
-    <comment>Community:لا يمكن معالجة عنوان موقع الويب المطلوب</comment>
+    <comment>Community:لا يمكن معالجة عنوان URL المطلوب</comment>
   </data>
   <data name="CannotProcessTheRequestedUrlActionItemWasNotFound" xml:space="preserve">
     <value>لا يمكن معالجة url المطلوب، عمل العنصر '{0}' لم يتم العثور على</value>
-    <comment>Community:لا يمكن معالجة عنوان موقع الويب المطلوب، لم يتم العثور على عنصر الإجراء '{0}'</comment>
+    <comment>Community:لا يمكن معالجة عنوان URL المطلوب، لم يتم العثور على عنصر الإجراء '{0}'</comment>
   </data>
   <data name="CannotReadDictionaryFromResource" xml:space="preserve">
     <value>لا يمكن قراءة قاموس من '{0}' الموارد '{1}' الجمعية</value>
@@ -459,10 +459,6 @@
     <value>يجب استخدام الأسلوب '{0}'</value>
     <comment>AI</comment>
   </data>
-  <data name="NodeContainsDuplicatedChildNodes" xml:space="preserve">
-    <value>تحتوي العقدة '{0}' على عقدتين تابعتين تحملان القيمة '{1}' في سمة المفتاح. \r\n  العقدة1: '{2}'\r\n  العقدة2: '{3}'</value>
-    <comment>AI</comment>
-  </data>
   <data name="NodeWasNotFound" xml:space="preserve">
     <value>لم يتم العثور على العقدة '{0}'</value>
     <comment>AI</comment>
@@ -560,7 +556,7 @@
     <comment>AI</comment>
   </data>
   <data name="UnableToCast" xml:space="preserve">
-    <value>يتعذر تحويل عنصر من النوع '{0}' إلى النوع '{1}'</value>
+    <value>يتعذر تحويل كائن من النوع '{0}' إلى النوع '{1}'</value>
     <comment>AI</comment>
   </data>
   <data name="UnableToChangeChildrenOfNodeDueItIsLocked" xml:space="preserve">
@@ -583,8 +579,32 @@
     <value>يتعذر إنشاء ObjectSpace. dataLayer مرجع فارغ أو connectionString فارغة</value>
     <comment>AI</comment>
   </data>
-  <data name="CannotAccessCollectionCollectionSourceIsBeingIntialized" xml:space="preserve">
-    <value>لا يمكنك الوصول إلى الخاصية Collection لأن مصدر المجموعة قيد التهيئة الآن. قد يحدث هذا الخطأ، على سبيل المثال، عند محاولة الوصول إلى الخاصية Collection في الأسلوب OnActivated ضمن ViewController. لتجنب هذا الخطأ، يجب الوصول إلى الخاصية Collection في وقت لاحق، بعد اكتمال تهيئة مصدر المجموعة. وأفضل طريقة لذلك هي معالجة الحدث CollectionChanged. يرجى الرجوع إلى وثائق المنتج للحصول على معلومات أكثر تفصيلًا عن هذه الفئات والأساليب. إذا لم يساعد ذلك، فيرجى الاتصال بفريق الدعم لدينا على https://supportcenter.devexpress.com/</value>
+  <data name="CannotFindTheMemberWithinTheClass" xml:space="preserve">
+    <value>لا يمكن العثور على العضو '{0}' داخل الفئة '{1}'</value>
+    <comment>AI</comment>
+  </data>
+  <data name="SharedPartIncorrectRegistration" xml:space="preserve">
+    <value>الواجهة '{0}' مسجلة كجزء مشترك. يجب أن تكون هناك واجهة واحدة على الأقل ترث منها وتكون مسجلة ككيان.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="TenantNotFound" xml:space="preserve">
+    <value>المستأجر '{0}' غير موجود.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="ValidationCannotFindTheAssociatedMemberInTargetClassForCollectionProperty" xml:space="preserve">
+    <value>خاصية المجموعة {0} في الفئة {1} ليس لها عضو مرتبط في فئة الكائن المستهدف {2}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="InfiniteRecursionDetectedInGenerateColumns" xml:space="preserve">
+    <value>تم اكتشاف إعادة استدعاء ذاتي لا نهائية عند إنشاء أعمدة عرض القائمة للفئة '{0}'. يتجاوز عدد مستويات التداخل الحد البالغ {1} (المحدد باستخدام الخاصية MaxRecursionDepth). يُرجى التحقق من بنية نموذج البيانات.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="InvalidStreamDataException" xml:space="preserve">
+    <value>خطأ في تحميل ذاكرة التخزين المؤقت. اتصل بالمسؤول للحصول على مزيد من التفاصيل.</value>
+    <comment>AI</comment>
+  </data>
+  <data name="CustomPersistentPropertiesAreNotSupported" xml:space="preserve">
+    <value>الخصائص المخصصة المستديمة (المعرّفة في نموذج التطبيق أو مباشرةً في نظام TypesInfo) غير مدعومة للنوع '{0}'.</value>
     <comment>AI</comment>
   </data>
 </root>

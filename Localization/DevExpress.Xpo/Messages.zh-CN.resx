@@ -232,7 +232,7 @@
   </data>
   <data name="ConnectionProvider_KeysAutogenerationNonSupportedTypeException" xml:space="preserve">
     <value>密匙自动产生并仅支持Int32和Guid数据类型.类类型: '{0}'</value>
-    <comment>Community:不支持为类类型“{0}”自动生成键。仅支持 32 位整数、64 位整数和全局唯一标识符数据类型。</comment>
+    <comment>Community:不支持为类类型“{0}”自动生成键。仅支持 Int32、Int64 和 Guid 数据类型。</comment>
   </data>
   <data name="Session_DifferentObjectsWithSameKey" xml:space="preserve">
     <value>不同对象拥有了相同的关键字</value>
@@ -358,12 +358,6 @@
     <value>XPCollection 不是设计或初始化模式时不能更改属性 '{0}'。</value>
     <comment>Community:{1} 不处于设计或初始化模式时，无法更改属性“{0}”。</comment>
   </data>
-  <data name="CriteriaAnalizer_EmptyJoinOperandId" xml:space="preserve">
-    <value>JoinOperandId 是空的。</value>
-  </data>
-  <data name="CriteriaAnalizer_NullJoinClassInfo" xml:space="preserve">
-    <value>JoinClassInfo 为空值。</value>
-  </data>
   <data name="DataView_ReferenceMembersWithCompoundKeyAreNotSupported" xml:space="preserve">
     <value>具有结构成员的类不受支持。</value>
     <comment>Community:不支持具有结构体成员的类。</comment>
@@ -456,9 +450,6 @@
     <value>会话处于 CommitChangesToDataLayerInner 状态时，不能修改对象。</value>
     <comment>Community:会话处于 CommitChangesToDataLayerInner 状态时，无法修改对象。</comment>
   </data>
-  <data name="View_AtLeastOneFetchProperptyShouldBeDefined" xml:space="preserve">
-    <value>应将至少一个属性定义为读取。</value>
-  </data>
   <data name="Async_CanChangeProperties" xml:space="preserve">
     <value>是不可能更改 InstantFeedback 源属性，当它已经由网格使用。</value>
     <comment>Community:InstantFeedback 源已被网格使用时，无法更改其属性。</comment>
@@ -506,15 +497,6 @@
   <data name="Session_UnexpectedState" xml:space="preserve">
     <value>指定的会话状态。不支持 {0}。</value>
     <comment>Community:不支持指定的 SessionState.{0}。</comment>
-  </data>
-  <data name="ConnectionProvider_TheAutoIncrementedKeyWithX0TypeIsNotSuppor" xml:space="preserve">
-    <value>自动递增键和 '{0}' 为 '{1}' 不支持类型</value>
-  </data>
-  <data name="CriteriaAnalizer_ClassesAreNotAssignable" xml:space="preserve">
-    <value>类 '{0}' 和 '{1}' 不可相互转让。</value>
-  </data>
-  <data name="CriteriaAnalizer_TopLevelAggregateNotSupported" xml:space="preserve">
-    <value>顶级聚合不能用于条件。</value>
   </data>
   <data name="DirectSQL_WrongColumnCount" xml:space="preserve">
     <value>设置行的结果中的列数和目标行不匹配。</value>
@@ -729,7 +711,7 @@
     <comment>AI</comment>
   </data>
   <data name="CriteriaAnalyzer_PathNotFound" xml:space="preserve">
-    <value>无法查找到路径 {0}-&gt;{1}。</value>
+    <value>找不到路径 {0}-&gt;{1}。</value>
     <comment>AI</comment>
   </data>
   <data name="PersistentAliasExpander_NonPersistentCriteriaThisValueMember" xml:space="preserve">
@@ -877,7 +859,7 @@
     <comment>AI</comment>
   </data>
   <data name="Metadata_SuppressSuspiciousMemberInheritanceCheckError" xml:space="preserve">
-    <value>成员 '{0}.{1}' 及其属性 '{2}' 已被忽略。基类 '{3}' 中已声明同名成员。若要抑制此异常，请将 DevExpress.Xpo.Metadata.ReflectionClassInfo.SuppressSuspiciousMemberInheritanceCheck 设置为 True。</value>
+    <value>成员 '{0}.{1}' 及其特性 '{2}' 已被忽略。基类 '{3}' 中已声明同名成员。若要抑制此异常，请将 DevExpress.Xpo.Metadata.ReflectionClassInfo.SuppressSuspiciousMemberInheritanceCheck 设置为 True。</value>
     <comment>AI</comment>
   </data>
   <data name="ObjectLayer_MemberNotFound" xml:space="preserve">
@@ -893,7 +875,7 @@
     <comment>AI</comment>
   </data>
   <data name="Metadata_NullableAttributeNotApplicable" xml:space="preserve">
-    <value>Nullable 属性不能应用于类 {1} 的成员 {0}，因为该成员不可持久化、使用了别名、使用了多对多别名，或具有对象引用类型。</value>
+    <value>Nullable 特性不能应用于类 {1} 的成员 {0}，因为该成员不可持久化、使用了别名、使用了多对多别名，或具有对象引用类型。</value>
     <comment>AI</comment>
   </data>
   <data name="NestedSession_NotCloneable" xml:space="preserve">
@@ -1025,11 +1007,11 @@
     <comment>AI</comment>
   </data>
   <data name="Metadata_FetchOnlyAttributeNotApplicable" xml:space="preserve">
-    <value>FetchOnly 编程元素属性不能应用于 {0}.{1}，因为目标成员不可持久化、使用了别名、使用了多对多别名、是键，或属于嵌套结构。</value>
+    <value>FetchOnly 特性不能应用于 {0}.{1}，因为目标成员不可持久化、使用了别名、使用了多对多别名、是键，或属于嵌套结构。</value>
     <comment>AI</comment>
   </data>
   <data name="Metadata_FetchOnlyAttributeNotApplicableToReference" xml:space="preserve">
-    <value>FetchOnly 编程元素属性不能应用于 {0}.{1}，因为目标成员为引用类型。</value>
+    <value>FetchOnly 特性不能应用于 {0}.{1}，因为目标成员为引用类型。</value>
     <comment>AI</comment>
   </data>
   <data name="Collections_GeneralPurposeCollectionInsteadOfRefCollection" xml:space="preserve">
@@ -1065,7 +1047,7 @@
     <comment>AI</comment>
   </data>
   <data name="Metadata_ConverterOnKeyOrReference" xml:space="preserve">
-    <value>ValueConverter 属性不能应用于表示对象键或对其他对象的引用的属性 '{0}.{1}'。</value>
+    <value>ValueConverter 特性不能应用于表示对象键或对其他对象的引用的属性 '{0}.{1}'。</value>
     <comment>AI</comment>
   </data>
   <data name="LinqToXpo_WithDeletedOptionNotSupported" xml:space="preserve">
@@ -1089,7 +1071,7 @@
     <comment>AI</comment>
   </data>
   <data name="CriteriaAnalyzer_NullTransitionMemberInfo" xml:space="preserve">
-    <value>转换 MemberInfo 为空引用。</value>
+    <value>过渡 MemberInfo 为空引用。</value>
     <comment>AI</comment>
   </data>
   <data name="ServiceCollectionExtensions_NoConstructor" xml:space="preserve">

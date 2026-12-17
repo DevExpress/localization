@@ -124,19 +124,19 @@
   <data name="Log10.Description" xml:space="preserve">
     <value>Log10(值)
 返回值基于10的对数</value>
-    <comment>Community:Log10(数值)
+    <comment>Community:Log10(Value)
 返回指定数值以 10 为底的对数。</comment>
   </data>
   <data name="AddMinutes.Description" xml:space="preserve">
     <value>AddMinutes(日期时间,分钟数)
 返回从日期时间经过用户设置的分钟数后的时间</value>
-    <comment>Community:AddMinutes(日期/时间, 分钟数)
+    <comment>Community:AddMinutes(DateTime, MinutesCount)
 返回相对于指定日期/时间偏移指定分钟数的日期/时间值。</comment>
   </data>
   <data name="Sqr.Description" xml:space="preserve">
     <value>Sqr(Value)
 返回给定数值开平方后的值。</value>
-    <comment>Community:Sqr(值)
+    <comment>Community:Sqr(Value)
 返回给定数的平方根。</comment>
   </data>
   <data name="GreaterOrEqual.Description" xml:space="preserve">
@@ -155,13 +155,13 @@
   <data name="ToFloat.Description" xml:space="preserve">
     <value>ToFloat(Value)
 转换为等效的32位单精度浮点数的值</value>
-    <comment>Community:ToFloat(值)
+    <comment>Community:ToFloat(Value)
 将值转换为等效的 32 位单精度浮点数。</comment>
   </data>
   <data name="Sign.Description" xml:space="preserve">
     <value>Sign(Value)
 返回给定Value值的符号。若Value为正数或0，则返回1，否则返回-1.</value>
-    <comment>Community:Sign(值)
+    <comment>Community:Sign(Value)
 返回给定表达式的符号：正（+1）、零（0）或负（-1）。</comment>
   </data>
   <data name="GetHour.Description" xml:space="preserve">
@@ -191,18 +191,18 @@
   <data name="Concat.Description" xml:space="preserve">
     <value>Concat(字符串1, ... , 字符串N)
 返回由字符串1到字符串N链接后的字符串</value>
-    <comment>Community:Concat(字符串1, ... , 字符串N)
+    <comment>Community:Concat(String1, ... , StringN)
 返回一个字符串值，其中包含当前字符串与任意其他字符串的连接结果。</comment>
   </data>
   <data name="Cos.Description" xml:space="preserve">
     <value>Cos(值)返回当前值的余弦函数</value>
-    <comment>Community:Cos(值)
+    <comment>Community:Cos(Value)
 返回以弧度表示的角度的余弦值。</comment>
   </data>
   <data name="PadLeft3Param.Description" xml:space="preserve">
     <value>PadLeft(字符串, 长度, 字符)
 左对齐字符串，并填充指定长度的设置字符</value>
-    <comment>Community:PadLeft(字符串, 长度, 字符)
+    <comment>Community:PadLeft(String, Length, Char)
 将指定字符串中的字符左对齐，并在其左侧填充指定字符，直至达到指定总长度。</comment>
   </data>
   <data name="ExistsAggregate.Description" xml:space="preserve">
@@ -239,7 +239,7 @@
   <data name="Lower.Description" xml:space="preserve">
     <value>Lower(字符串)
 返回字符串的小写字符串</value>
-    <comment>Community:Lower(字符串)
+    <comment>Community:Lower(String)
 返回转换为小写的字符串。</comment>
   </data>
   <data name="Operators.Text" xml:space="preserve">
@@ -299,19 +299,19 @@
   <data name="Len.Description" xml:space="preserve">
     <value>Len(值)
 返回当前值的长度</value>
-    <comment>Community:Len(值)
+    <comment>Community:Len(Value)
 返回一个整数，表示字符串中的字符数或存储变量所需的名义字节数。</comment>
   </data>
   <data name="Trim.Description" xml:space="preserve">
     <value>Trim(字符串)
 移除字符串起始和结尾空白</value>
-    <comment>Community:Trim(字符串)
+    <comment>Community:Trim(String)
 删除字符串开头和结尾的所有空格字符。</comment>
   </data>
   <data name="BigMul.Description" xml:space="preserve">
     <value>BigMul(值1, 值2)
 返回一个包含两个32-bit 数的Int64数</value>
-    <comment>Community:BigMul(值1, 值2)
+    <comment>Community:BigMul(Value1, Value2)
 返回一个64位整数，其中包含两个指定32位数的完整乘积。</comment>
   </data>
   <data name="GetMinute.Description" xml:space="preserve">
@@ -327,7 +327,7 @@
   <data name="PadRight.Description" xml:space="preserve">
     <value>PadRight(字符串, 长度)
 右对齐字符串，填充指定长度的空白字符</value>
-    <comment>Community:PadRight(字符串, 长度)
+    <comment>Community:PadRight(String, Length)
 将指定字符串中的字符右对齐，并在其左侧填充空白字符，直至达到指定总长度。</comment>
   </data>
   <data name="Floor.Description" xml:space="preserve">
@@ -339,13 +339,13 @@
   <data name="Exp.Description" xml:space="preserve">
     <value>Exp(值)
 根据浮点数表达式返回指定值</value>
-    <comment>Community:Exp(值)
+    <comment>Community:Exp(Value)
 返回给定浮点表达式的指数函数值。</comment>
   </data>
   <data name="AddYears.Description" xml:space="preserve">
     <value>AddYears(日期时间, 年数)
 返回从日期时间经过用户设置的年数后的时间</value>
-    <comment>Community:AddYears(日期/时间, 年数)
+    <comment>Community:AddYears(DateTime, YearsCount)
 返回相对于指定日期/时间偏移指定年数的日期/时间值。</comment>
   </data>
   <data name="ToStr.Description" xml:space="preserve">
@@ -366,7 +366,7 @@
     <value>字段信息 标题: {1}
  字段类型为: {2}</value>
     <comment>Community:字段信息
-标签：{1}
+标题：{1}
 此字段的类型为：{2}</comment>
   </data>
   <data name="DateDiffMinute.Description" xml:space="preserve">
@@ -394,18 +394,18 @@
   <data name="Atn2.Description" xml:space="preserve">
     <value>Atn2(值1, 值2)
 返回反正切函数值为两个值的商的角度值</value>
-    <comment>Community:Atn2(值1, 值2)
+    <comment>Community:Atn2(Value1, Value2)
 返回以弧度表示的角度，其正切值为两个指定数的商。</comment>
   </data>
   <data name="Sin.Description" xml:space="preserve">
     <value>Sin(值)返回值的正弦值</value>
-    <comment>Community:Sin(值)
+    <comment>Community:Sin(Value)
 返回以弧度表示的角度的正弦值。</comment>
   </data>
   <data name="AddDays.Description" xml:space="preserve">
     <value>AddDays(日期时间, 天数)
 返回从日期时间经过用户设定天数后的时间</value>
-    <comment>Community:AddDays(日期/时间, 天数)
+    <comment>Community:AddDays(DateTime, DaysCount)
 返回相对于指定日期/时间偏移指定天数的日期/时间值。</comment>
   </data>
   <data name="LocalDateTimeLastWeek.Description" xml:space="preserve">
@@ -420,13 +420,13 @@
   </data>
   <data name="IsNull.Description" xml:space="preserve">
     <value>IsNull(值)如果值为空，则返回True</value>
-    <comment>Community:IsNull(值)
+    <comment>Community:IsNull(Value)
 如果指定值为 NULL，则返回真。</comment>
   </data>
   <data name="CharIndex.Description" xml:space="preserve">
     <value>CharIndex(字符串1, 字符串2)
 返回字符串2在字符串1中的起始位置</value>
-    <comment>Community:CharIndex(字符串1, 字符串2)
+    <comment>Community:CharIndex(String1, String2)
 从字符位置0搜索到字符串末尾，返回字符串1在字符串2中的起始位置。</comment>
   </data>
   <data name="GetDay.Description" xml:space="preserve">
@@ -441,12 +441,12 @@
   </data>
   <data name="IsThisMonth.Description" xml:space="preserve">
     <value>IsThisMonth(DateTime)如果当前日期在当前月份 返回True</value>
-    <comment>Community:IsThisMonth(日期/时间)
+    <comment>Community:IsThisMonth(DateTime)
 如果指定日期在本月，则返回真。</comment>
   </data>
   <data name="IsThisWeek.Description" xml:space="preserve">
     <value>IsThisWeek(DateTime)如果当前日期在当前周 返回True</value>
-    <comment>Community:IsThisWeek(日期/时间)
+    <comment>Community:IsThisWeek(DateTime)
 如果指定日期在本周，则返回真。</comment>
   </data>
   <data name="Insert.Description" xml:space="preserve">
@@ -478,12 +478,12 @@
   </data>
   <data name="IsNullOrEmpty.Description" xml:space="preserve">
     <value>IsNullOrEmpty(字符串)如果字符串为空或无字符串，则返回True，否则返回False</value>
-    <comment>Community:IsNullOrEmpty(字符串)
+    <comment>Community:IsNullOrEmpty(String)
 如果指定字符串对象为 NULL 或空字符串，则返回真；否则返回假。</comment>
   </data>
   <data name="Round.Description" xml:space="preserve">
     <value>Round(值)返回最接近给定值的整数值</value>
-    <comment>Community:Round(值)
+    <comment>Community:Round(Value)
 将给定值舍入到最接近的整数。</comment>
   </data>
   <data name="DateDiffDay.Description" xml:space="preserve">
@@ -495,12 +495,12 @@
   <data name="Ascii.Description" xml:space="preserve">
     <value>Ascii(字符串)
 返回当前字符串的Ascii码</value>
-    <comment>Community:Ascii(字符串)
+    <comment>Community:Ascii(String)
 返回字符表达式中最左侧字符的 ASCII 码值。</comment>
   </data>
   <data name="Log2Param.Description" xml:space="preserve">
     <value>Log(值, 基数)返回值的指定基数的对数</value>
-    <comment>Community:Log(数值, 底数)
+    <comment>Community:Log(Value, Base)
 返回指定数值以指定底数为底的对数。</comment>
   </data>
   <data name="Or.Description" xml:space="preserve">
@@ -509,13 +509,13 @@
   </data>
   <data name="IsThisYear.Description" xml:space="preserve">
     <value>IsThisYear(DateTime)如果当前日期在当前年内 返回True</value>
-    <comment>Community:IsThisYear(日期/时间)
+    <comment>Community:IsThisYear(DateTime)
 如果指定日期在本年，则返回真。</comment>
   </data>
   <data name="Char.Description" xml:space="preserve">
     <value>Char(数值)
 将指定的Ascii码数值转换为字符</value>
-    <comment>Community:Char(数值)
+    <comment>Community:Char(Number)
 将整数 ASCII 码转换为字符。</comment>
   </data>
   <data name="DateDiffSecond.Description" xml:space="preserve">
@@ -535,13 +535,13 @@
   <data name="Atn.Description" xml:space="preserve">
     <value>Atn(值)
 返回当前值的反正切函数值</value>
-    <comment>Community:Atn(值)
+    <comment>Community:Atn(Value)
 返回一个数的反正切值（以弧度表示的角度，其正切值为给定的浮点表达式）。</comment>
   </data>
   <data name="AddMilliSeconds.Description" xml:space="preserve">
     <value>AddMilliSeconds(日期时间, 毫秒数)
 返回从日期时间经过用户设定的毫秒数后的时间</value>
-    <comment>Community:AddMilliSeconds(日期/时间, 毫秒数)
+    <comment>Community:AddMilliSeconds(DateTime, MilliSecondsCount)
 返回相对于指定日期/时间偏移指定毫秒数的日期/时间值。</comment>
   </data>
   <data name="GetTimeOfDay.Description" xml:space="preserve">
@@ -563,7 +563,7 @@
   <data name="Tan.Description" xml:space="preserve">
     <value>Tan(值)
 返回正切值</value>
-    <comment>Community:Tan(值)
+    <comment>Community:Tan(Value)
 返回以弧度表示的角度的正切值。</comment>
   </data>
   <data name="LessOrEqual.Description" xml:space="preserve">
@@ -577,7 +577,7 @@
   <data name="DateDiffTick.Description" xml:space="preserve">
     <value>DateDiffTick(开始日期, 结束日期)
 返回开始日期到结束日期的临界计时周期数</value>
-    <comment>Community:DateDiffTick(开始日期, 结束日期)
+    <comment>Community:DateDiffTick(startDate, endDate)
 返回两个不可为空的日期之间跨越的计时周期边界数。</comment>
   </data>
   <data name="Tanh.Description" xml:space="preserve">
@@ -596,13 +596,13 @@
   </data>
   <data name="MinAggregate.Description" xml:space="preserve">
     <value>Min(Value)返回集合中的最小表达式</value>
-    <comment>Community:Min(值)
+    <comment>Community:Min(Value)
 返回集合中表达式值的最小值。</comment>
   </data>
   <data name="PadRight3Param.Description" xml:space="preserve">
     <value>PadRightPadLeft(字符串, 长度, 字符)
 右对齐字符串，并填充指定长度的设置字符</value>
-    <comment>Community:PadRight(字符串, 长度, 字符)
+    <comment>Community:PadRight(String, Length, Char)
 将指定字符串中的字符右对齐，并在其左侧填充指定字符，直至达到指定总长度。</comment>
   </data>
   <data name="UnboundColumn.Caption" xml:space="preserve">
@@ -611,23 +611,23 @@
   </data>
   <data name="AvgAggregate.Description" xml:space="preserve">
     <value>Avg(Value)返回集合的平均值</value>
-    <comment>Community:Avg(值)
+    <comment>Community:Avg(Value)
 计算集合中各值的平均值。</comment>
   </data>
   <data name="Replace.Description" xml:space="preserve">
     <value>Replace(字符串, 子字符串2, 字符串3)返回字符串中子字符串2被字符串3替换的字符串</value>
-    <comment>Community:Replace(字符串, 子字符串2, 字符串3)
+    <comment>Community:Replace(String, SubString2, String3)
 返回字符串1的副本，其中的子字符串2已被替换为字符串3。</comment>
   </data>
   <data name="AddHours.Description" xml:space="preserve">
     <value>AddHours(日期时间, 小时数)
 返回从日期时间经过用户设定小时数后的时间</value>
-    <comment>Community:AddHours(日期/时间, 小时数)
+    <comment>Community:AddHours(DateTime, HoursCount)
 返回相对于指定日期/时间偏移指定小时数的日期/时间值。</comment>
   </data>
   <data name="Reverse.Description" xml:space="preserve">
     <value>Reverse(字符串)反转字符串</value>
-    <comment>Community:Reverse(字符串)
+    <comment>Community:Reverse(String)
 反转字符串中元素的顺序。</comment>
   </data>
   <data name="GetDate.Description" xml:space="preserve">
@@ -639,7 +639,7 @@
   <data name="AddTimeSpan.Description" xml:space="preserve">
     <value>AddTimeSpan(日期时间, 时间间隔)
 返回从日期时间经过用户设置的时间间隔后的时间</value>
-    <comment>Community:AddTimeSpan(日期/时间, 时间间隔)
+    <comment>Community:AddTimeSpan(DateTime, TimeSpan)
 返回相对于指定日期/时间偏移给定时间间隔的日期/时间值。</comment>
   </data>
   <data name="BitwiseAnd.Description" xml:space="preserve">
@@ -659,13 +659,13 @@
   <data name="ToLong.Description" xml:space="preserve">
     <value>ToLong(Value)
 转换只为Long型</value>
-    <comment>Community:ToLong(值)
+    <comment>Community:ToLong(Value)
 将值转换为等效的 64 位带符号整数。</comment>
   </data>
   <data name="AddSeconds.Description" xml:space="preserve">
     <value>AddSeconds(日期时间, 秒数)
 返回从日期时间经过用户设置的秒数后的时间</value>
-    <comment>Community:AddSeconds(日期/时间, 秒数)
+    <comment>Community:AddSeconds(DateTime, SecondsCount)
 返回相对于指定日期/时间偏移指定秒数的日期/时间值。</comment>
   </data>
   <data name="Parameters Description Prefix" xml:space="preserve">
@@ -674,7 +674,7 @@
   </data>
   <data name="Ceiling.Description" xml:space="preserve">
     <value>Ceiling(值)返回大于或等于给定值的整数</value>
-    <comment>Community:Ceiling(值)
+    <comment>Community:Ceiling(Value)
 返回大于或等于给定数值表达式的最小整数。</comment>
   </data>
   <data name="GetSecond.Description" xml:space="preserve">
@@ -686,31 +686,31 @@
   <data name="CharIndex3Param.Description" xml:space="preserve">
     <value>CharIndex(字符串1, 字符串2, 开始位置)
 返回字符串2在字符串1中的其实位置，开始位置从用户指定的开始位置算起</value>
-    <comment>Community:CharIndex(字符串1, 字符串2, 起始位置)
+    <comment>Community:CharIndex(String1, String2, StartLocation)
 从起始位置指定的字符位置搜索到字符串末尾，返回字符串1在字符串2中的起始位置。</comment>
   </data>
   <data name="Asin.Description" xml:space="preserve">
     <value>Asin(值)
 返回当前值的反正弦函数值</value>
-    <comment>Community:Asin(值)
+    <comment>Community:Asin(Value)
 返回一个数的反正弦值（以弧度表示的角度，其正弦等于给定浮点表达式的值）。</comment>
   </data>
   <data name="Round2Param.Description" xml:space="preserve">
     <value>Round(值, 有效位数)
 返回最接近给定值的整数值，或精确到小数点指定位数</value>
-    <comment>Community:Round(值, 精度)
+    <comment>Community:Round(Value, Precision)
 将给定值舍入为最接近的整数，或按指定的小数位数进行舍入。</comment>
   </data>
   <data name="AddTicks.Description" xml:space="preserve">
     <value>AddTicks(日期时间, 时间的计时周期数)
 返回从日期时间到用户设置的计时周期数后的时间</value>
-    <comment>Community:AddTicks(日期/时间, 计时周期数)
+    <comment>Community:AddTicks(DateTime, TicksCount)
 返回相对于指定日期/时间偏移指定计时周期数的日期/时间值。</comment>
   </data>
   <data name="Substring3param.Description" xml:space="preserve">
     <value>Substring(字符串,起始位置, 长度)
 返回从指定字符串的指定起始位置开始截取指定长度的字符串</value>
-    <comment>Community:Substring(字符串, 起始位置, 长度)
+    <comment>Community:Substring(String, StartPosition, Length)
 从字符串中提取子字符串。子字符串从起始位置开始，长度为指定长度。</comment>
   </data>
   <data name="Condition.Caption" xml:space="preserve">
@@ -720,24 +720,24 @@
   <data name="ToDecimal.Description" xml:space="preserve">
     <value>ToDecimal(值)
 Converts Value to an equivalent decimal number.</value>
-    <comment>Community:ToDecimal(值)
+    <comment>Community:ToDecimal(Value)
 将值转换为等效的小数。</comment>
   </data>
   <data name="Max.Description" xml:space="preserve">
     <value>Max(值1, 值2)返回指定值的最大值</value>
-    <comment>Community:Max(值1, 值2)
+    <comment>Community:Max(Value1, Value2)
 返回指定值中的最大值。</comment>
   </data>
   <data name="Substring2param.Description" xml:space="preserve">
     <value>Substring(字符串, 起始位置)
 返回从起始位置截取指定字符串的字符串</value>
-    <comment>Community:Substring(字符串, 起始位置)
+    <comment>Community:Substring(String, StartPosition)
 从字符串中提取子字符串。子字符串从起始位置开始。</comment>
   </data>
   <data name="Acos.Description" xml:space="preserve">
     <value>Acos(值)
 返回给定值的反余弦函数值</value>
-    <comment>Community:Acos(值)
+    <comment>Community:Acos(Value)
 返回一个数的反余弦值（以弧度表示的角度，其余弦等于给定浮点表达式的值）。</comment>
   </data>
   <data name="GetDayOfYear.Description" xml:space="preserve">
@@ -766,7 +766,7 @@ Converts Value to an equivalent decimal number.</value>
   </data>
   <data name="SumAggregate.Description" xml:space="preserve">
     <value>Sum(值)返回集合中所有表达式的值的总和</value>
-    <comment>Community:Sum(值)
+    <comment>Community:Sum(Value)
 返回集合中所有表达式值的总和。</comment>
   </data>
   <data name="Like.Description" xml:space="preserve">
@@ -776,7 +776,7 @@ Converts Value to an equivalent decimal number.</value>
   <data name="Power.Description" xml:space="preserve">
     <value>Power(值, 幂)
 返回值的指定幂数</value>
-    <comment>Community:Power(值, 指数)
+    <comment>Community:Power(Value, Power)
 返回指定数的指定次幂。</comment>
   </data>
   <data name="Fields.Text" xml:space="preserve">
@@ -790,18 +790,18 @@ Converts Value to an equivalent decimal number.</value>
   <data name="Log.Description" xml:space="preserve">
     <value>Log(值)
 返回值的自然对数</value>
-    <comment>Community:Log(数值)
+    <comment>Community:Log(Value)
 返回指定数值的自然对数。</comment>
   </data>
   <data name="Sinh.Description" xml:space="preserve">
     <value>Sinh(值)
 返回值的双曲正弦值</value>
-    <comment>Community:Sinh(值)
+    <comment>Community:Sinh(Value)
 返回以弧度表示的角度的双曲正弦值。</comment>
   </data>
   <data name="MaxAggregate.Description" xml:space="preserve">
     <value>Max(值)返回集合中的最大值</value>
-    <comment>Community:Max(值)
+    <comment>Community:Max(Value)
 返回集合中表达式值的最大值。</comment>
   </data>
   <data name="Greater.Description" xml:space="preserve">
@@ -824,7 +824,7 @@ Converts Value to an equivalent decimal number.</value>
   </data>
   <data name="StartsWith.Description" xml:space="preserve">
     <value>StartsWith(字符串, 开始字符)如果字符串以开始字符开头，则返回True，否则返回False</value>
-    <comment>Community:StartsWith(字符串, 起始字符串)
+    <comment>Community:StartsWith(String, StartString)
 如果字符串的开头与起始字符串匹配，则返回真；否则返回假。</comment>
   </data>
   <data name="GetMonth.Description" xml:space="preserve">
@@ -851,7 +851,7 @@ Converts Value to an equivalent decimal number.</value>
   <data name="Contains.Description" xml:space="preserve">
     <value>Contains(字符串, 子字符串)
 如果字符串包含子字符串则返回True，否则返回False</value>
-    <comment>Community:Contains(字符串, 子字符串)
+    <comment>Community:Contains(String, SubString)
 如果子字符串出现在字符串中，则返回真；否则返回假。</comment>
   </data>
   <data name="DateDiffHour.Description" xml:space="preserve">
@@ -867,7 +867,7 @@ Converts Value to an equivalent decimal number.</value>
   <data name="Abs.Description" xml:space="preserve">
     <value>Abs(值)
 返回给定值的绝对值</value>
-    <comment>Community:Abs(值)
+    <comment>Community:Abs(Value)
 返回给定数值表达式的绝对值，即非负值。</comment>
   </data>
   <data name="LocalDateTimeNextMonth.Description" xml:space="preserve">
@@ -878,7 +878,7 @@ Converts Value to an equivalent decimal number.</value>
   <data name="AddMonths.Description" xml:space="preserve">
     <value>AddMonths(日期时间, 月数)
 返回从日期时间经过用户设置的月数后的时间</value>
-    <comment>Community:AddMonths(日期/时间, 月数)
+    <comment>Community:AddMonths(DateTime, MonthsCount)
 返回相对于指定日期/时间偏移指定月数的日期/时间值。</comment>
   </data>
   <data name="Iif.Description" xml:space="preserve">
@@ -895,13 +895,13 @@ Converts Value to an equivalent decimal number.</value>
   <data name="PadLeft.Description" xml:space="preserve">
     <value>PadLeft(字符串, 长度)
 左对齐字符串，填充指定长度的空白字符</value>
-    <comment>Community:PadLeft(字符串, 长度)
+    <comment>Community:PadLeft(String, Length)
 将指定字符串中的字符左对齐，并在其左侧填充空白字符，直至达到指定总长度。</comment>
   </data>
   <data name="Min.Description" xml:space="preserve">
     <value>Min(值1, 值2)
 返回指定值的最小值</value>
-    <comment>Community:Min(值1, 值2)
+    <comment>Community:Min(Value1, Value2)
 返回指定值中的最小值。</comment>
   </data>
   <data name="Condition.Text" xml:space="preserve">
@@ -910,7 +910,7 @@ Converts Value to an equivalent decimal number.</value>
   </data>
   <data name="Cosh.Description" xml:space="preserve">
     <value>Cosh(值)返回当前值的双曲余弦值</value>
-    <comment>Community:Cosh(值)
+    <comment>Community:Cosh(Value)
 返回以弧度表示的角度的双曲余弦值。</comment>
   </data>
   <data name="Not.Description" xml:space="preserve">
@@ -934,7 +934,7 @@ Converts Value to an equivalent decimal number.</value>
     <comment>Approved</comment>
   </data>
   <data name="ConvertToTimeZone.Description" xml:space="preserve">
-    <value>ConvertToTimeZone(带偏移量的日期/时间, 字符串)
+    <value>ConvertToTimeZone(DateTimeOffset, String)
 将带偏移量的日期/时间值转换为指定时区中的对应值。</value>
     <comment>AI</comment>
   </data>
@@ -944,12 +944,12 @@ Converts Value to an equivalent decimal number.</value>
     <comment>AI</comment>
   </data>
   <data name="DateTimeFromParts3.Description" xml:space="preserve">
-    <value>DateTimeFromParts(年, 月, 日)
+    <value>DateTimeFromParts(Year, Month, Day)
 返回由指定的年、月和日构造的日期和时间值。</value>
     <comment>AI</comment>
   </data>
   <data name="DateTimeFromParts5.Description" xml:space="preserve">
-    <value>DateTimeFromParts(年, 月, 日, 时, 分)
+    <value>DateTimeFromParts(Year, Month, Day, Hour, Minute)
 返回由指定的年、月、日、时和分构造的日期和时间值。</value>
     <comment>AI</comment>
   </data>
@@ -964,12 +964,12 @@ Converts Value to an equivalent decimal number.</value>
     <comment>AI</comment>
   </data>
   <data name="DateTimeOffsetFromParts8.Description" xml:space="preserve">
-    <value>DateTimeOffsetFromParts(年, 月, 日, 时, 分, 秒, 毫秒, 偏移量)
+    <value>DateTimeOffsetFromParts(Year, Month, Day, Hour, Minute, Second, Millisecond, Offset)
 返回由指定的年、月、日、时、分、秒、毫秒和偏移量构造的带偏移量的日期和时间值。</value>
     <comment>AI</comment>
   </data>
   <data name="DateTimeOffsetFromParts7.Description" xml:space="preserve">
-    <value>DateTimeOffsetFromParts(年, 月, 日, 时, 分, 秒, 偏移量)
+    <value>DateTimeOffsetFromParts(Year, Month, Day, Hour, Minute, Second, Offset)
 返回由指定的年、月、日、时、分、秒和偏移量构造的带偏移量的日期和时间值。</value>
     <comment>AI</comment>
   </data>
@@ -1013,92 +1013,92 @@ Converts Value to an equivalent decimal number.</value>
     <comment>AI</comment>
   </data>
   <data name="IsApril.Description" xml:space="preserve">
-    <value>IsApril(日期/时间)
+    <value>IsApril(DateTime)
 如果指定日期在 4 月，则返回真。</value>
     <comment>AI</comment>
   </data>
   <data name="IsAugust.Description" xml:space="preserve">
-    <value>IsAugust(日期/时间)
+    <value>IsAugust(DateTime)
 如果指定日期在 8 月，则返回真。</value>
     <comment>AI</comment>
   </data>
   <data name="IsDecember.Description" xml:space="preserve">
-    <value>IsDecember(日期/时间)
+    <value>IsDecember(DateTime)
 如果指定日期在 12 月，则返回真。</value>
     <comment>AI</comment>
   </data>
   <data name="IsFebruary.Description" xml:space="preserve">
-    <value>IsFebruary(日期/时间)
+    <value>IsFebruary(DateTime)
 如果指定日期在 2 月，则返回真。</value>
     <comment>AI</comment>
   </data>
   <data name="IsJanuary.Description" xml:space="preserve">
-    <value>IsJanuary(日期/时间)
+    <value>IsJanuary(DateTime)
 如果指定日期在 1 月，则返回真。</value>
     <comment>AI</comment>
   </data>
   <data name="IsJuly.Description" xml:space="preserve">
-    <value>IsJuly(日期/时间)
+    <value>IsJuly(DateTime)
 如果指定日期在 7 月，则返回真。</value>
     <comment>AI</comment>
   </data>
   <data name="IsJune.Description" xml:space="preserve">
-    <value>IsJune(日期/时间)
+    <value>IsJune(DateTime)
 如果指定日期在 6 月，则返回真。</value>
     <comment>AI</comment>
   </data>
   <data name="IsLastMonth.Description" xml:space="preserve">
-    <value>IsLastMonth(日期/时间)
+    <value>IsLastMonth(DateTime)
 如果指定日期在上个月，则返回真。</value>
     <comment>AI</comment>
   </data>
   <data name="IsLastYear.Description" xml:space="preserve">
-    <value>IsLastYear(日期/时间)
+    <value>IsLastYear(DateTime)
 如果指定日期在上一年，则返回真。</value>
     <comment>AI</comment>
   </data>
   <data name="IsMarch.Description" xml:space="preserve">
-    <value>IsMarch(日期/时间)
+    <value>IsMarch(DateTime)
 如果指定日期在 3 月，则返回真。</value>
     <comment>AI</comment>
   </data>
   <data name="IsMay.Description" xml:space="preserve">
-    <value>IsMay(日期/时间)
+    <value>IsMay(DateTime)
 如果指定日期在 5 月，则返回真。</value>
     <comment>AI</comment>
   </data>
   <data name="IsNextMonth.Description" xml:space="preserve">
-    <value>IsNextMonth(日期/时间)
+    <value>IsNextMonth(DateTime)
 如果指定日期在下个月，则返回真。</value>
     <comment>AI</comment>
   </data>
   <data name="IsNextYear.Description" xml:space="preserve">
-    <value>IsNextYear(日期/时间)
+    <value>IsNextYear(DateTime)
 如果指定日期在下一年，则返回真。</value>
     <comment>AI</comment>
   </data>
   <data name="IsNovember.Description" xml:space="preserve">
-    <value>IsNovember(日期/时间)
+    <value>IsNovember(DateTime)
 如果指定日期在 11 月，则返回真。</value>
     <comment>AI</comment>
   </data>
   <data name="IsOctober.Description" xml:space="preserve">
-    <value>IsOctober(日期/时间)
+    <value>IsOctober(DateTime)
 如果指定日期在 10 月，则返回真。</value>
     <comment>AI</comment>
   </data>
   <data name="IsSameDay.Description" xml:space="preserve">
-    <value>IsSameDay(日期/时间, 日期/时间)
+    <value>IsSameDay(DateTime, DateTime)
 如果指定的日期/时间值在同一天内，则返回真。</value>
     <comment>AI</comment>
   </data>
   <data name="IsSeptember.Description" xml:space="preserve">
-    <value>IsSeptember(日期/时间)
+    <value>IsSeptember(DateTime)
 如果指定日期在 9 月，则返回真。</value>
     <comment>AI</comment>
   </data>
   <data name="IsYearToDate.Description" xml:space="preserve">
-    <value>IsYearToDate(日期/时间)
+    <value>IsYearToDate(DateTime)
 如果指定日期在年初至今的期间内（从当前年的第一天开始，持续到当前日期），则返回真。</value>
     <comment>AI</comment>
   </data>
@@ -1218,22 +1218,22 @@ Converts Value to an equivalent decimal number.</value>
     <comment>AI</comment>
   </data>
   <data name="OutOfTimeRange.Description" xml:space="preserve">
-    <value>OutOfTimeRange(时间, 起始时间, 结束时间)
+    <value>OutOfTimeRange(Time, FromTime, ToTime)
 如果指定时间位于起始时间和结束时间参数之间的范围之外，则返回真，包括该范围跨越午夜的情况。</value>
     <comment>AI</comment>
   </data>
   <data name="Remove2Param.Description" xml:space="preserve">
-    <value>Remove(字符串, 起始位置)
+    <value>Remove(String, StartPosition)
 从指定位置开始，删除此实例中的所有字符。</value>
     <comment>AI</comment>
   </data>
   <data name="Remove3Param.Description" xml:space="preserve">
-    <value>Remove(字符串, 起始位置, 长度)
+    <value>Remove(String, StartPosition, Length)
 从指定位置开始，删除此实例中指定数量的字符。</value>
     <comment>AI</comment>
   </data>
   <data name="SwitchOffset.Description" xml:space="preserve">
-    <value>SwitchOffset(带时区偏移的日期时间, 偏移量)
+    <value>SwitchOffset(DateTimeOffset, Offset)
 返回一个带时区偏移的日期时间值，其时区偏移量已从存储的偏移量更改为指定的新偏移量。</value>
     <comment>AI</comment>
   </data>
@@ -1247,7 +1247,7 @@ Converts Value to an equivalent decimal number.</value>
     <comment>AI</comment>
   </data>
   <data name="ToDateTimeOffset.Description" xml:space="preserve">
-    <value>ToDateTimeOffset(值, 偏移量)
+    <value>ToDateTimeOffset(Value, Offset)
 将日期/时间值转换为带偏移量的日期/时间值。将原始日期和时间指定为值。将偏移量指定为整数（以分钟为单位）或字符串（如 '+04:00'）。要在更改偏移量或时区时保持同一时刻，请使用 SwitchOffset() 或 ConvertToTimeZone()。</value>
     <comment>AI</comment>
   </data>

@@ -119,70 +119,98 @@
   </resheader>
   <data name="ActionIsNotSingleChoiceAction" xml:space="preserve">
     <value>{0}' 操作を '{1}' 操作コンテナに登録できません。'{0}' 操作は '{2}' タイプではありません。</value>
+    <comment>Community:アクション '{0}' をアクション コンテナー '{1}' に登録できません。アクション '{0}' は型 '{2}' ではありません。</comment>
   </data>
   <data name="ApplicationUpdateError" xml:space="preserve">
     <value>更新が正常に完了しました。ただし、データベース バージョンはアプリケーション バージョンより新しいままです。システム管理者にご連絡ください。</value>
+    <comment>Community:更新は正常に完了しました。ただし、データベースのバージョンは依然としてアプリケーションのバージョンよりも高いままです。システム管理者にお問い合わせください。</comment>
   </data>
   <data name="CircularReference" xml:space="preserve">
     <value>この操作は循環参照しているため完了できません。</value>
+    <comment>Community:循環参照が発生するため、この操作を完了できません。</comment>
   </data>
   <data name="CriteriaEditorsDataTypeIsNull" xml:space="preserve">
     <value>基準を作成したいオブジェクト タイプを指定してください。</value>
+    <comment>Community:抽出条件を作成する対象のオブジェクト型を指定してください。</comment>
   </data>
   <data name="FieldValueSizeExceedsMaxLength" xml:space="preserve">
     <value>このフィールド値の最大の長さは {0} です。</value>
+    <comment>Community:このフィールド値の長さは {0} を超えることはできません</comment>
   </data>
   <data name="LogonAttemptsAmountedToLimitWin" xml:space="preserve">
     <value>ログインに3回失敗したため、アプリケーションを閉じます。ログインの詳細については、システム管理者にご連絡ください。</value>
+    <comment>Community:ログインに3回失敗したため、アプリケーションを終了します。ログイン情報について管理者に問い合わせることをご検討ください。</comment>
   </data>
   <data name="MaskValidationErrorMessage" xml:space="preserve">
     <value>未登録記号の入力</value>
-  </data>
-  <data name="MessageWarningTitle" xml:space="preserve">
-    <value>警告</value>
+    <comment>Community:入力文字が不足しています</comment>
   </data>
   <data name="ObjectAccessPermissionCannotBeEmpty" xml:space="preserve">
     <value>Object Type' フィールドは空にできません。また、1つ以上のアクセス フィールドは None と異なる値を持つ必要があります。</value>
+    <comment>Community:'オブジェクト型' 項目は空にできません。また、少なくとも1つのアクセス項目に「なし」以外の値を指定する必要があります。</comment>
   </data>
   <data name="ObjectToSaveWasChanged" xml:space="preserve">
     <value>保存しようとしているオブジェクトは別のユーザーに変更されました。データを更新してください。</value>
+    <comment>Community:保存しようとしているオブジェクトは、別のユーザーによって変更されました。データを最新の情報に更新してください。</comment>
   </data>
   <data name="RequestedObjectHasBeenDeleted" xml:space="preserve">
     <value>データが削除されたため、読み取り専用モードで表示しています。</value>
+    <comment>Community:データは削除されたため、読み取り専用モードで表示されています。</comment>
   </data>
   <data name="RequestedObjectIsNotFound" xml:space="preserve">
     <value>要求されたオブジェクトは見つからないため処理できません。</value>
+    <comment>Community:要求されたオブジェクトが見つからないため、処理できません。</comment>
   </data>
   <data name="SimultaneousChangeDataMessage" xml:space="preserve">
     <value>別々のウィンドウ / ビューで同じ情報を同時変更しようとしています:\n
 {0}\n
 1つのウィンドウ / ビューのみで変更を保存できます。</value>
+    <comment>Community:警告：異なるウィンドウ/ビューで同じ情報が同時に変更されていることが検出されました：\n
+{0}\n
+変更を保存できるのは、1つのウィンドウ/ビューのみです。</comment>
   </data>
   <data name="SimultaneousChangeDataMessageItem" xml:space="preserve">
     <value> - '{0}' ウィンドウ / ビュー ({1}), '{2}' オブジェクト ({3})</value>
+    <comment>Community: - ウィンドウ/ビュー '{0}' ({1}), オブジェクト '{2}' ({3})</comment>
   </data>
   <data name="SystemExceptionMessageFormat" xml:space="preserve">
     <value>番号 {0} のエラーが発生しました。\r\nエラー メッセージ: {1}</value>
+    <comment>Community:エラー番号 {0} のエラーが発生しました。\r\nエラーメッセージ：{1}</comment>
   </data>
   <data name="TheFollowingErrorOccurred" xml:space="preserve">
     <value>次のエラーが発生しました:</value>
+    <comment>Community:次のエラーが発生しました：</comment>
   </data>
   <data name="UserFriendlyConnectionFailedException" xml:space="preserve">
     <value>データベースに接続できませんでした。システム管理者にお問い合わせください。</value>
+    <comment>Community:データベースへの接続に失敗しました。システム管理者にお問い合わせください。</comment>
   </data>
   <data name="UserFriendlySqlException" xml:space="preserve">
     <value>データベースへ接続する際にエラーが発生しました。システム管理者にお問い合わせください。</value>
+    <comment>Community:データベースへの接続中にエラーが発生しました。システム管理者にお問い合わせください。</comment>
   </data>
   <data name="CannotLoadUserSettingsFromFile" xml:space="preserve">
     <value>Model.xafml ファイルのユーザー設定を読み込みできません。</value>
+    <comment>Community:Model.xafml ファイルからユーザー設定を読み込めません。</comment>
   </data>
   <data name="UserSettingsFailureSuggestion" xml:space="preserve">
     <value>この失敗に関する詳細については、ログ ファイルを参照してください。もし質問等がありましたら、アドミニストレータに連絡してください。</value>
+    <comment>Community:この失敗の原因の詳細については、ログファイルを参照してください。さらに支援が必要な場合は、管理者にお問い合わせください。</comment>
   </data>
   <data name="CannotLoadUserSettingsFromTheDatabase" xml:space="preserve">
     <value>データベースのユーザー設定を読み込みできません。</value>
+    <comment>Community:データベースからユーザー設定を読み込めません。</comment>
   </data>
   <data name="CannotSaveUserSettingsToTheDatabase" xml:space="preserve">
     <value>ユーザー設定をデータベースに保存できません。</value>
+    <comment>Community:データベースにユーザー設定を保存できません。</comment>
+  </data>
+  <data name="AsyncOperationInProgress" xml:space="preserve">
+    <value>操作が中止されました。非同期操作が進行中です。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="ResearchTheErrorDetailsBelow" xml:space="preserve">
+    <value>以下の問題の詳細を調べてください</value>
+    <comment>AI</comment>
   </data>
 </root>

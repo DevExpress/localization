@@ -125,9 +125,6 @@
     <value>عملية ارتكاب محظور بموجب قواعد التحقق من الصحة-</value>
     <comment>Community:تحظر قواعد الأمان عملية التثبيت.</comment>
   </data>
-  <data name="SerializableObjectLayer_OLDoesNotImplementptISerializableObjectLayerEx" xml:space="preserve">
-    <value>لا تنفيذ طبقة كائن إيسيرياليزابليوبجيكتلاييريكس.</value>
-  </data>
   <data name="SerializableObjectLayer_OptimisticLockFieldInDLNotExists" xml:space="preserve">
     <value>كلاسينفو '{0}' وقد أوبتيميستيكلوكفيلدينداتالايير لا تعريف.</value>
     <comment>Community:لم يتم تعريف OptimisticLockFieldInDataLayer في ClassInfo '{0}'.</comment>
@@ -202,7 +199,7 @@
   </data>
   <data name="Object_PersistentOrThis" xml:space="preserve">
     <value>' {0}.{1} 'وينبغي أن تكون مستمرة أو العودة' this '.</value>
-    <comment>Community:ينبغي أن يكون العضو '{0}.{1}' دائماً أو أن يعيد 'this'.</comment>
+    <comment>Community:يجب أن يكون العضو '{0}.{1}' قابلًا للتخزين الدائم أو أن يُرجع 'this'.</comment>
   </data>
   <data name="Object_ReferencePropertyViaCollectionAccessor" xml:space="preserve">
     <value>محاولة لتعيين خاصية مرجع عبر موصل جمع.</value>
@@ -360,9 +357,6 @@
     <value>يتم تنفيذ عملية محددة الثابتة مع فئة غير الثابتة '{0}'</value>
     <comment>Community:تُنفَّذ عملية خاصة بالحفظ الدائم باستخدام فئة غير مستديمة '{0}'</comment>
   </data>
-  <data name="Metadata_NonpesistentKey" xml:space="preserve">
-    <value>عدم استمرار ' {0}.{1} ' العثور على-</value>
-  </data>
   <data name="Metadata_NotCollection" xml:space="preserve">
     <value>'{0}.{1} ' ليس مجموعة.</value>
     <comment>Community:'{0}.{1}' ليس مجموعة.</comment>
@@ -418,9 +412,6 @@
   <data name="View_PropertyNotFetched" xml:space="preserve">
     <value>لم يتم جلب الخاصية '{0}'.</value>
     <comment>Community:لم تُجلب الخاصية '{0}'.</comment>
-  </data>
-  <data name="View_AtLeastOneFetchProperptyShouldBeDefined" xml:space="preserve">
-    <value>ينبغي أن يكون تعريف خاصية واحدة على الأقل لجلب-</value>
   </data>
   <data name="Session_CrossThreadFailureDetected" xml:space="preserve">
     <value>الترابط عبر عملية الكشف. '{0}' ليست كائن مؤشر الترابط-الأمن، يرجى تجنب استخدامه في نفس الوقت من مؤشرات الترابط المختلفة</value>
@@ -534,9 +525,6 @@
     <value>لم يتم اعتماد العملية "اقفز" دون فرز.</value>
     <comment>Community:عملية Skip غير مدعومة دون فرز.</comment>
   </data>
-  <data name="LinqToXpo_SortingIsNotSupportedForSelectManyOperatio" xml:space="preserve">
-    <value>الفرز غير معتمد لتشغيل سيليكتماني على مجموعات العديد-للعديد-</value>
-  </data>
   <data name="LinqToXpo_SpecifiedJoinKeySelectorsNotCompatibleX0X1" xml:space="preserve">
     <value>'{0}' و '{1}' الانضمام إلى محددات رئيسية غير متوافقة.</value>
     <comment>Community:محدِّدا مفتاح الضمّ '{0}' و'{1}' غير متوافقان.</comment>
@@ -556,9 +544,6 @@
   <data name="LinqToXpo_TheCallExpressionXPQueryX0" xml:space="preserve">
     <value>"إكسبكويري" من المتوقع كالوسيطة الأولى للتعبير الدعوة: {0}</value>
     <comment>Community:يُتوقع XPQuery بوصفه الوسيطة الأولى لتعبير الاستدعاء: {0}</comment>
-  </data>
-  <data name="LinqToXpo_TheDeclaringTypeAssemblyNamePropertyIsEmpt" xml:space="preserve">
-    <value>الخاصية "دكلارينجتيبيسيمبلينامي" فارغ.</value>
   </data>
   <data name="LinqToXpo_TheDeclaringTypeNamePropertyIsEmpty" xml:space="preserve">
     <value>الخاصية "ديكلارينجتيبينامي" فارغ.</value>
@@ -796,9 +781,6 @@
     <value>التعبير الحالي مع {0} غير معتمد.</value>
     <comment>Community:التعبير الحالي مع {0} غير مدعوم.</comment>
   </data>
-  <data name="LinqToXpo_DoesnTSupportNestedJoinsWithLevel" xml:space="preserve">
-    <value>لينقتوكسبو لا يدعم الصلات المتداخلة اثنين أو أكثر. أنه لا أثر للعد مشترك من الصلات في الاستعلام.</value>
-  </data>
   <data name="LinqToXpo_DuplicateJoinOperatorFound" xml:space="preserve">
     <value>مكررة عامل تشغيل الصلة وجد.</value>
     <comment>Community:تم العثور على عامل ضمّ مكرر.</comment>
@@ -839,30 +821,9 @@
     <value>مفتاح الإنشاء التلقائي غير معتمدة لنوع الفئة '{0}'. هو يؤيد فقط لأنواع البيانات Int32 و Int64 و Guid.</value>
     <comment>Community:لا يُدعم التوليد التلقائي للمفاتيح لنوع الفئة '{0}'. وهو مدعوم فقط لأنواع البيانات التالية: عدد صحيح بطول 32 بت، وعدد صحيح بطول 64 بت، ومعرّف فريد عمومي.</comment>
   </data>
-  <data name="ConnectionProvider_TheAutoIncrementedKeyWithX0TypeIsNotSuppor" xml:space="preserve">
-    <value>أوتوينكريمينتيد المفتاح مع '{0}' نوع غير معتمد من أجل '{1}'</value>
-  </data>
   <data name="ConnectionProvider_UnableToFillRefType" xml:space="preserve">
     <value>مخطط قاعدة البيانات للأعضاء '{1}' من نوع '{0}'. خطأ: {2}-</value>
     <comment>Community:تعذر ضمان توفر مخطط قاعدة البيانات للعضو '{1}' من النوع '{0}'. الخطأ: {2}.</comment>
-  </data>
-  <data name="CriteriaAnalizer_ClassesAreNotAssignable" xml:space="preserve">
-    <value>فصول '{0}' و '{1}' ليست متبادلة الإحالة.</value>
-  </data>
-  <data name="CriteriaAnalizer_EmptyJoinOperandId" xml:space="preserve">
-    <value>جوينوبيرانديد فارغ.</value>
-  </data>
-  <data name="CriteriaAnalizer_NullJoinClassInfo" xml:space="preserve">
-    <value>جوينكلاسينفو null.</value>
-  </data>
-  <data name="CriteriaAnalizer_NullTransitionMemberInfo" xml:space="preserve">
-    <value>MemberInfo الانتقالية null.</value>
-  </data>
-  <data name="CriteriaAnalizer_PathNotFound" xml:space="preserve">
-    <value>لا يمكن العثور على مسار {0}--&gt; {1}-</value>
-  </data>
-  <data name="CriteriaAnalizer_TopLevelAggregateNotSupported" xml:space="preserve">
-    <value>لا يمكن استخدام المجاميع الأعلى مستوى في ظروف-</value>
   </data>
   <data name="DataView_ReferenceMembersWithCompoundKeyAreNotSupported" xml:space="preserve">
     <value>فصول دراسية مع أعضاء البنية غير معتمدة.</value>
@@ -921,7 +882,7 @@
     <comment>AI</comment>
   </data>
   <data name="Session_AssociationCollectionWithDisabledLoading" xml:space="preserve">
-    <value>حالة مجموعة الاقتران غير سليمة: يجب أن تكون قيمة LoadingEnabled هي true.</value>
+    <value>حالة مجموعة الارتباط غير سليمة: يجب أن تكون قيمة LoadingEnabled هي true.</value>
     <comment>AI</comment>
   </data>
   <data name="View_AtLeastOneFetchPropertyShouldBeDefined" xml:space="preserve">
@@ -1025,7 +986,7 @@
     <comment>AI</comment>
   </data>
   <data name="JsonConverter_CouldNotFindAppropriateConstructor" xml:space="preserve">
-    <value>تعذر العثور على دالة إنشائية مناسبة للنوع '{0}'. يُتوقع وجود دالة إنشائية بلا معلمات أو دالة إنشائية تقبل عنصر XPDictionary كمعلمة.</value>
+    <value>تعذر العثور على دالة إنشائية مناسبة للنوع '{0}'. يُتوقع وجود دالة إنشائية بلا معلمات أو دالة إنشائية تقبل كائن XPDictionary كمعلمة.</value>
     <comment>AI</comment>
   </data>
   <data name="JsonConverter_CouldNotResolvePropertyType" xml:space="preserve">
@@ -1141,7 +1102,7 @@
     <comment>AI</comment>
   </data>
   <data name="InMemory_DataSetUncommitted" xml:space="preserve">
-    <value>يحتوي المعامل 'data' على DataSet يتضمن تغييرات لم تُعتمد بعد. استدعِ الأسلوب DataSet.AcceptChanges قبل إنشاء مثيل جديد من الفئة DataSetDataStore.</value>
+    <value>تحتوي المعلمة 'data' على DataSet يتضمن تغييرات لم تُعتمد بعد. استدعِ الأسلوب DataSet.AcceptChanges قبل إنشاء مثيل جديد من الفئة DataSetDataStore.</value>
     <comment>AI</comment>
   </data>
   <data name="ASE_CommandNotAllowedWithinMultiStatementTransaction" xml:space="preserve">

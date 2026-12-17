@@ -127,15 +127,15 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.IfLogicaltest" xml:space="preserve">
     <value>- dowolna wartość lub wyrażenie, które można oszacować jako wartości PRAWDA albo FAŁSZ</value>
-    <comment>Community:jest dowolną wartością lub wyrażeniem warunkowym, którego wynikiem może być TRUE lub FALSE</comment>
+    <comment>Community:jest dowolną wartością lub wyrażeniem, którego wynikiem może być PRAWDA lub FAŁSZ</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.IfValueiftrue" xml:space="preserve">
     <value>- wartość zwracana, gdy test_logiczny ma wartość PRAWDA. W przypadku pominięcia zwracana jest wartość PRAWDA. Można zagnieździć do siedmiu funkcji JEŻELI</value>
-    <comment>Community:jest wartością zwracaną, gdy argument Logical_test ma wartość TRUE. W przypadku pominięcia zwracana jest wartość TRUE. Można zagnieździć do siedmiu funkcji IF</comment>
+    <comment>Community:jest wartością zwracaną, gdy argument test_logiczny ma wartość PRAWDA. W przypadku pominięcia zwracana jest wartość PRAWDA. Można zagnieździć do siedmiu funkcji JEŻELI</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.IfValueiffalse" xml:space="preserve">
     <value>- wartość zwracana, gdy test_logiczny ma wartość FAŁSZ. W przypadku pominięcia zwracana jest wartość FAŁSZ</value>
-    <comment>Community:jest wartością zwracaną, gdy argument Logical_test ma wartość FALSE. W przypadku pominięcia zwracana jest wartość FALSE</comment>
+    <comment>Community:jest wartością zwracaną, gdy argument test_logiczny ma wartość FAŁSZ. W przypadku pominięcia zwracana jest wartość FAŁSZ</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.IsNAValue" xml:space="preserve">
     <value>- wartość, którą chcesz testować. Wartość może odwoływać się do komórki, formuły lub nazwy, która odwołuje się do komórki, formuły lub wartości</value>
@@ -147,11 +147,11 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.SumNumber1" xml:space="preserve">
     <value>- od 1 do 255 argumentów, które zostaną zsumowane. Wartości logiczne i tekst w komórkach są ignorowane, a uwzględniane, jeśli są wpisane jako argumenty</value>
-    <comment>Community:number1,number2,... to od 1 do 255 liczb do zsumowania. Wartości logiczne i tekst są pomijane w komórkach, a uwzględniane, jeśli zostaną wpisane jako argumenty</comment>
+    <comment>Community:liczba1,liczba2,... to od 1 do 255 liczb do zsumowania. Wartości logiczne i tekst są pomijane w komórkach, a uwzględniane, jeśli zostaną wpisane jako argumenty</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.SumNumber2" xml:space="preserve">
     <value>- od 1 do 255 argumentów, które zostaną zsumowane. Wartości logiczne i tekst w komórkach są ignorowane, a uwzględniane, jeśli są wpisane jako argumenty</value>
-    <comment>Community:number1,number2,... to od 1 do 255 liczb do zsumowania. Wartości logiczne i tekst są pomijane w komórkach, a uwzględniane, jeśli zostaną wpisane jako argumenty</comment>
+    <comment>Community:liczba1,liczba2,... to od 1 do 255 liczb do zsumowania. Wartości logiczne i tekst są pomijane w komórkach, a uwzględniane, jeśli zostaną wpisane jako argumenty</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.AverageNumber1" xml:space="preserve">
     <value>- od 1 do 255 argumentów, dla których zostanie wyznaczona wartość średnia</value>
@@ -179,11 +179,11 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.RowReference" xml:space="preserve">
     <value>- komórka lub pojedynczy zakres komórek, których numer wiersza zostanie wyznaczony; jeśli pominięto, zwraca komórkę zawierającą funkcję WIERSZ</value>
-    <comment>Community:jest to komórka lub pojedynczy zakres komórek, dla których ma zostać określony numer wiersza; w przypadku pominięcia argumentu zwracana jest komórka zawierająca funkcję ROW</comment>
+    <comment>Community:jest to komórka lub pojedynczy zakres komórek, dla których ma zostać określony numer wiersza; w przypadku pominięcia argumentu zwracana jest komórka zawierająca funkcję WIERSZ</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ColumnReference" xml:space="preserve">
     <value>- komórka lub zakres komórek, których numer kolumny zostanie wyznaczony. Jeśli pominięty, używana jest komórka zawierająca funkcję KOLUMNA</value>
-    <comment>Community:jest komórką lub zakresem przylegających do siebie komórek, dla których ma zostać ustalony numer kolumny. W przypadku pominięcia używana jest komórka zawierająca funkcję COLUMN</comment>
+    <comment>Community:jest komórką lub zakresem przylegających do siebie komórek, dla których ma zostać ustalony numer kolumny. W przypadku pominięcia używana jest komórka zawierająca funkcję KOLUMNA</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.NpvRate" xml:space="preserve">
     <value>- stopa dyskontowa dla podstawowego okresu płatności</value>
@@ -263,7 +263,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.IntNumber" xml:space="preserve">
     <value>- liczba rzeczywista, która ma zostać zaokrąglona w dół do liczby całkowitej</value>
-    <comment>Community:jest liczbą rzeczywistą, którą chce Pan/Pani zaokrąglić w dół do liczby całkowitej</comment>
+    <comment>Community:jest liczbą rzeczywistą, która ma zostać zaokrąglona w dół do liczby całkowitej</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.SignNumber" xml:space="preserve">
     <value>- dowolna liczba rzeczywista</value>
@@ -483,7 +483,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.TrendNewxs" xml:space="preserve">
     <value>- zakres lub tablica nowych wartości x, dla których mają być zwrócone odpowiadające im wartości y</value>
-    <comment>Community:jest zakresem lub tablicą nowych wartości x, dla których funkcja TREND ma zwrócić odpowiadające im wartości y</comment>
+    <comment>Community:jest zakresem lub tablicą nowych wartości x, dla których funkcja REGLINW ma zwrócić odpowiadające im wartości y</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.TrendConst" xml:space="preserve">
     <value>- wartość logiczna: stała b jest obliczana normalnie, jeśli stała = PRAWDA lub jest pominięta; stała b jest ustawiana jako równa 0, jeśli stała = FAŁSZ</value>
@@ -515,7 +515,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.GrowthNewxs" xml:space="preserve">
     <value>- nowe wartości x, dla których mają zostać zwrócone przez funkcję REGEXPW odpowiadające im wartości y</value>
-    <comment>Community:są to nowe wartości x, dla których funkcja GROWTH ma zwrócić odpowiadające im wartości y</comment>
+    <comment>Community:są to nowe wartości x, dla których funkcja REGEXPW ma zwrócić odpowiadające im wartości y</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.GrowthConst" xml:space="preserve">
     <value>- wartość logiczna: stała b jest obliczana normalnie, jeśli stała = PRAWDA; stała b jest ustawiana jako równa 1, jeśli stała = FAŁSZ lub jest pominięta</value>
@@ -539,7 +539,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.PvType" xml:space="preserve">
     <value>- wartość logiczna: płatność na początku okresu = 1; płatność na końcu okresu = 0 lub pominięta</value>
-    <comment>Community:jest wartością logiczną: płatność na początku okresu = 1; płatność na końcu okresu = 0 lub pominięcie</comment>
+    <comment>Community:jest wartością logiczną: płatność na początku okresu = 1; płatność na końcu okresu = 0 lub pominięta</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.FvRate" xml:space="preserve">
     <value>- stopa oprocentowania dla okresu. Na przykład użyj stopy 6%/4 dla płatności kwartalnych w przypadku stopy 6% w stosunku rocznym</value>
@@ -579,7 +579,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.NPerType" xml:space="preserve">
     <value>- wartość logiczna: płatność na początku okresu = 1; płatność na końcu okresu = 0 lub pominięta</value>
-    <comment>Community:jest wartością logiczną: płatność na początku okresu = 1; płatność na końcu okresu = 0 lub pominięcie</comment>
+    <comment>Community:jest wartością logiczną: płatność na początku okresu = 1; płatność na końcu okresu = 0 lub pominięta</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.PmtRate" xml:space="preserve">
     <value>- stopa oprocentowania dla okresu pożyczki. Na przykład użyj stopy 6%/4 dla płatności kwartalnych w przypadku stopy 6% w stosunku rocznym</value>
@@ -599,7 +599,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.PmtType" xml:space="preserve">
     <value>- wartość logiczna: płatność na początku okresu = 1; płatność na końcu okresu = 0 lub pominięta</value>
-    <comment>Community:jest wartością logiczną: płatność na początku okresu = 1; płatność na końcu okresu = 0 lub pominięcie</comment>
+    <comment>Community:jest wartością logiczną: płatność na początku okresu = 1; płatność na końcu okresu = 0 lub pominięta</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.RateNper" xml:space="preserve">
     <value>- liczba wszystkich okresów płatności pożyczki lub lokaty</value>
@@ -619,7 +619,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.RateType" xml:space="preserve">
     <value>- wartość logiczna: płatność na początku okresu = 1; płatność na końcu okresu = 0 lub pominięta</value>
-    <comment>Community:jest wartością logiczną: płatność na początku okresu = 1; płatność na końcu okresu = 0 lub pominięcie</comment>
+    <comment>Community:jest wartością logiczną: płatność na początku okresu = 1; płatność na końcu okresu = 0 lub pominięta</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.RateGuess" xml:space="preserve">
     <value>- przypuszczalna stopa procentowa; jeśli pominięta, wynik = 0,1 (10 procent)</value>
@@ -787,11 +787,11 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ChooseValue1" xml:space="preserve">
     <value>- od 1 do 254 liczb, odwołań do komórek, zdefiniowanych nazw, formuł lub tekstów, z których funkcja WYBIERZ może wybierać</value>
-    <comment>Community:są to liczby, odwołania do komórek, zdefiniowane nazwy, formuły, funkcje lub argumenty tekstowe w liczbie od 1 do 254, spośród których funkcja CHOOSE dokonuje wyboru</comment>
+    <comment>Community:są to liczby, odwołania do komórek, zdefiniowane nazwy, formuły, funkcje lub argumenty tekstowe w liczbie od 1 do 254, spośród których funkcja WYBIERZ dokonuje wyboru</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ChooseValue2" xml:space="preserve">
     <value>- od 1 do 254 liczb, odwołań do komórek, zdefiniowanych nazw, formuł lub tekstów, z których funkcja WYBIERZ może wybierać</value>
-    <comment>Community:są to liczby, odwołania do komórek, zdefiniowane nazwy, formuły, funkcje lub argumenty tekstowe w liczbie od 1 do 254, spośród których funkcja CHOOSE dokonuje wyboru</comment>
+    <comment>Community:są to liczby, odwołania do komórek, zdefiniowane nazwy, formuły, funkcje lub argumenty tekstowe w liczbie od 1 do 254, spośród których funkcja WYBIERZ dokonuje wyboru</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.HLookupLookupvalue" xml:space="preserve">
     <value>- wartość do znalezienia w  pierwszym wierszu tabeli, może być wartością, odwołaniem lub ciągiem znaków</value>
@@ -803,7 +803,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.HLookupRowindexnum" xml:space="preserve">
     <value>- numer wiersza w tabeli_tablicy, z którego ma zostać zwrócona pasująca wartość. Pierwszym wierszem wartości w tabeli jest wiersz 1</value>
-    <comment>Community:jest numerem wiersza w table_array, z którego należy zwrócić pasującą wartość. Pierwszy wiersz wartości w tabeli ma numer 1</comment>
+    <comment>Community:jest numerem wiersza w tabela_tablica, z którego należy zwrócić pasującą wartość. Pierwszy wiersz wartości w tabeli ma numer 1</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.HLookupRangelookup" xml:space="preserve">
     <value>- wartość logiczna: aby znaleźć najlepsze dopasowanie w górnym wierszu (posortowanym w kolejności rosnącej) = PRAWDA lub pominięte; aby znaleźć dokładne dopasowanie = FAŁSZ</value>
@@ -819,7 +819,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.VLookupColindexnum" xml:space="preserve">
     <value>- numer kolumny w argumencie tabela_tablica, z której ma zostać pobrana zwracana pasująca wartość. Pierwsza kolumna wartości w tabeli to kolumna 1</value>
-    <comment>Community:jest numerem kolumny w table_array, z której ma zostać zwrócona pasująca wartość. Pierwsza kolumna wartości w tabeli ma numer 1</comment>
+    <comment>Community:jest numerem kolumny w tabela_tablica, z której ma zostać zwrócona pasująca wartość. Pierwsza kolumna wartości w tabeli ma numer 1</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.VLookupRangelookup" xml:space="preserve">
     <value>- wartość logiczna: aby znaleźć najlepsze dopasowanie w pierwszej kolumnie (sortowanej w kolejności rosnącej) = PRAWDA lub pominięta; aby znaleźć dokładny odpowiednik = FAŁSZ</value>
@@ -971,27 +971,27 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.SlnCost" xml:space="preserve">
     <value>- wartość początkowa (koszt) środka trwałego</value>
-    <comment>Community:jest kosztem początkowym składnika aktywów</comment>
+    <comment>Community:jest kosztem początkowym składnik majątku</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.SlnSalvage" xml:space="preserve">
     <value>- wartość środka trwałego po całkowitym czasie amortyzacji</value>
-    <comment>Community:jest wartością rezydualną na koniec okresu użyteczności składnika aktywów</comment>
+    <comment>Community:jest wartością rezydualną na koniec okresu użyteczności składnik majątku</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.SlnLife" xml:space="preserve">
     <value>- liczba okresów stanowiących całkowity czas amortyzacji środka trwałego (nazywana również czasem życia środka trwałego)</value>
-    <comment>Community:jest liczbą okresów, w których składnik aktywów jest amortyzowany (czasami nazywaną okresem użyteczności składnika aktywów)</comment>
+    <comment>Community:jest liczbą okresów, w których składnik majątku jest amortyzowany (czasami nazywaną okresem użyteczności składnik majątku)</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.SydCost" xml:space="preserve">
     <value>- wartość początkowa (koszt) środka trwałego</value>
-    <comment>Community:to koszt początkowy składnika aktywów</comment>
+    <comment>Community:jest kosztem początkowym składnik majątku</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.SydSalvage" xml:space="preserve">
     <value>- wartość środka trwałego po całkowitym czasie amortyzacji</value>
-    <comment>Community:to wartość rezydualna składnika aktywów na koniec jego okresu użyteczności</comment>
+    <comment>Community:jest wartością rezydualną na koniec okresu użyteczności składnik majątku</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.SydLife" xml:space="preserve">
     <value>- liczba okresów stanowiących całkowity czas amortyzacji środka trwałego (nazywana również czasem życia środka trwałego)</value>
-    <comment>Community:to liczba okresów, przez które składnik aktywów jest amortyzowany (czasami nazywana okresem użyteczności składnika aktywów)</comment>
+    <comment>Community:jest liczbą okresów, w których składnik majątku jest amortyzowany (czasami nazywaną okresem użyteczności składnik majątku)</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.SydPer" xml:space="preserve">
     <value>- okres, dla którego obliczana jest amortyzacja. Okres musi być wyrażony w tych samych jednostkach co czas_życia</value>
@@ -1023,11 +1023,11 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.IndirectA1" xml:space="preserve">
     <value>- wartość logiczna, która określa typ odwołania w argumencie tekst_odw: styl W1K1 = FAŁSZ; styl A1 = PRAWDA lub pominięta</value>
-    <comment>Community:jest wartością logiczną określającą typ odwołania w Ref_text: styl R1C1 = FALSE; styl A1 = TRUE lub pominięcie argumentu</comment>
+    <comment>Community:jest wartością logiczną określającą typ odwołania w adres_tekst: styl R1C1 = FAŁSZ; styl A1 = PRAWDA lub pominięcie argumentu</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.CallRegisterid" xml:space="preserve">
     <value>- wartość zwrócona przez ostatnią wykonaną funkcję REJESTR lub REJESTR.KOD</value>
-    <comment>Community:jest wartością zwróconą przez wcześniej wykonaną funkcję REGISTER lub REGISTER.ID</comment>
+    <comment>Community:jest wartością zwróconą przez wcześniej wykonaną funkcję REGISTER lub REJESTR.KOD</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.CallArgument1" xml:space="preserve">
     <value>- argumenty przekazywane do procedury</value>
@@ -1099,7 +1099,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.PpmtType" xml:space="preserve">
     <value>- wartość logiczna: płatność na początku okresu = 1; płatność na końcu okresu = 0 lub pominięta</value>
-    <comment>Community:jest wartością logiczną: płatność na początku okresu = 1; płatność na końcu okresu = 0 lub pominięcie</comment>
+    <comment>Community:jest wartością logiczną: płatność na początku okresu = 1; płatność na końcu okresu = 0 lub pominięta</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.CountAValue1" xml:space="preserve">
     <value>- od 1 do 255 argumentów reprezentujących zliczane wartości. Wartości mogą być dowolnego typu</value>
@@ -1219,11 +1219,11 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.SearchBWithintext" xml:space="preserve">
     <value>- tekst, w którym ma być wyszukiwany szukany_tekst</value>
-    <comment>Community:jest to tekst, w którym ma być wyszukiwany tekst find_text</comment>
+    <comment>Community:jest to tekst, w którym ma być wyszukiwany tekst szukany_tekst</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.SearchBStartnum" xml:space="preserve">
     <value>- numer znaku w tekście wewnątrz_tekst, licząc od lewej strony, od którego ma się rozpocząć wyszukiwanie</value>
-    <comment>Community:jest to numer znaku w within_text, licząc od lewej, od którego ma się rozpocząć wyszukiwanie</comment>
+    <comment>Community:jest to numer znaku w obejmujący_tekst, licząc od lewej, od którego ma się rozpocząć wyszukiwanie</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ReplaceBOldtext" xml:space="preserve">
     <value>- tekst, w którym chcesz zamienić niektóre znaki</value>
@@ -1231,15 +1231,15 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ReplaceBStartnum" xml:space="preserve">
     <value>- pozycja znaku w starym_tekście, który chcesz zamienić na nowy_tekst</value>
-    <comment>Community:jest to pozycja znaku w old_text, od której ma się rozpocząć zastępowanie tekstem new_text</comment>
+    <comment>Community:jest to pozycja znaku w stary_tekst, od której ma się rozpocząć zastępowanie tekstem nowy_tekst</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ReplaceBNumbytes" xml:space="preserve">
     <value>- liczba znaków starego_tekstu, które mają być zamienione na nowy_tekst</value>
-    <comment>Community:jest to liczba znaków w old_text, które mają zostać zastąpione tekstem new_text</comment>
+    <comment>Community:jest to liczba znaków w stary_tekst, które mają zostać zastąpione tekstem nowy_tekst</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ReplaceBNewtext" xml:space="preserve">
     <value>- tekst, który zamieni znaki w starym_tekście</value>
-    <comment>Community:jest to tekst, który zastąpi znaki w old_text</comment>
+    <comment>Community:jest to tekst, który zastąpi znaki w stary_tekst</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.LeftBText" xml:space="preserve">
     <value>- ciąg tekstowy zawierający znaki do wyodrębnienia</value>
@@ -1327,11 +1327,11 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.Days360Startdate" xml:space="preserve">
     <value>- data_początkowa i data_końcowa są dwiema datami, między którymi wyznaczana jest liczba dni</value>
-    <comment>Community:start_date i end_date to dwie daty, między którymi ma zostać ustalona liczba dni</comment>
+    <comment>Community:data_początkowa i data_końcowa to dwie daty, między którymi ma zostać ustalona liczba dni</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.Days360Enddate" xml:space="preserve">
     <value>- data_początkowa i data_końcowa są dwiema datami, między którymi wyznaczana jest liczba dni</value>
-    <comment>Community:start_date i end_date to dwie daty, między którymi ma zostać ustalona liczba dni</comment>
+    <comment>Community:data_początkowa i data_końcowa to dwie daty, między którymi ma zostać ustalona liczba dni</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.Days360Method" xml:space="preserve">
     <value>- określa metodę przeliczenia. Jeśli nie podano wartości albo jest nią FAŁSZ, użyta zostanie metoda USA (NASD); jeśli wartością jest PRAWDA, użyta zostanie metoda europejska.</value>
@@ -1339,15 +1339,15 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.VdbCost" xml:space="preserve">
     <value>- wartość początkowa (koszt) środka trwałego</value>
-    <comment>Community:jest początkowym kosztem składnika majątku</comment>
+    <comment>Community:jest kosztem początkowym składnik majątku</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.VdbSalvage" xml:space="preserve">
     <value>- wartość środka trwałego po całkowitym czasie amortyzacji</value>
-    <comment>Community:jest wartością rezydualną na koniec okresu użytkowania składnika majątku</comment>
+    <comment>Community:jest wartością rezydualną na koniec okresu użyteczności składnik majątku</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.VdbLife" xml:space="preserve">
     <value>- liczba okresów stanowiących całkowity czas amortyzacji środka trwałego (nazywana również czasem życia środka trwałego)</value>
-    <comment>Community:jest liczbą okresów, w których składnik majątku podlega amortyzacji (czasami nazywaną okresem użyteczności składnika majątku)</comment>
+    <comment>Community:jest liczbą okresów, w których składnik majątku jest amortyzowany (czasami nazywaną okresem użyteczności składnik majątku)</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.VdbStartperiod" xml:space="preserve">
     <value>- okres początkowy, w którym ma być obliczona wartość amortyzacji, w tych samych jednostkach co czas_życia</value>
@@ -1363,7 +1363,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.VdbNoswitch" xml:space="preserve">
     <value>- wartość logiczna określająca, czy przejść do metody liniowej, jeśli amortyzacja okaże się większa, niż obliczona metodą malejącego salda = FAŁSZ lub pominięta; czy nie przechodzić = PRAWDA</value>
-    <comment>Community:przejść na amortyzację liniową, gdy jej kwota jest większa niż kwota amortyzacji degresywnej = FALSE lub pominięcie argumentu; nie przechodzić = TRUE</comment>
+    <comment>Community:przejść na amortyzację liniową, gdy jej kwota jest większa niż kwota amortyzacji degresywnej = FAŁSZ lub pominięcie argumentu; nie przechodzić = PRAWDA</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.MedianNumber1" xml:space="preserve">
     <value>- od 1 do 255 liczb lub nazw, tablic albo odwołań zawierających liczby, dla których ma zostać wyznaczona mediana</value>
@@ -1423,7 +1423,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.InfoTypetext" xml:space="preserve">
     <value>- tekst określający, jakiego rodzaju informacje zostaną zwrócone.</value>
-    <comment>Community:jest tekstem określającym, jaki typ informacji chce Pan/Pani otrzymać.</comment>
+    <comment>Community:jest tekstem określającym, jaki typ informacji ma zostać zwrócony.</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.DbCost" xml:space="preserve">
     <value>- wartość początkowa (koszt) środka trwałego</value>
@@ -1451,7 +1451,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.FrequencyBinsarray" xml:space="preserve">
     <value>- tablica lub odwołanie do zbioru przedziałów, w których mają być grupowane wartości ze zbioru tablica_dane</value>
-    <comment>Community:jest to tablica przedziałów lub odwołanie do przedziałów, w których należy pogrupować wartości z data_array</comment>
+    <comment>Community:jest to tablica przedziałów lub odwołanie do przedziałów, w których należy pogrupować wartości z tablica_danych</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ErrorTypeErrorval" xml:space="preserve">
     <value>- wartość błędu, którego numer identyfikacyjny chcesz uzyskać; może to być rzeczywista wartość błędu lub odwołanie do komórki zawierającej wartość błędu</value>
@@ -1651,7 +1651,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.GammaDistBeta" xml:space="preserve">
     <value>- parametr rozkładu, liczba dodatnia. Jeśli beta = 1, funkcja ROZKŁAD.GAMMA zwraca standardowy rozkład gamma</value>
-    <comment>Community:jest parametrem rozkładu, liczbą dodatnią. Jeśli beta = 1, GAMMADIST zwraca standardowy rozkład gamma</comment>
+    <comment>Community:jest parametrem rozkładu, liczbą dodatnią. Jeśli beta = 1, ROZKŁAD.GAMMA zwraca standardowy rozkład gamma</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.GammaDistCumulative" xml:space="preserve">
     <value>- wartość logiczna: zwraca funkcję rozkładu skumulowanego = PRAWDA; zwraca funkcję masy prawdopodobieństwa = FAŁSZ lub pominięta</value>
@@ -1667,7 +1667,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.GammaInvBeta" xml:space="preserve">
     <value>- parametr rozkładu, liczba dodatnia. Jeśli beta = 1, funkcja ROZKŁAD.GAMMA.ODW zwraca odwrotność standardowego rozkładu gamma</value>
-    <comment>Community:jest parametrem rozkładu, liczbą dodatnią. Jeśli beta = 1, GAMMAINV zwraca funkcję odwrotną do standardowego rozkładu gamma</comment>
+    <comment>Community:jest parametrem rozkładu, liczbą dodatnią. Jeśli beta = 1, ROZKŁAD.GAMMA.ODW zwraca funkcję odwrotną do standardowego rozkładu gamma</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.CeilingNumber" xml:space="preserve">
     <value>- wartość, która ma być zaokrąglona</value>
@@ -1771,11 +1771,11 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.StandardizeMean" xml:space="preserve">
     <value>- średnia arytmetyczna danego rozkładu</value>
-    <comment>Community:to średnia arytmetyczna rozkładu</comment>
+    <comment>Community:jest średnią arytmetyczną rozkładu</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.StandardizeStandarddev" xml:space="preserve">
     <value>- odchylenie standardowe danego rozkładu, liczba dodatnia</value>
-    <comment>Community:to odchylenie standardowe rozkładu, będące liczbą dodatnią</comment>
+    <comment>Community:jest odchyleniem standardowym rozkładu, liczbą dodatnią</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.OddNumber" xml:space="preserve">
     <value>- wartość, która ma być zaokrąglona</value>
@@ -1827,7 +1827,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.WeibullCumulative" xml:space="preserve">
     <value>- wartość logiczna: w przypadku funkcji rozkładu skumulowanego użyj wartości PRAWDA; w przypadku funkcji masy prawdopodobieństwa użyj wartości FAŁSZ</value>
-    <comment>Community:jest wartością logiczną: dla dystrybuanty należy użyć TRUE; dla funkcji masy prawdopodobieństwa należy użyć FALSE</comment>
+    <comment>Community:jest wartością logiczną: dla dystrybuanty należy użyć wartości PRAWDA; dla funkcji masy prawdopodobieństwa należy użyć wartości FAŁSZ</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.SumXMY2Arrayx" xml:space="preserve">
     <value>- pierwsza tablica lub zakres wartości, może to być liczba lub nazwa, tablica lub odwołanie zawierające liczby</value>
@@ -1855,11 +1855,11 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ChiTestActualrange" xml:space="preserve">
     <value>- zakres danych zawierający wartości zaobserwowane, które mają zostać porównane z wartościami oczekiwanymi</value>
-    <comment>Community:jest przedziałem danych zawierającym obserwacje do porównania z wartościami oczekiwanymi</comment>
+    <comment>Community:jest zakresem danych zawierającym obserwacje do porównania z wartościami oczekiwanymi</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ChiTestExpectedrange" xml:space="preserve">
     <value>- zakres danych zawierający stosunek iloczynu sum wierszy i sum kolumn do sumy końcowej</value>
-    <comment>Community:jest przedziałem danych zawierającym stosunek iloczynu sum wierszy i sum kolumn do sumy końcowej</comment>
+    <comment>Community:jest zakresem danych zawierającym stosunek iloczynu sum wierszy i sum kolumn do sumy końcowej</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.CorrelArray1" xml:space="preserve">
     <value>- zakres komórek wartości. Wartości powinny być liczbami, nazwami, tablicami lub odwołaniami zawierającymi liczby</value>
@@ -1967,15 +1967,15 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ProbUpperlimit" xml:space="preserve">
     <value>- opcjonalna górna granica wartości. Jeśli pominięta, PROB zwraca prawdopodobieństwo, że wartości x_zakres są równe dolnej_granicy</value>
-    <comment>Community:jest opcjonalną górną granicą wartości. W przypadku pominięcia PROB zwraca prawdopodobieństwo, że wartości z zakresu X_range są równe Lower_limit</comment>
+    <comment>Community:jest opcjonalną górną granicą wartości. W przypadku pominięcia PRAWDPD zwraca prawdopodobieństwo, że wartości z zakresu X_range są równe Lower_limit</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.DevSqNumber1" xml:space="preserve">
     <value>- od 1 do 255 argumentów, lub tablica albo odwołanie do tablicy, dla której ma zostać obliczona suma kwadratów odchyleń</value>
-    <comment>Community:to od 1 do 255 argumentów albo tablica lub odwołanie do tablicy, na których funkcja DEVSQ ma wykonać obliczenia</comment>
+    <comment>Community:to od 1 do 255 argumentów albo tablica lub odwołanie do tablicy, na których funkcja ODCH.KWADRATOWE ma wykonać obliczenia</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.DevSqNumber2" xml:space="preserve">
     <value>- od 1 do 255 argumentów, lub tablica albo odwołanie do tablicy, dla której ma zostać obliczona suma kwadratów odchyleń</value>
-    <comment>Community:to od 1 do 255 argumentów albo tablica lub odwołanie do tablicy, na których funkcja DEVSQ ma wykonać obliczenia</comment>
+    <comment>Community:to od 1 do 255 argumentów albo tablica lub odwołanie do tablicy, na których funkcja ODCH.KWADRATOWE ma wykonać obliczenia</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.GeomeanNumber1" xml:space="preserve">
     <value>- od 1 do 255 liczb lub nazw, tablic albo odwołań, które zawierają uśredniane liczby</value>
@@ -2287,7 +2287,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.CubeValueMemberexpression1" xml:space="preserve">
     <value>- wyrażenie określające część modułu OLAP, dla którego należy pobrać wartość agregującą</value>
-    <comment>Community:jest filtrem określającym część kostki OLAP, dla której ma zostać pobrana zagregowana wartość</comment>
+    <comment>Community:jest fragmentatorem określającym część kostki OLAP, dla której ma zostać pobrana zagregowana wartość</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.CubeMemberConnection" xml:space="preserve">
     <value>- nazwa połączenia z modułem OLAP</value>
@@ -2415,11 +2415,11 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ImSubInumber1" xml:space="preserve">
     <value>– liczba zespolona, od której zostanie odjęta liczba_zesp2</value>
-    <comment>Community:jest liczbą zespoloną, od której należy odjąć inumber2</comment>
+    <comment>Community:jest liczbą zespoloną, od której należy odjąć liczba_zespolona2</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ImSubInumber2" xml:space="preserve">
     <value>– liczba zespolona, która zostanie odjęta od liczby liczba_zesp1</value>
-    <comment>Community:jest liczbą zespoloną, którą należy odjąć od inumber1</comment>
+    <comment>Community:jest liczbą zespoloną, którą należy odjąć od liczba_zespolona1</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ImDivInumber1" xml:space="preserve">
     <value>– liczba zespolona stanowiąca dzielną</value>
@@ -2431,59 +2431,59 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ImPowerInumber" xml:space="preserve">
     <value>– liczba zespolona poddana działaniu</value>
-    <comment>Community:jest liczbą zespoloną, którą chce Pan/Pani podnieść do potęgi</comment>
+    <comment>Community:jest liczbą zespoloną, która ma zostać podniesiona do potęgi</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ImPowerNumber" xml:space="preserve">
     <value>– wykładnik potęgi, do której zostanie podniesiona liczba zespolona</value>
-    <comment>Community:jest wykładnikiem potęgi, do której chce Pan/Pani podnieść liczbę zespoloną</comment>
+    <comment>Community:jest wykładnikiem potęgi, do której ma zostać podniesiona liczba zespolona</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ImAbsInumber" xml:space="preserve">
     <value>– liczba zespolona poddana działaniu</value>
-    <comment>Community:jest liczbą zespoloną, dla której chce Pan/Pani obliczyć wartość bezwzględną</comment>
+    <comment>Community:jest liczbą zespoloną, dla której ma zostać obliczona wartość bezwzględna</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ImSqrtInumber" xml:space="preserve">
     <value>– liczba zespolona poddana działaniu</value>
-    <comment>Community:jest liczbą zespoloną, dla której chce Pan/Pani obliczyć pierwiastek kwadratowy</comment>
+    <comment>Community:jest liczbą zespoloną, dla której ma zostać obliczony pierwiastek kwadratowy</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ImLnInumber" xml:space="preserve">
     <value>– liczba zespolona poddana działaniu</value>
-    <comment>Community:jest liczbą zespoloną, dla której chce Pan/Pani obliczyć logarytm naturalny</comment>
+    <comment>Community:jest liczbą zespoloną, dla której ma zostać obliczony logarytm naturalny</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ImLog2Inumber" xml:space="preserve">
     <value>– liczba zespolona poddana działaniu</value>
-    <comment>Community:jest liczbą zespoloną, dla której chce Pan/Pani obliczyć logarytm o podstawie 2</comment>
+    <comment>Community:jest liczbą zespoloną, dla której ma zostać obliczony logarytm o podstawie 2</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ImLog10Inumber" xml:space="preserve">
     <value>– liczba zespolona poddana działaniu</value>
-    <comment>Community:jest liczbą zespoloną, dla której chce Pan/Pani obliczyć logarytm dziesiętny</comment>
+    <comment>Community:jest liczbą zespoloną, dla której ma zostać obliczony logarytm dziesiętny</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ImSinInumber" xml:space="preserve">
     <value>– liczba zespolona poddana działaniu</value>
-    <comment>Community:jest liczbą zespoloną, dla której chce Pan/Pani obliczyć sinus</comment>
+    <comment>Community:jest liczbą zespoloną, dla której ma zostać obliczony sinus</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ImCosInumber" xml:space="preserve">
     <value>– liczba zespolona poddana działaniu</value>
-    <comment>Community:jest liczbą zespoloną, dla której chce Pan/Pani obliczyć cosinus</comment>
+    <comment>Community:jest liczbą zespoloną, dla której ma zostać obliczony cosinus</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ImExpInumber" xml:space="preserve">
     <value>– liczba zespolona poddana działaniu</value>
-    <comment>Community:jest liczbą zespoloną, dla której chce Pan/Pani obliczyć wartość funkcji wykładniczej</comment>
+    <comment>Community:jest liczbą zespoloną, dla której ma zostać obliczona wartość funkcji wykładniczej</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ImArgumentInumber" xml:space="preserve">
     <value>– liczba zespolona poddana działaniu</value>
-    <comment>Community:jest liczbą zespoloną, dla której chce Pan/Pani obliczyć argument</comment>
+    <comment>Community:jest liczbą zespoloną, dla której ma zostać obliczony argument</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ImConjugateInumber" xml:space="preserve">
     <value>– liczba zespolona poddana działaniu</value>
-    <comment>Community:jest liczbą zespoloną, dla której chce Pan/Pani obliczyć sprzężenie</comment>
+    <comment>Community:jest liczbą zespoloną, dla której ma zostać obliczone sprzężenie</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ImaginaryInumber" xml:space="preserve">
     <value>– liczba zespolona poddana działaniu</value>
-    <comment>Community:jest liczbą zespoloną, dla której chce Pan/Pani obliczyć współczynnik części urojonej</comment>
+    <comment>Community:jest liczbą zespoloną, dla której ma zostać obliczony współczynnik części urojonej</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ImRealInumber" xml:space="preserve">
     <value>– liczba zespolona poddana działaniu</value>
-    <comment>Community:jest liczbą zespoloną, dla której chce Pan/Pani obliczyć współczynnik części rzeczywistej</comment>
+    <comment>Community:jest liczbą zespoloną, dla której ma zostać obliczony współczynnik części rzeczywistej</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ComplexRealnum" xml:space="preserve">
     <value>– część rzeczywista liczby zespolonej</value>
@@ -2579,15 +2579,15 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ErfLowerlimit" xml:space="preserve">
     <value>– dolne ograniczenie przy wyznaczaniu ERF</value>
-    <comment>Community:jest dolną granicą całkowania funkcji ERF</comment>
+    <comment>Community:jest dolną granicą całkowania funkcji FUNKCJA.BŁ</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ErfUpperlimit" xml:space="preserve">
     <value>– górne ograniczenie przy wyznaczaniu ERF</value>
-    <comment>Community:jest górną granicą całkowania funkcji ERF</comment>
+    <comment>Community:jest górną granicą całkowania funkcji FUNKCJA.BŁ</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ErfcX" xml:space="preserve">
     <value>– dolne ograniczenie przy wyznaczaniu ERF</value>
-    <comment>Community:jest dolną granicą całkowania funkcji ERF</comment>
+    <comment>Community:jest dolną granicą całkowania funkcji FUNKCJA.BŁ</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.BesselJX" xml:space="preserve">
     <value>– wartość, przy której należy wyliczyć funkcję</value>
@@ -2663,7 +2663,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.PriceMatYld" xml:space="preserve">
     <value>– roczna rentowność papieru wartościowego</value>
-    <comment>Community:jest rocznym dochodem z papieru wartościowego</comment>
+    <comment>Community:jest roczną stopą dochodu z papieru wartościowego</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.PriceMatBasis" xml:space="preserve">
     <value>– rodzaj podstawy wyliczania dni</value>
@@ -2695,11 +2695,11 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.IntrateSettlement" xml:space="preserve">
     <value>– data rozliczenia papieru wartościowego, podana jako liczba seryjna</value>
-    <comment>Community:jest datą rozliczenia papieru wartościowego, wyrażoną jako liczba seryjna daty</comment>
+    <comment>Community:jest datą rozliczenia papieru wartościowego, wyrażoną jako liczba kolejna daty</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.IntrateMaturity" xml:space="preserve">
     <value>– data spłaty papieru wartościowego, podana jako liczba seryjna</value>
-    <comment>Community:jest terminem płatności papieru wartościowego, wyrażonym jako liczba seryjna daty</comment>
+    <comment>Community:jest terminem płatności papieru wartościowego, wyrażonym jako liczba kolejna daty</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.IntrateInvestment" xml:space="preserve">
     <value>– kwota zainwestowana w papier wartościowy</value>
@@ -2711,7 +2711,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.IntrateBasis" xml:space="preserve">
     <value>– rodzaj podstawy wyliczania dni</value>
-    <comment>Community:jest typem podstawy naliczania dni, który ma być stosowany</comment>
+    <comment>Community:jest typem stosowanej podstawy liczenia dni</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ReceivedSettlement" xml:space="preserve">
     <value>– data rozliczenia papieru wartościowego, podana jako liczba seryjna</value>
@@ -2843,7 +2843,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.PriceYld" xml:space="preserve">
     <value>– roczna rentowność papieru wartościowego</value>
-    <comment>Community:jest rocznym dochodem z papieru wartościowego</comment>
+    <comment>Community:jest roczną stopą dochodu z papieru wartościowego</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.PriceRedemption" xml:space="preserve">
     <value>– wartość wykupu papieru wartościowego przypadająca na 100 jednostek wartości nominalnej</value>
@@ -2879,7 +2879,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.YieldFrequency" xml:space="preserve">
     <value>– liczba kuponów płatnych w ciągu roku</value>
-    <comment>Community:jest liczbą wypłat odsetek w roku</comment>
+    <comment>Community:jest liczbą płatności kuponowych w roku</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.YieldBasis" xml:space="preserve">
     <value>– rodzaj podstawy wyliczania dni</value>
@@ -2995,11 +2995,11 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.CoupDaybsSettlement" xml:space="preserve">
     <value>– data rozliczenia papieru wartościowego, podana jako liczba seryjna</value>
-    <comment>Community:jest datą rozliczenia papieru wartościowego, wyrażoną w postaci liczby kolejnej daty</comment>
+    <comment>Community:jest datą rozliczenia papieru wartościowego, wyrażoną jako liczba kolejna daty</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.CoupDaybsMaturity" xml:space="preserve">
     <value>– data spłaty papieru wartościowego, podana jako liczba seryjna</value>
-    <comment>Community:jest terminem płatności papieru wartościowego, wyrażonym w postaci liczby kolejnej daty</comment>
+    <comment>Community:jest terminem płatności papieru wartościowego, wyrażonym jako liczba kolejna daty</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.CoupDaybsFrequency" xml:space="preserve">
     <value>– liczba realizacji kuponów w roku</value>
@@ -3007,15 +3007,15 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.CoupDaybsBasis" xml:space="preserve">
     <value>– określenie typu płatności</value>
-    <comment>Community:jest typem stosowanej metody obliczania liczby dni</comment>
+    <comment>Community:jest typem stosowanej podstawy liczenia dni</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.CoupDaysSettlement" xml:space="preserve">
     <value>– data rozliczenia papieru wartościowego, podana jako liczba seryjna</value>
-    <comment>Community:jest datą rozliczenia papieru wartościowego, wyrażoną w postaci liczby kolejnej daty</comment>
+    <comment>Community:jest datą rozliczenia papieru wartościowego, wyrażoną jako liczba kolejna daty</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.CoupDaysMaturity" xml:space="preserve">
     <value>– data spłaty papieru wartościowego, podana jako liczba seryjna</value>
-    <comment>Community:jest terminem płatności papieru wartościowego, wyrażonym w postaci liczby kolejnej daty</comment>
+    <comment>Community:jest terminem płatności papieru wartościowego, wyrażonym jako liczba kolejna daty</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.CoupDaysFrequency" xml:space="preserve">
     <value>– liczba realizacji kuponów w roku</value>
@@ -3023,15 +3023,15 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.CoupDaysBasis" xml:space="preserve">
     <value>– określenie typu płatności</value>
-    <comment>Community:jest typem stosowanej metody obliczania liczby dni</comment>
+    <comment>Community:jest typem stosowanej podstawy liczenia dni</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.CoupDaysncSettlement" xml:space="preserve">
     <value>– data rozliczenia papieru wartościowego, podana jako liczba seryjna</value>
-    <comment>Community:jest datą rozliczenia papieru wartościowego, wyrażoną w postaci liczby kolejnej daty</comment>
+    <comment>Community:jest datą rozliczenia papieru wartościowego, wyrażoną jako liczba kolejna daty</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.CoupDaysncMaturity" xml:space="preserve">
     <value>– data spłaty papieru wartościowego, podana jako liczba seryjna</value>
-    <comment>Community:jest terminem płatności papieru wartościowego, wyrażonym w postaci liczby kolejnej daty</comment>
+    <comment>Community:jest terminem płatności papieru wartościowego, wyrażonym jako liczba kolejna daty</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.CoupDaysncFrequency" xml:space="preserve">
     <value>– liczba realizacji kuponów w roku</value>
@@ -3039,15 +3039,15 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.CoupDaysncBasis" xml:space="preserve">
     <value>– określenie typu płatności</value>
-    <comment>Community:jest typem stosowanej metody obliczania liczby dni</comment>
+    <comment>Community:jest typem stosowanej podstawy liczenia dni</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.CoupncdSettlement" xml:space="preserve">
     <value>– data rozliczenia papieru wartościowego, podana jako liczba seryjna</value>
-    <comment>Community:jest datą rozliczenia papieru wartościowego, wyrażoną w postaci liczby kolejnej daty</comment>
+    <comment>Community:jest datą rozliczenia papieru wartościowego, wyrażoną jako liczba kolejna daty</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.CoupncdMaturity" xml:space="preserve">
     <value>– data spłaty papieru wartościowego, podana jako liczba seryjna</value>
-    <comment>Community:jest terminem płatności papieru wartościowego, wyrażonym w postaci liczby kolejnej daty</comment>
+    <comment>Community:jest terminem płatności papieru wartościowego, wyrażonym jako liczba kolejna daty</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.CoupncdFrequency" xml:space="preserve">
     <value>– liczba realizacji kuponów w roku</value>
@@ -3055,15 +3055,15 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.CoupncdBasis" xml:space="preserve">
     <value>– określenie sposobu płatności</value>
-    <comment>Community:jest typem stosowanej metody obliczania liczby dni</comment>
+    <comment>Community:jest typem stosowanej podstawy liczenia dni</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.CoupNumSettlement" xml:space="preserve">
     <value>– data rozliczenia papieru wartościowego, podana jako liczba seryjna</value>
-    <comment>Community:jest datą rozliczenia papieru wartościowego, wyrażoną w postaci liczby kolejnej daty</comment>
+    <comment>Community:jest datą rozliczenia papieru wartościowego, wyrażoną jako liczba kolejna daty</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.CoupNumMaturity" xml:space="preserve">
     <value>– data spłaty papieru wartościowego, podana jako liczba seryjna</value>
-    <comment>Community:jest terminem płatności papieru wartościowego, wyrażonym w postaci liczby kolejnej daty</comment>
+    <comment>Community:jest terminem płatności papieru wartościowego, wyrażonym jako liczba kolejna daty</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.CoupNumFrequency" xml:space="preserve">
     <value>– liczba realizacji kuponów w roku</value>
@@ -3071,15 +3071,15 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.CoupNumBasis" xml:space="preserve">
     <value>– określenie typu płatności</value>
-    <comment>Community:jest typem stosowanej metody obliczania liczby dni</comment>
+    <comment>Community:jest typem stosowanej podstawy liczenia dni</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.CouppcdSettlement" xml:space="preserve">
     <value>– data rozliczenia papieru wartościowego, podana jako liczba seryjna</value>
-    <comment>Community:jest datą rozliczenia papieru wartościowego, wyrażoną w postaci liczby kolejnej daty</comment>
+    <comment>Community:jest datą rozliczenia papieru wartościowego, wyrażoną jako liczba kolejna daty</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.CouppcdMaturity" xml:space="preserve">
     <value>– data spłaty papieru wartościowego, podana jako liczba seryjna</value>
-    <comment>Community:jest terminem płatności papieru wartościowego, wyrażonym w postaci liczby kolejnej daty</comment>
+    <comment>Community:jest terminem płatności papieru wartościowego, wyrażonym jako liczba kolejna daty</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.CouppcdFrequency" xml:space="preserve">
     <value>– liczba realizacji kuponów w roku</value>
@@ -3087,7 +3087,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.CouppcdBasis" xml:space="preserve">
     <value>– określenie typu płatności</value>
-    <comment>Community:jest typem stosowanej metody obliczania liczby dni</comment>
+    <comment>Community:jest typem stosowanej podstawy liczenia dni</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.DurationSettlement" xml:space="preserve">
     <value>– data rozliczenia papieru wartościowego, podana jako liczba seryjna</value>
@@ -3107,7 +3107,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.DurationFrequency" xml:space="preserve">
     <value>– liczba kuponów płatnych w ciągu roku</value>
-    <comment>Community:jest liczbą wypłat odsetek w roku</comment>
+    <comment>Community:jest liczbą płatności kuponowych w roku</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.DurationBasis" xml:space="preserve">
     <value>– rodzaj podstawy wyliczania dni</value>
@@ -3131,7 +3131,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.MDurationFrequency" xml:space="preserve">
     <value>– liczba kuponów płatnych w ciągu roku</value>
-    <comment>Community:jest liczbą wypłat odsetek w roku</comment>
+    <comment>Community:jest liczbą płatności kuponowych w roku</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.MDurationBasis" xml:space="preserve">
     <value>– rodzaj podstawy wyliczania dni</value>
@@ -3155,7 +3155,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.OddLPriceYld" xml:space="preserve">
     <value>– roczna rentowność papieru wartościowego</value>
-    <comment>Community:jest rocznym dochodem z papieru wartościowego</comment>
+    <comment>Community:jest roczną stopą dochodu z papieru wartościowego</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.OddLPriceRedemption" xml:space="preserve">
     <value>– wartość wykupu papieru wartościowego przypadająca na 100 jednostek wartości nominalnej</value>
@@ -3163,7 +3163,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.OddLPriceFrequency" xml:space="preserve">
     <value>– liczba kuponów płatnych w ciągu roku</value>
-    <comment>Community:jest liczbą wypłat odsetek w roku</comment>
+    <comment>Community:jest liczbą płatności kuponowych w roku</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.OddLPriceBasis" xml:space="preserve">
     <value>– rodzaj podstawy wyliczania dni</value>
@@ -3195,7 +3195,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.OddLYieldFrequency" xml:space="preserve">
     <value>– liczba kuponów płatnych w ciągu roku</value>
-    <comment>Community:jest liczbą wypłat odsetek w roku</comment>
+    <comment>Community:jest liczbą płatności kuponowych w roku</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.OddLYieldBasis" xml:space="preserve">
     <value>– rodzaj podstawy wyliczania dni</value>
@@ -3223,7 +3223,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.OddFPriceYld" xml:space="preserve">
     <value>– roczna rentowność papieru wartościowego</value>
-    <comment>Community:jest rocznym dochodem z papieru wartościowego</comment>
+    <comment>Community:jest roczną stopą dochodu z papieru wartościowego</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.OddFPriceRedemption" xml:space="preserve">
     <value>– wartość wykupu papieru wartościowego przypadająca na 100 jednostek wartości nominalnej</value>
@@ -3231,7 +3231,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.OddFPriceFrequency" xml:space="preserve">
     <value>– liczba kuponów płatnych w ciągu roku</value>
-    <comment>Community:jest liczbą wypłat odsetek w roku</comment>
+    <comment>Community:jest liczbą płatności kuponowych w roku</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.OddFPriceBasis" xml:space="preserve">
     <value>– rodzaj podstawy wyliczania dni</value>
@@ -3267,7 +3267,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.OddFYieldFrequency" xml:space="preserve">
     <value>– liczba kuponów płatnych w ciągu roku</value>
-    <comment>Community:jest liczbą wypłat odsetek w roku</comment>
+    <comment>Community:jest liczbą płatności kuponowych w roku</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.OddFYieldBasis" xml:space="preserve">
     <value>– rodzaj podstawy wyliczania dni</value>
@@ -3275,11 +3275,11 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.RandBetweenBottom" xml:space="preserve">
     <value>– najmniejsza liczba całkowita, jak może zostać podana przez funkcję</value>
-    <comment>Community:jest najmniejszą liczbą całkowitą zwracaną przez funkcję RANDBETWEEN</comment>
+    <comment>Community:jest najmniejszą liczbą całkowitą zwracaną przez funkcję LOS.ZAKR</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.RandBetweenTop" xml:space="preserve">
     <value>– największa liczba całkowita, jak może zostać podana przez funkcję</value>
-    <comment>Community:jest największą liczbą całkowitą zwracaną przez funkcję RANDBETWEEN</comment>
+    <comment>Community:jest największą liczbą całkowitą zwracaną przez funkcję LOS.ZAKR</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.WeekNumSerialnumber" xml:space="preserve">
     <value>– liczba seryjna daty i czasy, używana przez program Spreadsheet przy przeliczaniu daty i czasu</value>
@@ -3379,11 +3379,11 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.AccrintFrequency" xml:space="preserve">
     <value>- liczba wypłat odsetek w roku</value>
-    <comment>Community:jest liczbą wypłat kuponu w roku</comment>
+    <comment>Community:jest liczbą płatności kuponowych w roku</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.AccrintBasis" xml:space="preserve">
     <value>- rodzaj podstawy wyliczania dni</value>
-    <comment>Community:jest typem stosowanej konwencji obliczania liczby dni</comment>
+    <comment>Community:jest typem stosowanej podstawy liczenia dni</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.AccrintCalcmethod" xml:space="preserve">
     <value>- wartość logiczna: naliczone odsetki od daty emisji = PRAWDA lub wartość pominięta; obliczenia od daty ostatniej wypłaty odsetek = FAŁSZ</value>
@@ -3407,7 +3407,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.AccrintmBasis" xml:space="preserve">
     <value>– rodzaj podstawy wyliczania dni</value>
-    <comment>Community:jest typem stosowanej konwencji obliczania liczby dni</comment>
+    <comment>Community:jest typem stosowanej podstawy liczenia dni</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.WorkDayStartdate" xml:space="preserve">
     <value>– liczba seryjna reprezentująca datę początkową</value>
@@ -3415,7 +3415,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.WorkDayDays" xml:space="preserve">
     <value>– liczba dni roboczych (nie koniec tyg. i nie święta) przed lub po dacie początkowej</value>
-    <comment>Community:jest liczbą dni roboczych, z wyłączeniem weekendów i świąt, przed lub po start_date</comment>
+    <comment>Community:jest liczbą dni roboczych, z wyłączeniem weekendów i świąt, przed lub po data_pocz</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.WorkDayHolidays" xml:space="preserve">
     <value>– opcjonalna tablica jednej lub więcej liczb seryjnych daty do wyłączenia z kalendarza dni roboczych, jak np. święta państwowe lub kościelne</value>
@@ -3475,7 +3475,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.CubeKpiMemberKpiproperty" xml:space="preserve">
     <value>- właściwość współczynnika KPI</value>
-    <comment>Community:jest współczynnikiem KPI</comment>
+    <comment>Community:jest właściwością KPI</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.CubeKpiMemberCaption" xml:space="preserve">
     <value>- podpis, który ma być wyświetlany w komórce</value>
@@ -3627,11 +3627,11 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ChisqDotTestActualrange" xml:space="preserve">
     <value>- zakres danych zawierający wartości zaobserwowane, które mają zostać porównane z wartościami oczekiwanymi</value>
-    <comment>Community:jest przedziałem danych zawierającym obserwacje do porównania z wartościami oczekiwanymi</comment>
+    <comment>Community:jest zakresem danych zawierającym obserwacje do porównania z wartościami oczekiwanymi</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ChisqDotTestExpectedrange" xml:space="preserve">
     <value>- zakres danych zawierający stosunek iloczynu sum wierszy i sum kolumn do sumy końcowej</value>
-    <comment>Community:jest przedziałem danych zawierającym stosunek iloczynu sum wierszy i sum kolumn do sumy końcowej</comment>
+    <comment>Community:jest zakresem danych zawierającym stosunek iloczynu sum wierszy i sum kolumn do sumy końcowej</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.FDotTestArray1" xml:space="preserve">
     <value>- pierwsza tablica lub zakres danych, może zawierać liczby lub nazwy, tablice albo odwołania zawierające liczby (puste są ignorowane)</value>
@@ -3679,7 +3679,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.GammaDotDistBeta" xml:space="preserve">
     <value>- parametr rozkładu (liczba dodatnia). Jeśli parametr beta = 1, funkcja ROZKŁ.GAMMA zwraca standardowy rozkład gamma</value>
-    <comment>Community:jest parametrem rozkładu, liczbą dodatnią. Jeśli beta = 1, GAMMA.DIST zwraca standardowy rozkład gamma</comment>
+    <comment>Community:jest parametrem rozkładu, liczbą dodatnią. Jeśli beta = 1, ROZKŁ.GAMMA zwraca standardowy rozkład gamma</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.GammaDotDistCumulative" xml:space="preserve">
     <value>- wartość logiczna: zwrócenie funkcji rozkładu skumulowanego = PRAWDA; zwrócenie funkcji gęstości prawdopodobieństwa = FAŁSZ lub pominięta</value>
@@ -3695,7 +3695,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.GammaDotInvBeta" xml:space="preserve">
     <value>- parametr rozkładu (liczba dodatnia). Jeśli parametr beta = 1, funkcja ROZKŁ.GAMMA.ODW zwraca odwrotność standardowego rozkładu gamma</value>
-    <comment>Community:jest parametrem rozkładu, liczbą dodatnią. Jeśli beta = 1, GAMMA.INV zwraca funkcję odwrotną do standardowego rozkładu gamma</comment>
+    <comment>Community:jest parametrem rozkładu, liczbą dodatnią. Jeśli beta = 1, ROZKŁ.GAMMA.ODWR zwraca funkcję odwrotną do standardowego rozkładu gamma</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ModeMultNumber1" xml:space="preserve">
     <value>- od 1 do 255 liczb lub nazw albo odwołań zawierających liczby, dla których ma być obliczona funkcja WYST.NAJCZĘŚCIEJ.TABL</value>
@@ -3923,7 +3923,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.WeibullDotDistCumulative" xml:space="preserve">
     <value>- wartość logiczna: w przypadku funkcji rozkładu skumulowanego użyj wartości PRAWDA; w przypadku funkcji gęstości prawdopodobieństwa użyj wartości FAŁSZ</value>
-    <comment>Community:jest wartością logiczną: dla dystrybuanty należy użyć TRUE; dla funkcji masy prawdopodobieństwa należy użyć FALSE</comment>
+    <comment>Community:jest wartością logiczną: dla dystrybuanty należy użyć wartości PRAWDA; dla funkcji masy prawdopodobieństwa należy użyć wartości FAŁSZ</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.NetworkDaysIntlStartdate" xml:space="preserve">
     <value>- liczba seryjna reprezentująca datę początkową</value>
@@ -3947,7 +3947,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.WorkDayIntlDays" xml:space="preserve">
     <value>- liczba dni roboczych (nieprzypadających w weekendy i święta) przed datą data_pocz lub po tej dacie</value>
-    <comment>Community:jest liczbą dni roboczych, z wyłączeniem weekendów i świąt, przed lub po start_date</comment>
+    <comment>Community:jest liczbą dni roboczych, z wyłączeniem weekendów i świąt, przed lub po data_pocz</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.WorkDayIntlWeekend" xml:space="preserve">
     <value>- liczba lub ciąg określający, kiedy występują weekendy</value>
@@ -4115,7 +4115,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.HypgeomDotDistCumulative" xml:space="preserve">
     <value>- wartość logiczna: dla funkcji rozkładu skumulowanego należy użyć wartości PRAWDA; dla funkcji gęstości prawdopodobieństwa należy użyć wartości FAŁSZ</value>
-    <comment>Community:jest wartością logiczną: dla dystrybuanty należy użyć TRUE; dla funkcji gęstości prawdopodobieństwa należy użyć FALSE</comment>
+    <comment>Community:jest wartością logiczną: dla dystrybuanty należy użyć wartości PRAWDA; dla funkcji gęstości prawdopodobieństwa należy użyć wartości FAŁSZ</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.LogNormDistX" xml:space="preserve">
     <value>- wartość, dla której ma zostać oszacowana funkcja (liczba dodatnia)</value>
@@ -4159,7 +4159,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.NegbinomDotDistCumulative" xml:space="preserve">
     <value>- wartość logiczna: w przypadku funkcji rozkładu skumulowanego należy użyć wartości PRAWDA; w przypadku funkcji masy prawdopodobieństwa należy użyć wartości FAŁSZ</value>
-    <comment>Community:jest wartością logiczną: dla dystrybuanty należy użyć TRUE; dla funkcji prawdopodobieństwa należy użyć FALSE</comment>
+    <comment>Community:jest wartością logiczną: dla dystrybuanty należy użyć wartości PRAWDA; dla funkcji masy prawdopodobieństwa należy użyć wartości FAŁSZ</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.NormSDistZ" xml:space="preserve">
     <value>- wartość, dla której ma zostać wyznaczony rozkład</value>
@@ -4203,11 +4203,11 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ErfPreciseX" xml:space="preserve">
     <value>- dolne ograniczenie przy wyznaczaniu wartości FUNKCJA.BŁ.DOKŁ</value>
-    <comment>Community:jest dolną granicą całkowania funkcji ERF.PRECISE</comment>
+    <comment>Community:jest dolną granicą całkowania funkcji FUNKCJA.BŁ.DOKŁ</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ErfcPreciseX" xml:space="preserve">
     <value>- dolne ograniczenie przy wyznaczaniu wartości KOMP.FUNKCJA.BŁ.DOKŁ</value>
-    <comment>Community:jest dolną granicą całkowania funkcji ERFC.PRECISE</comment>
+    <comment>Community:jest dolną granicą całkowania funkcji KOMP.FUNKCJA.BŁ.DOKŁ</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.GammaLnPreciseX" xml:space="preserve">
     <value>- wartość, dla której będzie obliczana funkcja ROZKŁAD.LIN.GAMMA.DOKŁ, liczba dodatnia</value>
@@ -4263,27 +4263,27 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ImTanInumber" xml:space="preserve">
     <value>- liczba zespolona, dla której ma zostać obliczony tangens.</value>
-    <comment>Community:jest liczbą zespoloną, dla której chce Pan/Pani obliczyć tangens</comment>
+    <comment>Community:jest liczbą zespoloną, dla której ma zostać obliczony tangens</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ImCotInumber" xml:space="preserve">
     <value>- liczba zespolona, dla której ma zostać obliczony cotangens.</value>
-    <comment>Community:jest liczbą zespoloną, dla której chce Pan/Pani obliczyć cotangens</comment>
+    <comment>Community:jest liczbą zespoloną, dla której ma zostać obliczony cotangens</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ImCscInumber" xml:space="preserve">
     <value>- liczba zespolona, dla której ma zostać obliczony cosecans.</value>
-    <comment>Community:jest liczbą zespoloną, dla której chce Pan/Pani obliczyć kosekans</comment>
+    <comment>Community:jest liczbą zespoloną, dla której ma zostać obliczony kosekans</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ImCscHInumber" xml:space="preserve">
     <value>- liczba zespolona, dla której ma zostać obliczony cosecans hiperboliczny.</value>
-    <comment>Community:jest liczbą zespoloną, dla której chce Pan/Pani obliczyć kosekans hiperboliczny</comment>
+    <comment>Community:jest liczbą zespoloną, dla której ma zostać obliczony kosekans hiperboliczny</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ImSecInumber" xml:space="preserve">
     <value>- liczba zespolona, dla której ma zostać obliczony secans.</value>
-    <comment>Community:jest liczbą zespoloną, dla której chce Pan/Pani obliczyć sekans</comment>
+    <comment>Community:jest liczbą zespoloną, dla której ma zostać obliczony sekans</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ImSecHInumber" xml:space="preserve">
     <value>- liczba zespolona, dla której ma zostać obliczony secans hiperboliczny.</value>
-    <comment>Community:jest liczbą zespoloną, dla której chce Pan/Pani obliczyć sekans hiperboliczny</comment>
+    <comment>Community:jest liczbą zespoloną, dla której ma zostać obliczony sekans hiperboliczny</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.BitAndNumber1" xml:space="preserve">
     <value>— reprezentacja dziesiętna liczby dwójkowej, która ma zostać wyznaczona.</value>
@@ -4343,11 +4343,11 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.XOrLogical1" xml:space="preserve">
     <value>- od 1 do 254 testowanych warunków, które mogą mieć wartość PRAWDA albo FAŁSZ, mogą być wartościami logicznymi, tablicami lub odwołaniami.</value>
-    <comment>Community:to od 1 do 254 warunków do sprawdzenia, które mogą mieć wartość TRUE lub FALSE i mogą być wartościami logicznymi, tablicami lub odwołaniami</comment>
+    <comment>Community:to od 1 do 254 warunków do sprawdzenia, które mogą mieć wartość PRAWDA lub FAŁSZ i mogą być wartościami logicznymi, tablicami lub odwołaniami</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.XOrLogical2" xml:space="preserve">
     <value>- od 1 do 254 testowanych warunków, które mogą mieć wartość PRAWDA albo FAŁSZ, mogą być wartościami logicznymi, tablicami lub odwołaniami.</value>
-    <comment>Community:to od 1 do 254 warunków do sprawdzenia, które mogą mieć wartość TRUE lub FALSE i mogą być wartościami logicznymi, tablicami lub odwołaniami</comment>
+    <comment>Community:to od 1 do 254 warunków do sprawdzenia, które mogą mieć wartość PRAWDA lub FAŁSZ i mogą być wartościami logicznymi, tablicami lub odwołaniami</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.PDurationRate" xml:space="preserve">
     <value>— stopa procentowa dla okresu.</value>
@@ -4383,11 +4383,11 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.DaysEnddate" xml:space="preserve">
     <value>— data_początkowa i data_końcowa to dwie daty, dla których ma zostać określona liczba dni zawartych między nimi.</value>
-    <comment>Community:start_date i end_date to dwie daty, między którymi ma zostać ustalona liczba dni</comment>
+    <comment>Community:data_początkowa i data_końcowa to dwie daty, między którymi ma zostać ustalona liczba dni</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.DaysStartdate" xml:space="preserve">
     <value>— data_początkowa i data_końcowa to dwie daty, dla których ma zostać określona liczba dni zawartych między nimi.</value>
-    <comment>Community:start_date i end_date to dwie daty, między którymi ma zostać ustalona liczba dni</comment>
+    <comment>Community:data_początkowa i data_końcowa to dwie daty, między którymi ma zostać ustalona liczba dni</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.BinomDistRangeTrials" xml:space="preserve">
     <value>— liczba niezależnych prób.</value>
@@ -4403,7 +4403,7 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.BinomDistRangeNumbers2" xml:space="preserve">
     <value>W przypadku podania ta funkcja zwraca prawdopodobieństwo tego, że liczba pomyślnych prób będzie zawierać się między liczbami liczba_s i liczba_s2.</value>
-    <comment>Community:jeśli zostanie podany, funkcja zwraca prawdopodobieństwo, że liczba udanych prób będzie mieścić się między number_s a number_s2</comment>
+    <comment>Community:jeśli zostanie podany, funkcja zwraca prawdopodobieństwo, że liczba udanych prób będzie mieścić się między liczba_s a liczba_s2</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.GammaX" xml:space="preserve">
     <value>- wartość, dla której ma zostać obliczona funkcja Gamma.</value>
@@ -4511,11 +4511,11 @@
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ImSinHInumber" xml:space="preserve">
     <value>– liczba zespolona, dla której ma zostać obliczony sinus hiperboliczny.</value>
-    <comment>Community:jest liczbą zespoloną, dla której chce Pan/Pani obliczyć sinus hiperboliczny</comment>
+    <comment>Community:jest liczbą zespoloną, dla której ma zostać obliczony sinus hiperboliczny</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.ImCosHInumber" xml:space="preserve">
     <value>– liczba zespolona, dla której ma zostać obliczony cosinus hiperboliczny.</value>
-    <comment>Community:jest liczbą zespoloną, dla której chce Pan/Pani obliczyć cosinus hiperboliczny</comment>
+    <comment>Community:jest liczbą zespoloną, dla której ma zostać obliczony cosinus hiperboliczny</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.FunctionFilterXMLXml" xml:space="preserve">
     <value>- ciąg w prawidłowym formacie XML</value>
@@ -4582,7 +4582,7 @@
     <comment>AI</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.IfsLogicaltest" xml:space="preserve">
-    <value>jest dowolną wartością lub wyrażeniem warunkowym, którego wynikiem może być TRUE lub FALSE</value>
+    <value>jest dowolną wartością lub wyrażeniem, którego wynikiem może być PRAWDA lub FAŁSZ</value>
     <comment>AI</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.XLookupLookuparray" xml:space="preserve">
@@ -4602,19 +4602,19 @@
     <comment>AI</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.XLookupLookupvalue" xml:space="preserve">
-    <value>jest kluczem wyszukiwania</value>
+    <value>jest wartością do wyszukania</value>
     <comment>AI</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.XMatchLookupvalue" xml:space="preserve">
-    <value>jest kluczem wyszukiwania</value>
+    <value>jest wartością do wyszukania</value>
     <comment>AI</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.XLookupSearchmode" xml:space="preserve">
-    <value>określić tryb wyszukiwania. Domyślnie wyszukiwanie będzie prowadzone od pierwszego do ostatniego elementu</value>
+    <value>określ tryb wyszukiwania. Domyślnie wyszukiwanie będzie prowadzone od pierwszego do ostatniego elementu</value>
     <comment>AI</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.XMatchSearchmode" xml:space="preserve">
-    <value>określić tryb wyszukiwania. Domyślnie wyszukiwanie będzie prowadzone od pierwszego do ostatniego elementu</value>
+    <value>określ tryb wyszukiwania. Domyślnie wyszukiwanie będzie prowadzone od pierwszego do ostatniego elementu</value>
     <comment>AI</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.SortArray" xml:space="preserve">
@@ -4670,7 +4670,7 @@
     <comment>AI</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.SingleValue" xml:space="preserve">
-    <value>jest pojedynczym elementem, zakresem lub tablicą do przecięcia pośredniego</value>
+    <value>jest pojedynczym elementem, zakresem lub tablicą do niejawnego przecięcia</value>
     <comment>AI</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.FieldPicturePicturePlacement" xml:space="preserve">
@@ -4730,7 +4730,7 @@
     <comment>AI</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.IfsValueiftrue" xml:space="preserve">
-    <value>jest wartością zwracaną, gdy argument Logical_test ma wartość TRUE</value>
+    <value>jest wartością zwracaną, gdy argument test_logiczny ma wartość PRAWDA</value>
     <comment>AI</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.FieldPictureHeight" xml:space="preserve">
@@ -4750,11 +4750,11 @@
     <comment>AI</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.XLookupMatchmode" xml:space="preserve">
-    <value>określić sposób dopasowywania lookup_value do wartości w lookup_array</value>
+    <value>określić sposób dopasowywania wyszukiwana_wartość do wartości w przeszukiwana_tablica</value>
     <comment>AI</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.XMatchMode" xml:space="preserve">
-    <value>określić sposób dopasowywania lookup_value do wartości w lookup_array</value>
+    <value>określić sposób dopasowywania wyszukiwana_wartość do wartości w przeszukiwana_tablica</value>
     <comment>AI</comment>
   </data>
   <data name="XtraSpreadsheetFunctionArgumentDescriptionStringId.MaxIfsMaxrange" xml:space="preserve">

@@ -89,7 +89,7 @@
   </data>
   <data name="MetaData_XMLLoadErrorModelTagAbsent">
     <value>Incorrect formed XML (The &lt;Model&gt; tag not found or incorrect namespace)</value>
-    <comment>Community:Chybné XML: Značka &lt;Model&gt; nebyla nalezena nebo byl zadán nesprávný názvový prostor.</comment>
+    <comment>Community:Chybné XML: Značka &lt;Model&gt; nebyla nalezena nebo byl zadán nesprávný obor názvů.</comment>
   </data>
   <data name="MetaData_XMLLoadErrorCannotResolveClassinfoInstanceType">
     <value>Can't resolve Classinfo instance type</value>
@@ -181,7 +181,7 @@
   </data>
   <data name="ConnectionProvider_KeysAutogenerationNonSupportedTypeException">
     <value>Keys autogeneration supported only for Int32 and Guid datatypes. Class Type: '{0}'</value>
-    <comment>Community:Automatické generování klíčů není podporováno pro typ třídy „{0}“. Je podporováno pouze pro datové typy 32bitové celé číslo, 64bitové celé číslo a globálně jedinečný identifikátor.</comment>
+    <comment>Community:Automatické generování klíčů není podporováno pro typ třídy „{0}“. Je podporováno pouze pro datové typy Int32, Int64 a Guid.</comment>
   </data>
   <data name="Session_CannotLoadInvalidType">
     <value>Can't load invalid Type '{0}'</value>
@@ -271,15 +271,6 @@
     <value>Dictionary already contains class info '{1}'. Possible reason: the assembly '{0}' has been loaded twice.</value>
     <comment>Community:Slovník již obsahuje ClassInfo '{1}'. Možná příčina: sestavení [{0}] bylo načteno dvakrát.</comment>
   </data>
-  <data name="">
-    <value></value>
-  </data>
-  <data name="">
-    <value></value>
-  </data>
-  <data name="">
-    <value></value>
-  </data>
   <data name="InMemorySet_ColumnNotFound" xml:space="preserve">
     <value>Sloupec '{0}' nenalezen.</value>
     <comment>Community:Sloupec '{0}' nebyl nalezen.</comment>
@@ -287,9 +278,6 @@
   <data name="Session_UnexpectedState" xml:space="preserve">
     <value>Zadaný SessionState.{0} není podporován.</value>
     <comment>Approved</comment>
-  </data>
-  <data name="CriteriaAnalizer_NullJoinClassInfo" xml:space="preserve">
-    <value>JoinClassInfo je null.</value>
   </data>
   <data name="DataView_ReferenceMembersWithCompoundKeyAreNotSupported" xml:space="preserve">
     <value>Třídy s členy struktury nejsou podporovány.</value>
@@ -1084,7 +1072,7 @@
     <comment>AI</comment>
   </data>
   <data name="InMemorySet_InvalidTypeString" xml:space="preserve">
-    <value>Načítání XML: Neplatný název typu.</value>
+    <value>Načítač XML: Neplatný název typu.</value>
     <comment>AI</comment>
   </data>
   <data name="InMemorySet_XMLException_choiceNodeNotFound" xml:space="preserve">

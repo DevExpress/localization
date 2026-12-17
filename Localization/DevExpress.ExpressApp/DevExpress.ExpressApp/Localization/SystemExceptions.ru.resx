@@ -119,7 +119,7 @@
   </resheader>
   <data name="ActionMethodShouldBeNonGeneric" xml:space="preserve">
     <value>Невозможно создать действие для метода {0} класса {1}. Метод не должен быть параметризованным</value>
-    <comment>Community:Не удалось создать действие для метода {0} класса {1}. Метод действия не должен быть обобщённым</comment>
+    <comment>Community:Не удалось создать действие для метода {0} класса {1}. Метод действия не должен быть обобщенным</comment>
   </data>
   <data name="ActionMethodShouldBeParameterless" xml:space="preserve">
     <value>Невозможно создать действие для метода {0} класса {1}. Метод не должен принимать параметры</value>
@@ -135,7 +135,7 @@
   </data>
   <data name="AnErrorHasOccurredWhileProcessingAShortcut" xml:space="preserve">
     <value>Произошла ошибка при обработке клавиатурной команды: {0}</value>
-    <comment>Community:При обработке ссылки возникает ошибка: {0}</comment>
+    <comment>Community:При обработке ярлыка возникла ошибка: {0}</comment>
   </data>
   <data name="AnErrorHasOccurredWithContext" xml:space="preserve">
     <value>Произошла ошибка, контекст: {0}</value>
@@ -143,7 +143,7 @@
   </data>
   <data name="AnUnsavedObjectCannotBeShown" xml:space="preserve">
     <value>Не сохраненный объект не может быть показан</value>
-    <comment>Community:Невозможно отобразить несохранённый объект</comment>
+    <comment>Community:Невозможно отобразить несохраненный объект</comment>
   </data>
   <data name="ApplicationIsNotStarted" xml:space="preserve">
     <value>Приложение не запущено</value>
@@ -168,10 +168,6 @@
   <data name="AutoCreateOptionIs" xml:space="preserve">
     <value>updatingReadOnlyDataStore.AutoCreateOption является {0}</value>
     <comment>Community:Значение updatingReadOnlyDataStore.AutoCreateOption — {0}</comment>
-  </data>
-  <data name="CannotAccessCollectionCollectionSourceIsBeingIntialized" xml:space="preserve">
-    <value>Вы не можете получить доступ к Collection свойству, потому что Collection Source в данный момент инициализируется. Эта ошибка может возникнуть, например, когда вы пытаетесь получить доступ к коллекции в методе OnActivated контроллера. Чтобы избежать этой ошибки, следует обращаться к коллекции позже, когда Collection Source уже инициализирован Лучший способ сделать это – подписаться на событие CollectionChanged. Обратитесь к документации продукта для получения более подробной информации по этим классам и методам. Если это не поможет, обратитесь в нашу Службу Поддержки на https://supportcenter.devexpress.com/</value>
-    <comment>Community:Доступ к свойству Collection невозможен, поскольку источник коллекции сейчас инициализируется. Эта ошибка может возникнуть, например, при попытке обратиться к свойству Collection в методе OnActivated класса ViewController. Чтобы избежать этой ошибки, необходимо обращаться к свойству Collection позднее, когда источник коллекции уже инициализирован. Лучше всего для этого обработать событие CollectionChanged. Подробные сведения об этих классах и методах приведены в документации продукта. Если это не поможет, обратитесь в нашу службу поддержки по адресу https://supportcenter.devexpress.com/</comment>
   </data>
   <data name="CannotAddCollectionProperty" xml:space="preserve">
     <value>Невозможно добавить коллекцию '{0}'</value>
@@ -214,6 +210,7 @@
   </data>
   <data name="CannotFindTheMemberWithinTheClass" xml:space="preserve">
     <value>Элемент '{0}' в классе '{1}' не был найден</value>
+    <comment>Community:Не удалось найти элемент '{0}' в классе '{1}'</comment>
   </data>
   <data name="CannotFindThePropertyWithinTheClass" xml:space="preserve">
     <value>Не удается найти свойство '{0}' в классе '{1}'</value>
@@ -237,7 +234,7 @@
   </data>
   <data name="CannotReadDictionaryFromResource" xml:space="preserve">
     <value>Не удается прочитать словарь из ресурса '{0}' сборки '{1}'</value>
-    <comment>Community:Невозможно прочитать словарь из ресурса '{1}' сборки '{0}'</comment>
+    <comment>Community:Невозможно прочитать словарь из ресурса '{0}' сборки '{1}'</comment>
   </data>
   <data name="CannotSetEditValueAvailableValues" xml:space="preserve">
     <value>Не удается установить EditValue по тексту '{0}', доступные значения: \r\n{1}</value>
@@ -265,7 +262,7 @@
   </data>
   <data name="CompatibilityDatabaseIsOldError" xml:space="preserve">
     <value>База данных имеет более раннюю версию, чем приложение. База данных должна быть обновлена.</value>
-    <comment>Community:Версия базы данных старее версии приложения. Необходимо обновить базу данных.</comment>
+    <comment>Community:Версия базы данных более ранняя, чем версия приложения. Необходимо обновить базу данных.</comment>
   </data>
   <data name="ConfigFileDoesNotExists" xml:space="preserve">
     <value>Конфигурационный файл {0} не существует</value>
@@ -375,10 +372,6 @@
     <value>Коллекции имен и значений должны иметь одинаковую длину</value>
     <comment>Community:Коллекции имен и значений должны иметь одинаковое количество элементов</comment>
   </data>
-  <data name="NodeContainsDuplicatedChildNodes" xml:space="preserve">
-    <value>Узел '{0}' содержит 2 дочерних узла со значением '{1}' в ключевом атрибуте.\r\n Node1: '{2}'\r\n Node2: '{3}'</value>
-    <comment>Community:Узел '{0}' содержит два дочерних узла со значением '{1}' в ключевом атрибуте. \r\n  Узел1: '{2}'\r\n  Узел2: '{3}'</comment>
-  </data>
   <data name="NodeWasNotFound" xml:space="preserve">
     <value>Узел '{0}' не найден</value>
     <comment>Approved</comment>
@@ -405,7 +398,7 @@
   </data>
   <data name="PermissionIsDenied" xml:space="preserve">
     <value>Нет доступа</value>
-    <comment>Community:В разрешении отказано</comment>
+    <comment>Community:Отказано в доступе</comment>
   </data>
   <data name="ProcessWasAborted" xml:space="preserve">
     <value>Процесс был прерван</value>
@@ -465,7 +458,7 @@
   </data>
   <data name="TheExpressionShouldConsistOf" xml:space="preserve">
     <value>Выражение должно состоять из выражения поиска и имени атрибута-источника, которые разделяются символом ';': '{0}'</value>
-    <comment>Community:Выражение должно состоять из поискового выражения и имени исходного атрибута, разделённых символом ';': '{0}'</comment>
+    <comment>Community:Выражение должно состоять из поискового выражения и имени исходного атрибута, разделенных символом ';': '{0}'</comment>
   </data>
   <data name="TheExpressionStringContainsANumberOfExpressions" xml:space="preserve">
     <value>Строка 'expressionString' содержит {0} выражений</value>
@@ -478,9 +471,6 @@
   <data name="ThereIsAlreadyRegisteredCreatorForFormat" xml:space="preserve">
     <value>Уже имеется создатель, зарегистрированный для формата '{0}'</value>
     <comment>Community:Для формата '{0}' уже зарегистрирован создатель</comment>
-  </data>
-  <data name="TheSourceNodeCannotAddressToSeveralNodes" xml:space="preserve">
-    <value>SourceNode='{0}\\{1}' может обратиться к нескольким '{1}' узлам (более одного)</value>
   </data>
   <data name="TheTypeAttributeCannotBeEmpty" xml:space="preserve">
     <value>Аттрибут 'Type' не может быть пустым</value>
@@ -500,11 +490,11 @@
   </data>
   <data name="TypeIsNotAEnum" xml:space="preserve">
     <value>Тип '{0}' не является перечисляемым</value>
-    <comment>Community:Тип '{0}' не является типом перечислимых данных</comment>
+    <comment>Community:Тип '{0}' не является перечислением</comment>
   </data>
   <data name="UnableToAssignDisabledActionItem" xml:space="preserve">
     <value>Невозможно присвоить отключенный элемент. Действие: {0}. Элемент: {1}. Причины отключения: {2}</value>
-    <comment>Community:Невозможно назначить отключённый элемент. Действие: {0}. Элемент: {1}. Причины отключения: {2}</comment>
+    <comment>Community:Невозможно назначить отключенный элемент. Действие: {0}. Элемент: {1}. Причины отключения: {2}</comment>
   </data>
   <data name="UnableToAssignInvisibleActionItem" xml:space="preserve">
     <value>Невозможно присвоить невидимый элемент. Действие: {0}. Элемент: {1}. Причины невидимости: {2}</value>
@@ -544,7 +534,7 @@
   </data>
   <data name="UnableToExecuteDisabledOrInactiveAction" xml:space="preserve">
     <value>Невозможно выполнить выключенные или неактивные действия {2}. Причины отключения: {0} Причины неактивности: {1}</value>
-    <comment>Community:Невозможно выполнить отключённое или неактивное действие {2}. Причины отключения: {0}, причины неактивности: {1}</comment>
+    <comment>Community:Невозможно выполнить отключенное или неактивное действие {2}. Причины отключения: {0}, причины неактивности: {1}</comment>
   </data>
   <data name="UnableToFindADetailViewForType" xml:space="preserve">
     <value>Не удается найти детальное представление для объекта типа '{0}'</value>
@@ -584,9 +574,11 @@
   </data>
   <data name="ValidationCannotFindTheAssociatedMemberInTargetClassForCollectionProperty" xml:space="preserve">
     <value>Коллекционное свойство {0} класса {1} не имеет ассоциированного элемента в целевом объекте класса {2}</value>
+    <comment>Community:Свойство-коллекция {0} класса {1} не имеет связанного элемента в классе целевого объекта {2}</comment>
   </data>
   <data name="InfiniteRecursionDetectedInGenerateColumns" xml:space="preserve">
     <value>Обнаружена бесконечная рекурсия: '{0}' класс при вызове метода 'GenerateColumns' {1} раз</value>
+    <comment>Community:Обнаружена бесконечная рекурсия при создании столбцов списочного представления класса '{0}'. Число вложений превышает предел {1} (заданный с помощью свойства MaxRecursionDepth). Проверьте структуру модели данных.</comment>
   </data>
   <data name="ValidationCannotFindThePropertyWithinTheClass" xml:space="preserve">
     <value>Не удается проверить контрольное правило '{0}', использующее свойство '{1}', так как это свойство отсутствует в целевом классе '{2}'</value>
@@ -614,9 +606,11 @@
   </data>
   <data name="InvalidStreamDataException" xml:space="preserve">
     <value>Ошибка загрузки из кеша. Свяжитесь с Вашим администратором для уточнения деталей.</value>
+    <comment>Community:Ошибка загрузки кэша. За дополнительными сведениями обратитесь к администратору.</comment>
   </data>
   <data name="CustomPersistentPropertiesAreNotSupported" xml:space="preserve">
     <value>Сохраняемые свойства не могут быть добавлены к типу '{0}' через Редактор Модели или систему TypesInfo.</value>
+    <comment>Community:Пользовательские сохраняемые свойства (определенные в модели приложения или непосредственно в системе TypesInfo) не поддерживаются для типа '{0}'.</comment>
   </data>
   <data name="DuplicatedVisibleInDashboardsClassCaption" xml:space="preserve">
     <value>Тип '{0}' и тип '{1}' имеют одинаковый заголовок '{2}' и поэтому не могут быть использованы в модуле Dashboards. Все типы, к которым применён атрибут VisibleInDashboards, должны иметь уникальные заголовки.</value>
@@ -624,5 +618,10 @@
   </data>
   <data name="SharedPartIncorrectRegistration" xml:space="preserve">
     <value>Интерфейс '{0}' зарегистрирован как Shared Part. Хотя бы один наследник от этого интерфейса должен быть зарегистрирован как сущность.</value>
+    <comment>Community:Интерфейс '{0}' зарегистрирован как общая часть. От него должен наследоваться хотя бы один интерфейс, зарегистрированный как сущность.</comment>
+  </data>
+  <data name="TenantNotFound" xml:space="preserve">
+    <value>Клиент '{0}' не существует.</value>
+    <comment>AI</comment>
   </data>
 </root>

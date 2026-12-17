@@ -99,50 +99,96 @@
   </resheader>
   <data name="ActionIsNotSingleChoiceAction" xml:space="preserve">
     <value>不能註冊 '{0}' 行動 '{1}' 行動的容器中。'{0}' 行動不是 '{2}' 類型。</value>
+    <comment>Community:無法在 '{1}' 動作容器中註冊 '{0}' 動作。'{0}' 動作不是 '{2}' 型別。</comment>
   </data>
   <data name="ApplicationUpdateError" xml:space="preserve">
     <value>此更新已成功完成。但是，資料庫的版本是仍然大於應用程式的版本。請聯繫您的系統管理員。</value>
+    <comment>Community:更新已成功完成。但資料庫版本仍高於應用程式版本。請連絡系統管理員。</comment>
   </data>
   <data name="CircularReference" xml:space="preserve">
     <value>不能完成此操作，因為它將導致循環參考。</value>
+    <comment>Community:無法完成此作業，因為這會造成循環參考。</comment>
   </data>
   <data name="CriteriaEditorsDataTypeIsNull" xml:space="preserve">
     <value>請指定您要為其構造一個標準的物件類型。</value>
+    <comment>Community:請指定要為其建立準則的物件型別。</comment>
   </data>
   <data name="FieldValueSizeExceedsMaxLength" xml:space="preserve">
     <value>此欄位值的長度不能超過 {0}</value>
+    <comment>Community:此欄位值的長度不得超過 {0}</comment>
   </data>
   <data name="LogonAttemptsAmountedToLimitWin" xml:space="preserve">
     <value>後三次不成功的登錄嘗試，現在應用程式將會封閉。請考慮聯繫管理員，瞭解有關您的登錄資訊。</value>
+    <comment>Community:登入已失敗三次，應用程式現在將關閉。建議您就登入資訊連絡管理員。</comment>
   </data>
   <data name="MaskValidationErrorMessage" xml:space="preserve">
     <value>輸入缺少符號</value>
+    <comment>Community:輸入內容缺少字元</comment>
   </data>
   <data name="ObjectAccessPermissionCannotBeEmpty" xml:space="preserve">
     <value>的物件類型欄位不能為空和至少一個訪問欄位必須有值，不同于無。</value>
+    <comment>Community:[物件型別] 欄位不得為空白，且至少一個存取欄位的值必須不是 "無"。</comment>
   </data>
   <data name="ObjectToSaveWasChanged" xml:space="preserve">
     <value>您試圖保存的物件是由其他使用者更改。請刷新資料。</value>
+    <comment>Community:您嘗試儲存的物件已由另一位使用者變更。請重新整理資料。</comment>
   </data>
   <data name="RequestedObjectHasBeenDeleted" xml:space="preserve">
     <value>的資料顯示在唯讀模式下，因為它已被刪除。</value>
+    <comment>Community:資料已刪除，因此以唯讀模式顯示。</comment>
   </data>
   <data name="RequestedObjectIsNotFound" xml:space="preserve">
     <value>請求物件找不到和不能被處理。</value>
+    <comment>Community:找不到要求的物件，無法處理。</comment>
   </data>
   <data name="SimultaneousChangeDataMessage" xml:space="preserve">
     <value>警告： 在檢測到的相同的資訊在不同的視窗視圖中同時修改： \n{0} \n它將有可能將修改保存在一個視窗/視圖僅中。</value>
+    <comment>Community:警告:偵測到不同視窗/檢視同時修改相同資訊:\n
+{0}\n
+只能儲存其中一個視窗/檢視中的修改。</comment>
   </data>
   <data name="SimultaneousChangeDataMessageItem" xml:space="preserve">
     <value>-'{0}' 視窗/視圖 ({1})、 '{2}' 物件 ({3})</value>
+    <comment>Community: - '{0}' 視窗/檢視 ({1})，'{2}' 物件 ({3})</comment>
   </data>
   <data name="TheFollowingErrorOccurred" xml:space="preserve">
     <value>出現以下錯誤：</value>
+    <comment>Community:發生下列錯誤:</comment>
   </data>
   <data name="UserFriendlyConnectionFailedException" xml:space="preserve">
     <value>與資料庫的連接失敗。請聯繫您的系統管理員。</value>
+    <comment>Community:無法連線至資料庫。請連絡系統管理員。</comment>
   </data>
   <data name="UserFriendlySqlException" xml:space="preserve">
     <value>一個錯誤發生了連接到資料庫。請聯繫您的系統管理員。</value>
+    <comment>Community:連線至資料庫時發生錯誤。請連絡系統管理員。</comment>
+  </data>
+  <data name="SystemExceptionMessageFormat" xml:space="preserve">
+    <value>發生編號為 {0} 的錯誤。\r\n錯誤訊息:{1}</value>
+    <comment>AI</comment>
+  </data>
+  <data name="AsyncOperationInProgress" xml:space="preserve">
+    <value>作業已中止。非同步作業正在進行。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="CannotLoadUserSettingsFromFile" xml:space="preserve">
+    <value>無法從 Model.xafml 檔案載入使用者設定。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="UserSettingsFailureSuggestion" xml:space="preserve">
+    <value>請參閱記錄檔，了解此次失敗原因的詳細資料。若需要進一步協助，請連絡管理員。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="CannotLoadUserSettingsFromTheDatabase" xml:space="preserve">
+    <value>無法從資料庫載入使用者設定。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="CannotSaveUserSettingsToTheDatabase" xml:space="preserve">
+    <value>無法將使用者設定儲存至資料庫。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="ResearchTheErrorDetailsBelow" xml:space="preserve">
+    <value>請檢查下方的問題詳細資料</value>
+    <comment>AI</comment>
   </data>
 </root>

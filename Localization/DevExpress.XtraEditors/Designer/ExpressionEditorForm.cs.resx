@@ -188,7 +188,7 @@
   <data name="AddMinutes.Description" xml:space="preserve">
     <value>AddMinutes (DateTime, MinutesCount)
 Vrátí hodnotu data a času, který je zadaný počet minut od zadaného DateTime.</value>
-    <comment>Community:AddMinutes(Datum a čas, Počet minut)
+    <comment>Community:AddMinutes(DateTime, MinutesCount)
 Vrací hodnotu data a času posunutou o zadaný počet minut vůči zadanému datu a času.</comment>
   </data>
   <data name="Fields Description Prefix" xml:space="preserve">
@@ -218,7 +218,7 @@ Vrací hodnotu data a času posunutou o zadaný počet minut vůči zadanému da
   <data name="Remove3Param.Description" xml:space="preserve">
     <value>Remove (String, StartPosition, délka)
 Odstraní zadaný počet znaků z této instance, začíná na určené pozici.</value>
-    <comment>Community:Remove(Řetězec, PočátečníPozice, Délka)
+    <comment>Community:Remove(String, StartPosition, Length)
 Odstraní z této instance zadaný počet znaků počínaje zadanou pozicí.</comment>
   </data>
   <data name="SingleAggregate.Description" xml:space="preserve">
@@ -230,7 +230,7 @@ Vrátí jeden objekt z kolekce.</comment>
   <data name="Remove2Param.Description" xml:space="preserve">
     <value>Odstranit (String, StartPosition)
 Odstraní všechny znaky z této instance, začíná na určené pozici.</value>
-    <comment>Community:Remove(Řetězec, PočátečníPozice)
+    <comment>Community:Remove(String, StartPosition)
 Odstraní z této instance všechny znaky počínaje zadanou pozicí.</comment>
   </data>
   <data name="functionsTypes.Properties.AggregateItems" xml:space="preserve">
@@ -308,32 +308,32 @@ Ověřuje existenci vlastnosti v objektu.</value>
     <comment>AI</comment>
   </data>
   <data name="Abs.Description" xml:space="preserve">
-    <value>Abs(Hodnota)
+    <value>Abs(Value)
 Vrací absolutní, nezápornou hodnotu zadaného číselného výrazu.</value>
     <comment>AI</comment>
   </data>
   <data name="Acos.Description" xml:space="preserve">
-    <value>Acos(Hodnota)
+    <value>Acos(Value)
 Vrací arkuskosinus čísla (úhel v radiánech, jehož kosinus je roven zadanému výrazu s plovoucí desetinnou čárkou).</value>
     <comment>AI</comment>
   </data>
   <data name="AddDays.Description" xml:space="preserve">
-    <value>AddDays(Datum a čas, Počet dní)
+    <value>AddDays(DateTime, DaysCount)
 Vrací hodnotu data a času posunutou o zadaný počet dní vůči zadanému datu a času.</value>
     <comment>AI</comment>
   </data>
   <data name="AddHours.Description" xml:space="preserve">
-    <value>AddHours(Datum a čas, Počet hodin)
+    <value>AddHours(DateTime, HoursCount)
 Vrací hodnotu data a času posunutou o zadaný počet hodin vůči zadanému datu a času.</value>
     <comment>AI</comment>
   </data>
   <data name="AddMilliSeconds.Description" xml:space="preserve">
-    <value>AddMilliSeconds(Datum a čas, Počet milisekund)
+    <value>AddMilliSeconds(DateTime, MilliSecondsCount)
 Vrací hodnotu data a času posunutou o zadaný počet milisekund vůči zadanému datu a času.</value>
     <comment>AI</comment>
   </data>
   <data name="AddMonths.Description" xml:space="preserve">
-    <value>AddMonths(Datum a čas, Počet měsíců)
+    <value>AddMonths(DateTime, MonthsCount)
 Vrací hodnotu data a času posunutou o zadaný počet měsíců vůči zadanému datu a času.</value>
     <comment>AI</comment>
   </data>
@@ -342,73 +342,73 @@ Vrací hodnotu data a času posunutou o zadaný počet měsíců vůči zadaném
     <comment>AI</comment>
   </data>
   <data name="AddSeconds.Description" xml:space="preserve">
-    <value>AddSeconds(Datum a čas, Počet sekund)
+    <value>AddSeconds(DateTime, SecondsCount)
 Vrací hodnotu data a času posunutou o zadaný počet sekund vůči zadanému datu a času.</value>
     <comment>AI</comment>
   </data>
   <data name="AddTicks.Description" xml:space="preserve">
-    <value>AddTicks(Datum a čas, Počet taktů)
+    <value>AddTicks(DateTime, TicksCount)
 Vrací hodnotu data a času posunutou o zadaný počet taktů vůči zadanému datu a času.</value>
     <comment>AI</comment>
   </data>
   <data name="AddTimeSpan.Description" xml:space="preserve">
-    <value>AddTimeSpan(Datum a čas, Časový interval)
+    <value>AddTimeSpan(DateTime, TimeSpan)
 Vrací hodnotu data a času posunutou o zadaný časový interval vůči zadanému datu a času.</value>
     <comment>AI</comment>
   </data>
   <data name="AddYears.Description" xml:space="preserve">
-    <value>AddYears(Datum a čas, Počet let)
+    <value>AddYears(DateTime, YearsCount)
 Vrací hodnotu data a času posunutou o zadaný počet let vůči zadanému datu a času.</value>
     <comment>AI</comment>
   </data>
   <data name="Ascii.Description" xml:space="preserve">
-    <value>Ascii(Řetězec)
+    <value>Ascii(String)
 Vrací hodnotu kódu ASCII prvního znaku ve znakovém výrazu.</value>
     <comment>AI</comment>
   </data>
   <data name="Asin.Description" xml:space="preserve">
-    <value>Asin(Hodnota)
+    <value>Asin(Value)
 Vrací arkussinus čísla (úhel v radiánech, jehož sinus je roven zadanému výrazu s plovoucí desetinnou čárkou).</value>
     <comment>AI</comment>
   </data>
   <data name="Atn.Description" xml:space="preserve">
-    <value>Atn(Hodnota)
+    <value>Atn(Value)
 Vrací arkustangens čísla (úhel v radiánech, jehož tangens je roven zadanému výrazu s plovoucí desetinnou čárkou).</value>
     <comment>AI</comment>
   </data>
   <data name="Atn2.Description" xml:space="preserve">
-    <value>Atn2(Hodnota1, Hodnota2)
+    <value>Atn2(Value1, Value2)
 Vrací úhel v radiánech, jehož tangens je roven podílu dvou zadaných čísel.</value>
     <comment>AI</comment>
   </data>
   <data name="AvgAggregate.Description" xml:space="preserve">
-    <value>Avg(Hodnota)
+    <value>Avg(Value)
 Vypočítá průměr hodnot v kolekci.</value>
     <comment>AI</comment>
   </data>
   <data name="BigMul.Description" xml:space="preserve">
-    <value>BigMul(Hodnota 1, Hodnota 2)
+    <value>BigMul(Value1, Value2)
 Vrací 64bitové celé číslo obsahující úplný součin dvou zadaných 32bitových čísel.</value>
     <comment>AI</comment>
   </data>
   <data name="Ceiling.Description" xml:space="preserve">
-    <value>Ceiling(Hodnota)
+    <value>Ceiling(Value)
 Vrací horní celou část zadaného číselného výrazu, tedy nejmenší celé číslo, které je větší nebo rovno tomuto výrazu.</value>
     <comment>AI</comment>
   </data>
   <data name="Char.Description" xml:space="preserve">
-    <value>Char(Číslo)
+    <value>Char(Number)
 Převede celočíselný kód ASCII na znak.</value>
     <comment>AI</comment>
   </data>
   <data name="CharIndex.Description" xml:space="preserve">
-    <value>CharIndex(Řetězec 1, Řetězec 2)
+    <value>CharIndex(String1, String2)
 Vrací počáteční pozici řetězce 1 v řetězci 2 při hledání od znakové pozice 0 až do konce řetězce.</value>
     <comment>AI</comment>
   </data>
   <data name="CharIndex3Param.Description" xml:space="preserve">
-    <value>CharIndex(Řetězec 1, Řetězec 2, Počáteční pozice)
-Vrací počáteční pozici řetězce 1 v řetězci 2 při hledání od pozice znaku určené argumentem Počáteční pozice až do konce řetězce.</value>
+    <value>CharIndex(String1, String2, StartLocation)
+Vrací počáteční pozici řetězce 1 v řetězci 2 při hledání od pozice znaku určené argumentem StartLocation až do konce řetězce.</value>
     <comment>AI</comment>
   </data>
   <data name="BitwiseOr.Description" xml:space="preserve">
@@ -416,27 +416,27 @@ Vrací počáteční pozici řetězce 1 v řetězci 2 při hledání od pozice z
     <comment>AI</comment>
   </data>
   <data name="Concat.Description" xml:space="preserve">
-    <value>Concat(Řetězec1, ... , ŘetězecN)
+    <value>Concat(String1, ... , StringN)
 Vrací řetězcovou hodnotu obsahující zřetězení aktuálního řetězce s libovolnými dalšími řetězci.</value>
     <comment>AI</comment>
   </data>
   <data name="Contains.Description" xml:space="preserve">
-    <value>Contains(Řetězec, Podřetězec)
+    <value>Contains(String, SubString)
 Vrací hodnotu Pravda, pokud se podřetězec vyskytuje v řetězci; jinak vrací hodnotu Nepravda.</value>
     <comment>AI</comment>
   </data>
   <data name="ConvertToTimeZone.Description" xml:space="preserve">
-    <value>ConvertToTimeZone(Datum a čas s posunem, Řetězec)
+    <value>ConvertToTimeZone(DateTimeOffset, String)
 Převede hodnotu data a času s posunem na odpovídající hodnotu v zadaném časovém pásmu.</value>
     <comment>AI</comment>
   </data>
   <data name="Cos.Description" xml:space="preserve">
-    <value>Cos(Hodnota)
+    <value>Cos(Value)
 Vrací kosinus úhlu zadaného v radiánech.</value>
     <comment>AI</comment>
   </data>
   <data name="Cosh.Description" xml:space="preserve">
-    <value>Cosh(Hodnota)
+    <value>Cosh(Value)
 Vrací hyperbolický kosinus úhlu zadaného v radiánech.</value>
     <comment>AI</comment>
   </data>
@@ -491,17 +491,17 @@ Vrací hodnotu data bez času sestavenou ze zadaných hodnot Year, Month a Day.<
     <comment>AI</comment>
   </data>
   <data name="DateTimeFromParts3.Description" xml:space="preserve">
-    <value>DateTimeFromParts(Rok, Měsíc, Den)
+    <value>DateTimeFromParts(Year, Month, Day)
 Vrací hodnotu data a času vytvořenou ze zadaného roku, měsíce a dne.</value>
     <comment>AI</comment>
   </data>
   <data name="DateTimeFromParts5.Description" xml:space="preserve">
-    <value>DateTimeFromParts(Rok, Měsíc, Den, Hodina, Minuta)
+    <value>DateTimeFromParts(Year, Month, Day, Hour, Minute)
 Vrací hodnotu data a času vytvořenou ze zadaného roku, měsíce, dne, hodiny a minuty.</value>
     <comment>AI</comment>
   </data>
   <data name="DateTimeFromParts6.Description" xml:space="preserve">
-    <value>DateTimeFromParts(Rok, Měsíc, Den, Hodina, Minuta, Sekunda)
+    <value>DateTimeFromParts(Year, Month, Day, Hour, Minute, Second)
 Vrací hodnotu data a času vytvořenou ze zadaného roku, měsíce, dne, hodiny, minuty a sekundy.</value>
     <comment>AI</comment>
   </data>
@@ -511,12 +511,12 @@ Vrací hodnotu data a času sestavenou ze zadaných hodnot Year, Month, Day, Hou
     <comment>AI</comment>
   </data>
   <data name="DateTimeOffsetFromParts8.Description" xml:space="preserve">
-    <value>DateTimeOffsetFromParts(Rok, Měsíc, Den, Hodina, Minuta, Sekunda, Milisekunda, Časový posun)
+    <value>DateTimeOffsetFromParts(Year, Month, Day, Hour, Minute, Second, Millisecond, Offset)
 Vrací hodnotu data a času s časovým posunem vytvořenou ze zadaného roku, měsíce, dne, hodiny, minuty, sekundy, milisekundy a časového posunu.</value>
     <comment>AI</comment>
   </data>
   <data name="DateTimeOffsetFromParts7.Description" xml:space="preserve">
-    <value>DateTimeOffsetFromParts(Rok, Měsíc, Den, Hodina, Minuta, Sekunda, Časový posun)
+    <value>DateTimeOffsetFromParts(Year, Month, Day, Hour, Minute, Second, Offset)
 Vrací hodnotu data a času s časovým posunem vytvořenou ze zadaného roku, měsíce, dne, hodiny, minuty, sekundy a časového posunu.</value>
     <comment>AI</comment>
   </data>
@@ -531,7 +531,7 @@ Určuje, zda objekt existuje v kolekci.</value>
     <comment>AI</comment>
   </data>
   <data name="Exp.Description" xml:space="preserve">
-    <value>Exp(Hodnota)
+    <value>Exp(Value)
 Vrací exponenciální hodnotu zadaného výrazu s plovoucí desetinnou čárkou.</value>
     <comment>AI</comment>
   </data>
@@ -651,122 +651,122 @@ Vrátí hodnotu True, pokud je zadaný čas v rozsahu mezi argumenty FromTime a 
     <comment>AI</comment>
   </data>
   <data name="IsApril.Description" xml:space="preserve">
-    <value>IsApril(datum a čas)
+    <value>IsApril(DateTime)
 Vrací True, pokud zadané datum spadá do dubna.</value>
     <comment>AI</comment>
   </data>
   <data name="IsAugust.Description" xml:space="preserve">
-    <value>IsAugust(datum a čas)
+    <value>IsAugust(DateTime)
 Vrací True, pokud zadané datum spadá do srpna.</value>
     <comment>AI</comment>
   </data>
   <data name="IsDecember.Description" xml:space="preserve">
-    <value>IsDecember(datum a čas)
+    <value>IsDecember(DateTime)
 Vrací True, pokud zadané datum spadá do prosince.</value>
     <comment>AI</comment>
   </data>
   <data name="IsFebruary.Description" xml:space="preserve">
-    <value>IsFebruary(datum a čas)
+    <value>IsFebruary(DateTime)
 Vrací True, pokud zadané datum spadá do února.</value>
     <comment>AI</comment>
   </data>
   <data name="IsJanuary.Description" xml:space="preserve">
-    <value>IsJanuary(datum a čas)
+    <value>IsJanuary(DateTime)
 Vrací True, pokud zadané datum spadá do ledna.</value>
     <comment>AI</comment>
   </data>
   <data name="IsJuly.Description" xml:space="preserve">
-    <value>IsJuly(datum a čas)
+    <value>IsJuly(DateTime)
 Vrací True, pokud zadané datum spadá do července.</value>
     <comment>AI</comment>
   </data>
   <data name="IsJune.Description" xml:space="preserve">
-    <value>IsJune(datum a čas)
+    <value>IsJune(DateTime)
 Vrací True, pokud zadané datum spadá do června.</value>
     <comment>AI</comment>
   </data>
   <data name="IsLastMonth.Description" xml:space="preserve">
-    <value>IsLastMonth(datum a čas)
+    <value>IsLastMonth(DateTime)
 Vrací True, pokud zadané datum spadá do předchozího měsíce.</value>
     <comment>AI</comment>
   </data>
   <data name="IsLastYear.Description" xml:space="preserve">
-    <value>IsLastYear(datum a čas)
+    <value>IsLastYear(DateTime)
 Vrací True, pokud zadané datum spadá do předchozího roku.</value>
     <comment>AI</comment>
   </data>
   <data name="IsMarch.Description" xml:space="preserve">
-    <value>IsMarch(datum a čas)
+    <value>IsMarch(DateTime)
 Vrací True, pokud zadané datum spadá do března.</value>
     <comment>AI</comment>
   </data>
   <data name="IsMay.Description" xml:space="preserve">
-    <value>IsMay(datum a čas)
+    <value>IsMay(DateTime)
 Vrací True, pokud zadané datum spadá do května.</value>
     <comment>AI</comment>
   </data>
   <data name="IsNextMonth.Description" xml:space="preserve">
-    <value>IsNextMonth(datum a čas)
+    <value>IsNextMonth(DateTime)
 Vrací True, pokud zadané datum spadá do následujícího měsíce.</value>
     <comment>AI</comment>
   </data>
   <data name="IsNextYear.Description" xml:space="preserve">
-    <value>IsNextYear(datum a čas)
+    <value>IsNextYear(DateTime)
 Vrací True, pokud zadané datum spadá do následujícího roku.</value>
     <comment>AI</comment>
   </data>
   <data name="IsNovember.Description" xml:space="preserve">
-    <value>IsNovember(datum a čas)
+    <value>IsNovember(DateTime)
 Vrací True, pokud zadané datum spadá do listopadu.</value>
     <comment>AI</comment>
   </data>
   <data name="IsNull.Description" xml:space="preserve">
-    <value>IsNull(hodnota)
+    <value>IsNull(Value)
 Vrátí hodnotu True, pokud je zadaná hodnota NULL.</value>
     <comment>AI</comment>
   </data>
   <data name="IsNullOrEmpty.Description" xml:space="preserve">
-    <value>IsNullOrEmpty(řetězec)
+    <value>IsNullOrEmpty(String)
 Vrátí hodnotu True, pokud je zadaný objekt typu řetězec NULL nebo prázdný řetězec; jinak vrátí hodnotu False.</value>
     <comment>AI</comment>
   </data>
   <data name="IsOctober.Description" xml:space="preserve">
-    <value>IsOctober(datum a čas)
+    <value>IsOctober(DateTime)
 Vrací True, pokud zadané datum spadá do října.</value>
     <comment>AI</comment>
   </data>
   <data name="IsSameDay.Description" xml:space="preserve">
-    <value>IsSameDay(datum a čas, datum a čas)
+    <value>IsSameDay(DateTime, DateTime)
 Vrací True, pokud zadané hodnoty data a času spadají do stejného dne.</value>
     <comment>AI</comment>
   </data>
   <data name="IsSeptember.Description" xml:space="preserve">
-    <value>IsSeptember(datum a čas)
+    <value>IsSeptember(DateTime)
 Vrací True, pokud zadané datum spadá do září.</value>
     <comment>AI</comment>
   </data>
   <data name="IsThisMonth.Description" xml:space="preserve">
-    <value>IsThisMonth(datum a čas)
+    <value>IsThisMonth(DateTime)
 Vrací True, pokud zadané datum spadá do aktuálního měsíce.</value>
     <comment>AI</comment>
   </data>
   <data name="IsThisWeek.Description" xml:space="preserve">
-    <value>IsThisWeek(datum a čas)
+    <value>IsThisWeek(DateTime)
 Vrací True, pokud zadané datum spadá do aktuálního týdne.</value>
     <comment>AI</comment>
   </data>
   <data name="IsThisYear.Description" xml:space="preserve">
-    <value>IsThisYear(datum a čas)
+    <value>IsThisYear(DateTime)
 Vrací True, pokud zadané datum spadá do aktuálního roku.</value>
     <comment>AI</comment>
   </data>
   <data name="IsYearToDate.Description" xml:space="preserve">
-    <value>IsYearToDate(datum a čas)
+    <value>IsYearToDate(DateTime)
 Vrací True, pokud zadané datum spadá do období od začátku roku do dnešního dne (počínaje prvním dnem aktuálního roku a konče aktuálním datem).</value>
     <comment>AI</comment>
   </data>
   <data name="Len.Description" xml:space="preserve">
-    <value>Len(hodnota)
+    <value>Len(Value)
 Vrátí celé číslo obsahující buď počet znaků v řetězci, nebo jmenovitý počet bajtů potřebných k uložení proměnné.</value>
     <comment>AI</comment>
   </data>
@@ -951,42 +951,42 @@ Vrací hodnotu data a času odpovídající včerejšku.</value>
     <comment>AI</comment>
   </data>
   <data name="Log.Description" xml:space="preserve">
-    <value>Log(Hodnota)
+    <value>Log(Value)
 Vrací přirozený logaritmus zadaného čísla.</value>
     <comment>AI</comment>
   </data>
   <data name="Log2Param.Description" xml:space="preserve">
-    <value>Log(Hodnota, Základ)
+    <value>Log(Value, Base)
 Vrací logaritmus zadaného čísla o zadaném základu.</value>
     <comment>AI</comment>
   </data>
   <data name="Log10.Description" xml:space="preserve">
-    <value>Log10(Hodnota)
+    <value>Log10(Value)
 Vrací logaritmus zadaného čísla o základu 10.</value>
     <comment>AI</comment>
   </data>
   <data name="Lower.Description" xml:space="preserve">
-    <value>Lower(Řetězec)
+    <value>Lower(String)
 Vrací řetězec malými písmeny.</value>
     <comment>AI</comment>
   </data>
   <data name="MaxAggregate.Description" xml:space="preserve">
-    <value>Max(Hodnota)
+    <value>Max(Value)
 Vrátí nejvyšší hodnotu výrazu v kolekci.</value>
     <comment>AI</comment>
   </data>
   <data name="Max.Description" xml:space="preserve">
-    <value>Max(Hodnota1, Hodnota2)
+    <value>Max(Value1, Value2)
 Vrací nejvyšší ze zadaných hodnot.</value>
     <comment>AI</comment>
   </data>
   <data name="MinAggregate.Description" xml:space="preserve">
-    <value>Min(Hodnota)
+    <value>Min(Value)
 Vrátí nejnižší hodnotu výrazu v kolekci.</value>
     <comment>AI</comment>
   </data>
   <data name="Min.Description" xml:space="preserve">
-    <value>Min(Hodnota1, Hodnota2)
+    <value>Min(Value1, Value2)
 Vrací nejnižší ze zadaných hodnot.</value>
     <comment>AI</comment>
   </data>
@@ -996,27 +996,27 @@ Vrátí aktuální systémové datum a čas.</value>
     <comment>AI</comment>
   </data>
   <data name="OutOfTimeRange.Description" xml:space="preserve">
-    <value>OutOfTimeRange(Čas, OdČasu, DoČasu)
+    <value>OutOfTimeRange(Time, FromTime, ToTime)
 Vrátí hodnotu „pravda“, pokud je zadaný čas mimo rozsah mezi argumenty OdČasu a DoČasu, včetně případů, kdy rozsah přechází přes půlnoc.</value>
     <comment>AI</comment>
   </data>
   <data name="PadLeft.Description" xml:space="preserve">
-    <value>PadLeft(Řetězec, Délka)
+    <value>PadLeft(String, Length)
 Zarovná znaky v zadaném řetězci doleva a doplní jeho levou stranu bílými znaky až do zadané celkové délky.</value>
     <comment>AI</comment>
   </data>
   <data name="PadLeft3Param.Description" xml:space="preserve">
-    <value>PadLeft(Řetězec, Délka, Znak)
+    <value>PadLeft(String, Length, Char)
 Zarovná znaky v zadaném řetězci doleva a doplní jeho levou stranu zadaným znakem až do zadané celkové délky.</value>
     <comment>AI</comment>
   </data>
   <data name="PadRight.Description" xml:space="preserve">
-    <value>PadRight(Řetězec, Délka)
+    <value>PadRight(String, Length)
 Zarovná znaky v zadaném řetězci doprava a doplní jeho levou stranu bílými znaky až do zadané celkové délky.</value>
     <comment>AI</comment>
   </data>
   <data name="PadRight3Param.Description" xml:space="preserve">
-    <value>PadRight(Řetězec, Délka, Znak)
+    <value>PadRight(String, Length, Char)
 Zarovná znaky v zadaném řetězci doprava a doplní jeho levou stranu zadaným znakem až do zadané celkové délky.</value>
     <comment>AI</comment>
   </data>
@@ -1029,12 +1029,12 @@ Zarovná znaky v zadaném řetězci doprava a doplní jeho levou stranu zadaným
     <comment>AI</comment>
   </data>
   <data name="Power.Description" xml:space="preserve">
-    <value>POWER(Hodnota, Exponent)
+    <value>Power(Value, Power)
 Vrátí zadané číslo umocněné na zadaný exponent.</value>
     <comment>AI</comment>
   </data>
   <data name="Replace.Description" xml:space="preserve">
-    <value>Replace(Řetězec, Podřetězec2, Řetězec3)
+    <value>Replace(String, SubString2, String3)
 Vrátí kopii řetězce Řetězec1, v níž byl Podřetězec2 nahrazen řetězcem Řetězec3.</value>
     <comment>AI</comment>
   </data>
@@ -1047,72 +1047,72 @@ Vrátí kopii řetězce Řetězec1, v níž byl Podřetězec2 nahrazen řetězce
     <comment>AI</comment>
   </data>
   <data name="Reverse.Description" xml:space="preserve">
-    <value>Reverse(Řetězec)
+    <value>Reverse(String)
 Obrátí pořadí prvků v řetězci.</value>
     <comment>AI</comment>
   </data>
   <data name="Rnd.Description" xml:space="preserve">
-    <value>NÁHČÍSLO()
+    <value>Rnd()
 Vrátí náhodné číslo menší než 1, ale větší nebo rovné nule.</value>
     <comment>AI</comment>
   </data>
   <data name="Round.Description" xml:space="preserve">
-    <value>ZAOKROUHLIT(Hodnota)
+    <value>Round(Value)
 Zaokrouhluje zadanou hodnotu na nejbližší celé číslo.</value>
     <comment>AI</comment>
   </data>
   <data name="Round2Param.Description" xml:space="preserve">
-    <value>ZAOKROUHLIT(Hodnota, Přesnost)
+    <value>Round(Value, Precision)
 Zaokrouhluje zadanou hodnotu na nejbližší celé číslo nebo na zadaný počet desetinných míst.</value>
     <comment>AI</comment>
   </data>
   <data name="Sign.Description" xml:space="preserve">
-    <value>SIGN(Hodnota)
+    <value>Sign(Value)
 Vrátí kladné (+1), nulové (0) nebo záporné (-1) znaménko zadaného výrazu.</value>
     <comment>AI</comment>
   </data>
   <data name="Sin.Description" xml:space="preserve">
-    <value>SIN(Hodnota)
+    <value>Sin(Value)
 Vrátí sinus úhlu vyjádřeného v radiánech.</value>
     <comment>AI</comment>
   </data>
   <data name="Sinh.Description" xml:space="preserve">
-    <value>SINH(Hodnota)
+    <value>Sinh(Value)
 Vrátí hyperbolický sinus úhlu vyjádřeného v radiánech.</value>
     <comment>AI</comment>
   </data>
   <data name="Sqr.Description" xml:space="preserve">
-    <value>ODMOCNINA(Hodnota)
+    <value>Sqr(Value)
 Vrátí druhou odmocninu zadaného čísla.</value>
     <comment>AI</comment>
   </data>
   <data name="StartsWith.Description" xml:space="preserve">
-    <value>StartsWith(Řetězec, PočátečníŘetězec)
-Vrátí hodnotu „pravda“, pokud začátek řetězce Řetězec odpovídá řetězci PočátečníŘetězec; jinak vrátí hodnotu „nepravda“.</value>
+    <value>StartsWith(String, StartString)
+Vrátí hodnotu „pravda“, pokud začátek řetězce String odpovídá řetězci StartString; jinak vrátí hodnotu „nepravda“.</value>
     <comment>AI</comment>
   </data>
   <data name="Substring2param.Description" xml:space="preserve">
-    <value>Substring(Řetězec, PočátečníPozice)
-Získá podřetězec z řetězce Řetězec. Podřetězec začíná na pozici PočátečníPozice.</value>
+    <value>Substring(String, StartPosition)
+Získá podřetězec z řetězce String. Podřetězec začíná na pozici StartPosition.</value>
     <comment>AI</comment>
   </data>
   <data name="Substring3param.Description" xml:space="preserve">
-    <value>Substring(Řetězec, PočátečníPozice, Délka)
-Získá podřetězec z řetězce Řetězec. Podřetězec začíná na pozici PočátečníPozice a má zadanou délku Délka.</value>
+    <value>Substring(String, StartPosition, Length)
+Získá podřetězec z řetězce String. Podřetězec začíná na pozici StartPosition a má zadanou délku Length.</value>
     <comment>AI</comment>
   </data>
   <data name="SumAggregate.Description" xml:space="preserve">
-    <value>SUMA(Hodnota)
+    <value>Sum(Value)
 Vrátí součet všech hodnot výrazu v kolekci.</value>
     <comment>AI</comment>
   </data>
   <data name="SwitchOffset.Description" xml:space="preserve">
-    <value>SwitchOffset(Datum a čas s posunem, Posun)
+    <value>SwitchOffset(DateTimeOffset, Offset)
 Vrátí hodnotu data a času s posunem, u níž je uložený posun časového pásma změněn na zadaný nový posun časového pásma.</value>
     <comment>AI</comment>
   </data>
   <data name="Tan.Description" xml:space="preserve">
-    <value>Tan(Hodnota)
+    <value>Tan(Value)
 Vrací tangens úhlu zadaného v radiánech.</value>
     <comment>AI</comment>
   </data>
@@ -1132,12 +1132,12 @@ Vrací aktuální datum. Bez ohledu na skutečný čas vrací tato funkce půlno
     <comment>AI</comment>
   </data>
   <data name="ToDecimal.Description" xml:space="preserve">
-    <value>ToDecimal(Hodnota)
+    <value>ToDecimal(Value)
 Převádí hodnotu na ekvivalentní desetinné číslo.</value>
     <comment>AI</comment>
   </data>
   <data name="ToDouble.Description" xml:space="preserve">
-    <value>ToDouble(Hodnota)
+    <value>ToDouble(Value)
 Převádí hodnotu na ekvivalentní 64bitové číslo s plovoucí desetinnou čárkou a dvojitou přesností.</value>
     <comment>AI</comment>
   </data>
@@ -1147,12 +1147,12 @@ Převede hodnotu Value na odpovídající 32bitové číslo s plovoucí desetinn
     <comment>AI</comment>
   </data>
   <data name="ToInt.Description" xml:space="preserve">
-    <value>ToInt(Hodnota)
+    <value>ToInt(Value)
 Převádí hodnotu na ekvivalentní 32bitové celé číslo se znaménkem.</value>
     <comment>AI</comment>
   </data>
   <data name="ToLong.Description" xml:space="preserve">
-    <value>ToLong(Hodnota)
+    <value>ToLong(Value)
 Převádí hodnotu na ekvivalentní 64bitové celé číslo se znaménkem.</value>
     <comment>AI</comment>
   </data>
@@ -1162,7 +1162,7 @@ Vrací řetězcovou reprezentaci objektu.</value>
     <comment>AI</comment>
   </data>
   <data name="Trim.Description" xml:space="preserve">
-    <value>Trim(Řetězec)
+    <value>Trim(String)
 Odstraňuje všechny mezery na začátku a na konci řetězce.</value>
     <comment>AI</comment>
   </data>
@@ -1177,8 +1177,8 @@ Vrací aktuální systémové datum a čas vyjádřené v koordinovaném světov
     <comment>AI</comment>
   </data>
   <data name="ToDateTimeOffset.Description" xml:space="preserve">
-    <value>ToDateTimeOffset(Hodnota, Posun)
-Převeďte hodnotu data a času na datum a čas s časovým posunem. Původní datum a čas zadejte jako argument Hodnota. Argument Posun zadejte jako celé číslo (v minutách) nebo řetězec (například '+04:00'). Chcete-li při změně posunu nebo časového pásma zachovat časový okamžik, použijte SwitchOffset() nebo ConvertToTimeZone().</value>
+    <value>ToDateTimeOffset(Value, Offset)
+Převeďte hodnotu data a času na datum a čas s časovým posunem. Původní datum a čas zadejte jako argument Value. Argument Offset zadejte jako celé číslo (v minutách) nebo řetězec (například '+04:00'). Chcete-li při změně posunu nebo časového pásma zachovat časový okamžik, použijte SwitchOffset() nebo ConvertToTimeZone().</value>
     <comment>AI</comment>
   </data>
 </root>

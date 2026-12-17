@@ -274,11 +274,11 @@
   </data>
   <data name="CannotFindListViewWithId" xml:space="preserve">
     <value>找不到 id 为 ListView = '{0}'</value>
-    <comment>Community:无法查找到 ID='{0}' 的列表视图</comment>
+    <comment>Community:找不到 ID='{0}' 的列表视图</comment>
   </data>
   <data name="CannotFindThePropertyWithinTheClass" xml:space="preserve">
     <value>'{0}' 属性 '{1}' 类中的找不到</value>
-    <comment>Community:无法在类 '{1}' 中查找到属性 '{0}'</comment>
+    <comment>Community:在类 '{1}' 中找不到属性 '{0}'</comment>
   </data>
   <data name="CannotProcessTheRequestedUrlActionItemWasNotFound" xml:space="preserve">
     <value>不能处理请求的 url，找不到 '{0}' 行动项目</value>
@@ -396,10 +396,6 @@
     <value>名称和值的集合应该有相等的长度</value>
     <comment>Community:名称集合和值集合的长度应相等</comment>
   </data>
-  <data name="NodeContainsDuplicatedChildNodes" xml:space="preserve">
-    <value>'{0}' 节点包含两个子节点中关键属性 \r\n。 Node1 的 '{1}' 值： '{2}' \r\n Node2: '{3}'</value>
-    <comment>Community:节点 '{0}' 包含两个键属性值均为 '{1}' 的子节点。 \r\n  节点1：'{2}'\r\n  节点2：'{3}'</comment>
-  </data>
   <data name="NodeWasNotFound" xml:space="preserve">
     <value>找不到该节点 '{0}'</value>
     <comment>Community:未找到节点 '{0}'</comment>
@@ -446,7 +442,7 @@
   </data>
   <data name="TheAspectIsNotPresentInAspectsCollection" xml:space="preserve">
     <value>方面 '{0}' 是方面集合中不存在</value>
-    <comment>Community:切面集合中不存在切面“{0}”</comment>
+    <comment>Community:方面集合中不存在方面“{0}”</comment>
   </data>
   <data name="TheAssemblyDoesntReferAssembly" xml:space="preserve">
     <value>程序集"{0}"不引用程序集 {1} ({2})</value>
@@ -580,8 +576,32 @@
     <value>无法创建 UpdatingSession。dataLayer 为空引用或 connectionString 为空</value>
     <comment>AI</comment>
   </data>
-  <data name="CannotAccessCollectionCollectionSourceIsBeingIntialized" xml:space="preserve">
-    <value>无法访问 Collection 属性，因为集合源当前正在初始化。例如，在 ViewController 的 OnActivated 方法中尝试访问 Collection 属性时，可能会发生此错误。要避免此错误，必须等到集合源初始化完成后再访问 Collection 属性。最佳方法是处理 CollectionChanged 事件。有关这些类和方法的详细信息，请参阅产品文档。如果问题仍未解决，请通过 https://supportcenter.devexpress.com/ 联系我们的支持团队</value>
+  <data name="CannotFindTheMemberWithinTheClass" xml:space="preserve">
+    <value>在类 '{1}' 中找不到成员 '{0}'</value>
+    <comment>AI</comment>
+  </data>
+  <data name="SharedPartIncorrectRegistration" xml:space="preserve">
+    <value>接口 '{0}' 已注册为共享部分。至少应有一个继承该接口的接口注册为实体。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="TenantNotFound" xml:space="preserve">
+    <value>租户 '{0}' 不存在。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="ValidationCannotFindTheAssociatedMemberInTargetClassForCollectionProperty" xml:space="preserve">
+    <value>类 {1} 的集合属性 {0} 在目标对象类 {2} 中没有关联成员</value>
+    <comment>AI</comment>
+  </data>
+  <data name="InfiniteRecursionDetectedInGenerateColumns" xml:space="preserve">
+    <value>为类 '{0}' 的列表视图生成列时检测到无限递归。嵌套次数超过了限制值 {1}（通过 MaxRecursionDepth 属性指定）。请检查数据模型结构。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="InvalidStreamDataException" xml:space="preserve">
+    <value>缓存加载错误。请联系管理员了解更多详细信息。</value>
+    <comment>AI</comment>
+  </data>
+  <data name="CustomPersistentPropertiesAreNotSupported" xml:space="preserve">
+    <value>类型 '{0}' 不支持自定义持久化属性（在应用程序模型中或直接在 TypesInfo 系统中定义）。</value>
     <comment>AI</comment>
   </data>
 </root>

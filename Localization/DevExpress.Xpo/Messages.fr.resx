@@ -43,18 +43,6 @@
     <value>Could not ensure database schema for the '{1}' member of the '{0}' type. Error: {2}</value>
     <comment>Community:Impossible de garantir le schéma de la base de données pour le membre « {1} » du type « {0} ». Erreur : {2}.</comment>
   </data>
-  <data name="">
-    <value></value>
-  </data>
-  <data name="">
-    <value></value>
-  </data>
-  <data name="">
-    <value></value>
-  </data>
-  <data name="">
-    <value></value>
-  </data>
   <data name="DroneDataStore_CommitNotSupported" xml:space="preserve">
     <value>Ne peut pas valider les modifications car la connexion de base de données n'est pas configurée (le fournisseur de base de données stub est actuellement utilisé). Connectez-vous à la Banque de données tel qu'il est décrit au https://help.devexpress.com/#CoreLibraries/CustomDocument2123</value>
     <comment>Community:Impossible de valider les modifications, car la connexion à la base de données n’est pas configurée (le fournisseur de base de données factice est actuellement utilisé). Veuillez vous connecter au magasin de données comme décrit à l’adresse https://docs.devexpress.com/XPO/2123/connect-to-a-data-store</comment>
@@ -223,9 +211,6 @@
     <value>Expression actuelle avec {0} n'est pas supportée.</value>
     <comment>Community:L'expression actuelle avec {0} n'est pas prise en charge.</comment>
   </data>
-  <data name="LinqToXpo_DoesnTSupportNestedJoinsWithLevel" xml:space="preserve">
-    <value>LinqToXpo ne supporte pas plus de deux jointures imbriquées. Il n'a aucune incidence au comte de jointures dans la requête commun.</value>
-  </data>
   <data name="Metadata_CustomProperties_PersistentAndNonStorableType" xml:space="preserve">
     <value>custom ' {0}.{1}' de type « {2} » ne peut pas être persistante</value>
     <comment>Community:Le membre personnalisé '{0}.{1}' de type '{2}' ne peut pas être persistant</comment>
@@ -273,9 +258,6 @@
   <data name="MetaData_NonPersistentReferenceFound" xml:space="preserve">
     <value>Opération spécifique persistantes avec une classe non persistants ' {0}'</value>
     <comment>Community:Une opération spécifique à la persistance est effectuée avec une classe non persistante '{0}'</comment>
-  </data>
-  <data name="Metadata_NonpesistentKey" xml:space="preserve">
-    <value>Non persistants clé ' {0}.{1}' trouvé.</value>
   </data>
   <data name="Metadata_NotCollection" xml:space="preserve">
     <value>'{0}.{1}' n'est pas une collection.</value>
@@ -369,9 +351,6 @@
     <value>Erreur interne : racine n'est pas un InsertStatement.</value>
     <comment>Community:Erreur interne : Root n’est pas un InsertStatement.</comment>
   </data>
-  <data name="NestedSession_NotClonable" xml:space="preserve">
-    <value>Hiérarchie d'objets ne peuvent pas être cloné parce que membre ' {0}.{1}' a été changé au cours de l'opération.</value>
-  </data>
   <data name="Object_CorrectPIinUOW" xml:space="preserve">
     <value>Interfaces persistants ne sont pas entièrement supportés en sessions. Utilisez plutôt les unités de travail.</value>
     <comment>Community:Les interfaces persistantes ne sont pas entièrement prises en charge dans les sessions. Utilisez plutôt des unités de travail.</comment>
@@ -460,9 +439,6 @@
     <value>Sauter la mode n'est pas supporté sans tri.</value>
     <comment>Community:L'opération Skip n'est pas prise en charge sans tri.</comment>
   </data>
-  <data name="LinqToXpo_SortingIsNotSupportedForSelectManyOperatio" xml:space="preserve">
-    <value>Tri n'est pas supporté pour opération SelectMany sur de nombreuses collections.</value>
-  </data>
   <data name="LinqToXpo_SpecifiedJoinKeySelectorsNotCompatibleX0X1" xml:space="preserve">
     <value>« {0} » et sélecteurs à clé join « {1} » ne sont pas compatibles.</value>
     <comment>Community:Les sélecteurs de clés de jointure '{0}' et '{1}' ne sont pas compatibles.</comment>
@@ -482,9 +458,6 @@
   <data name="LinqToXpo_TheCallExpressionXPQueryX0" xml:space="preserve">
     <value>An XPQuery est prévu comme premier argument de l'expression d'appel : {0}</value>
     <comment>Community:Un XPQuery est attendu comme premier argument de l'expression d'appel : {0}</comment>
-  </data>
-  <data name="LinqToXpo_TheDeclaringTypeAssemblyNamePropertyIsEmpt" xml:space="preserve">
-    <value>DeclaringTypeAssemblyName de la propriété est vide.</value>
   </data>
   <data name="LinqToXpo_TheDeclaringTypeNamePropertyIsEmpty" xml:space="preserve">
     <value>DeclaringTypeName de la propriété est vide.</value>
@@ -598,9 +571,6 @@
     <value>Opération inter-threads détectée. « {0} » n'est pas un objet thread-safe, s'il vous plaît ne pas l'utiliser en même temps à partir de threads différents</value>
     <comment>Community:Opération entre plusieurs threads détectée. '{0}' n’est pas un objet thread-safe ; veuillez éviter de l’utiliser simultanément depuis différents threads</comment>
   </data>
-  <data name="Session_DictConstractor" xml:space="preserve">
-    <value>Lorsque vous utilisez le constructeur de la Session (dictionnaire de XPDictionary), vous devez spécifier un Session.ConnectionString valide avant d'appeler la méthode Session.Connect.</value>
-  </data>
   <data name="Session_DifferentObjectsWithSameKey" xml:space="preserve">
     <value>Des objets avec des clés dupliquées trouvés.</value>
     <comment>Community:Des objets dont les clés sont en doublon ont été trouvés.</comment>
@@ -647,7 +617,7 @@
   </data>
   <data name="Session_TranSequenceRollback" xml:space="preserve">
     <value>Ne peut pas rouler parce qu'aucune transaction n'est active.</value>
-    <comment>Community:Impossible d’effectuer une restauration, car aucune transaction n’est active.</comment>
+    <comment>Community:Impossible d’effectuer une annulation, car aucune transaction n’est active.</comment>
   </data>
   <data name="Session_TypeFieldIsEmpty" xml:space="preserve">
     <value>Champ « {0} » est null (classe « {1} » de base).</value>
@@ -672,9 +642,6 @@
   <data name="ThreadSafeDataLayer_DictionaryModified" xml:space="preserve">
     <value>Dictionnaire n'est pas modifiable, même si elle est utilisée par le ThreadSafeDataLayer. Pour éviter cette exception, appelez la méthode Session.CreateObjectTypeRecords avant d'utiliser ThreadSafeDataLayer. ClassInfo modifiés ou créés: « {0} ».</value>
     <comment>Community:Impossible de modifier Dictionary, car ThreadSafeDataLayer l’utilise. ClassInfo modifié ou créé : '{0}'. Pour éviter cette exception, suivez ces recommandations : https://www.devexpress.com/kb=T901732</comment>
-  </data>
-  <data name="View_AtLeastOneFetchProperptyShouldBeDefined" xml:space="preserve">
-    <value>Au moins une propriété doit être définie pour aller chercher.</value>
   </data>
   <data name="View_IsInLoading" xml:space="preserve">
     <value>Ne peut pas recharger la vue alors qu'il charge les données de manière asynchrone.</value>
@@ -732,9 +699,6 @@
     <value>L'opération de validation est interdite par les règles de validation.</value>
     <comment>Community:L'opération de validation est interdite par les règles de sécurité.</comment>
   </data>
-  <data name="SerializableObjectLayer_OLDoesNotImplementptISerializableObjectLayerEx" xml:space="preserve">
-    <value>Couche objet n'implémente pas de ISerializableObjectLayerEx.</value>
-  </data>
   <data name="SerializableObjectLayer_OptimisticLockFieldInDLNotExists" xml:space="preserve">
     <value>ClassInfo « {0} » n'a aucun OptimisticLockFieldInDataLayer défini.</value>
     <comment>Community:Aucun OptimisticLockFieldInDataLayer n'est défini pour ClassInfo '{0}'.</comment>
@@ -774,12 +738,6 @@
   <data name="LinqToXpo_ElemAtOperationIsNotSupportedWithoutSorting" xml:space="preserve">
     <value>L'opération ElementAt n'est pas prise en charge sans tri.</value>
     <comment>Approved</comment>
-  </data>
-  <data name="Postgresql_CommandPoolNotSupported" xml:space="preserve">
-    <value></value>
-  </data>
-  <data name="Postgresql_LegacyGuidDetected" xml:space="preserve">
-    <value></value>
   </data>
   <data name="XpoDefault_CustomGuidGenerationHandlerCannotBeNull" xml:space="preserve">
     <value>La valeur du champ XpoDefault.CustomGuidGenerationHandler est nulle. Vous devriez assigner un délégué personnalisé à ce champ si vous définissez le champ XpoDefault.GuidGenerationMode sur 'Custom'.</value>
@@ -994,7 +952,7 @@
     <comment>AI</comment>
   </data>
   <data name="ConnectionProvider_KeysAutogenerationNonSupportedTypeException" xml:space="preserve">
-    <value>La génération automatique de clés n’est pas prise en charge pour le type de classe « {0} ». Elle est prise en charge uniquement pour les types de données entier 32 bits, entier 64 bits et identificateur global unique.</value>
+    <value>La génération automatique de clés n’est pas prise en charge pour le type de classe « {0} ». Elle est prise en charge uniquement pour les types de données Int32, Int64 et Guid.</value>
     <comment>AI</comment>
   </data>
   <data name="LinqToXpo_DoesNotSupportNestedJoinsWithLevel" xml:space="preserve">

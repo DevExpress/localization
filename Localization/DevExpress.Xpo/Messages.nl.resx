@@ -173,7 +173,7 @@
   </data>
   <data name="Collections_InvalidCastOnAdd">
     <value>Kan het item niet toevoegen aan verzameling. Het '{0}' object is geen instantie van type '{1}'.</value>
-    <comment>Community:Het item kan niet aan de collectie worden toegevoegd. Object '{0}' is geen instantie van type '{1}'.</comment>
+    <comment>Community:Het item kan niet aan de verzameling worden toegevoegd. Object '{0}' is geen instantie van type '{1}'.</comment>
   </data>
   <data name="Generator_OneOfBinaryOperatorsOperandsIsNull">
     <value>Een van BinaryOperator's de operanden is null.</value>
@@ -181,7 +181,7 @@
   </data>
   <data name="ConnectionProvider_KeysAutogenerationNonSupportedTypeException">
     <value>Sleutelwaarden automatisch genereren wordt niet ondersteund voor klasse type '{0}'. Het wordt alleen ondersteund voor Int32 en Guid datatypes.</value>
-    <comment>Community:Automatische sleutelgeneratie wordt niet ondersteund voor klassetype '{0}'. Deze wordt alleen ondersteund voor de gegevenstypen 32-bits geheel getal, 64-bits geheel getal en wereldwijd unieke identificator.</comment>
+    <comment>Community:Automatische sleutelgeneratie wordt niet ondersteund voor klassetype '{0}'. Deze wordt alleen ondersteund voor de gegevenstypen Int32, Int64 en Guid.</comment>
   </data>
   <data name="Session_CannotLoadInvalidType">
     <value>Kan het ongeldige type '{0}' niet laden.</value>
@@ -189,7 +189,7 @@
   </data>
   <data name="Paging_EnumeratorPositioning">
     <value>De teller staat voor het eerste element van de verzameling of na de laatste element.</value>
-    <comment>Community:De enumerator bevindt zich vóór het eerste element van de collectie of na het laatste element.</comment>
+    <comment>Community:De enumerator bevindt zich vóór het eerste element van de verzameling of na het laatste element.</comment>
   </data>
   <data name="Paging_EnumeratorObjectModifiedOrDeleted">
     <value>Één of meer objecten uit het gevraagde bereik zijn gewijzigd of verwijderd. U moet de identiteit waarde lijst verversen.</value>
@@ -241,7 +241,7 @@
   </data>
   <data name="Metadata_CantPersistGenericType">
     <value>Kan generiek type niet persisteren. Verwijder het PersistentAttribute van de type-definitie '{0}'  maak in plaats daarvan een persistente, niet generieke, afstammeling aan.</value>
-    <comment>Community:Een algemeen type kan niet persistent worden gemaakt. Verwijder PersistentAttribute uit de definitie van type '{0}' en maak in plaats daarvan een of meer persistente, niet-algemene afgeleide typen.</comment>
+    <comment>Community:Een generiek type kan niet persistent worden gemaakt. Verwijder PersistentAttribute uit de definitie van type '{0}' en maak in plaats daarvan een of meer persistente, niet-generieke afgeleide typen.</comment>
   </data>
   <data name="PersistentAliasExpander_ReferenceOrCollectionExpectedInTheMiddleOfThePath">
     <value>Onjuiste eigenschap '{0}' in een pad. Een referentie eigenschap of verzameling's relatie wordt verwacht.</value>
@@ -265,7 +265,7 @@
   </data>
   <data name="Session_AssociationCollectionWithDisabledLoading">
     <value>Relatie verzameling status is fout: LoadingEnabled zou True moeten zijn.</value>
-    <comment>Community:De status van de koppelingscollectie is ongeldig: LoadingEnabled moet true zijn.</comment>
+    <comment>Community:De status van de associatieverzameling is ongeldig: LoadingEnabled moet true zijn.</comment>
   </data>
   <data name="Metadata_SeveralClassesWithSameName">
     <value>Dictionary bevat reeds KlasseInfo '{1}'. Mogelijke reden: de assembly [{0}] is twee keer geladen.</value>
@@ -303,18 +303,6 @@
     <value>Foute relatie '{0}'. Kan de bijbehorende eigenschap voor '{1}.{2}' in de klasse '{3}' niet vinden.</value>
     <comment>Community:Onjuist gevormde associatie '{0}'. Het bijbehorende lid voor '{1}.{2}' kan niet worden gevonden in klasse '{3}'.</comment>
   </data>
-  <data name="">
-    <value />
-  </data>
-  <data name="">
-    <value />
-  </data>
-  <data name="">
-    <value />
-  </data>
-  <data name="">
-    <value />
-  </data>
   <data name="InMemoryFull_TableNotFound" xml:space="preserve">
     <value>Tabel '{0}' niet gevonden.</value>
     <comment>Approved</comment>
@@ -346,9 +334,6 @@
   <data name="Metadata_SuppressSuspiciousMemberInheritanceCheckError" xml:space="preserve">
     <value>Eigenschap '{0}.{1}' en zijn attribuut '{2}' worden genegeerd. Een eigenschap met dezelfde naamis reeds aanwezig in de basis klasse '{3}'. Om deze fout te onderdrukken zet DevExpress.Xpo.Metadata.ReflectionClassInfo.SuppressSuspiciousMemberInheritanceCheck op True.</value>
     <comment>Community:Lid '{0}.{1}' en het bijbehorende kenmerk '{2}' worden genegeerd. Het lid met dezelfde naam is al gedeclareerd in basisklasse '{3}'. Stel DevExpress.Xpo.Metadata.ReflectionClassInfo.SuppressSuspiciousMemberInheritanceCheck in op True om deze uitzondering te onderdrukken.</comment>
-  </data>
-  <data name="CriteriaAnalizer_ClassesAreNotAssignable" xml:space="preserve">
-    <value>Klassen '{0}' en '{1}' zijn niet onderling toewijsbaar.</value>
   </data>
   <data name="Metadata_NotCollection" xml:space="preserve">
     <value>'{0}.{1}' is geen verzameling.</value>
@@ -389,7 +374,7 @@ Stel uw operatie uit totdat Session.ObjectsSaved of IXPObject.OnSaved event afge
   </data>
   <data name="DirectSQL_CollectionMembersAreNotSupported" xml:space="preserve">
     <value>Verzameling eigenschappen worden niet ondersteund.</value>
-    <comment>Community:Leden met een collectietype worden niet ondersteund.</comment>
+    <comment>Community:Verzamelingsleden worden niet ondersteund.</comment>
   </data>
   <data name="InMemorySet_CantUpdateRelationColumn" xml:space="preserve">
     <value>Kolommen met relaties kunnen niet bijgewerkt worden.</value>
@@ -415,19 +400,13 @@ Stel uw operatie uit totdat Session.ObjectsSaved of IXPObject.OnSaved event afge
     <value>Het aantal kolommen in de bron rij en doel tabel komt niet overeen.</value>
     <comment>Community:Het aantal kolommen in een bronrij komt niet overeen met het aantal kolommen in de rij van de doeltabel.</comment>
   </data>
-  <data name="CriteriaAnalizer_EmptyJoinOperandId" xml:space="preserve">
-    <value>JoinOperandId is leeg.</value>
-  </data>
   <data name="View_IsInLoading" xml:space="preserve">
     <value>Kan de view niet herladen terwijl deze bezig is met het asynchroon laden van data.</value>
     <comment>Community:De weergave kan niet opnieuw worden geladen terwijl deze asynchroon gegevens laadt.</comment>
   </data>
-  <data name="CriteriaAnalizer_NullJoinClassInfo" xml:space="preserve">
-    <value>JoinClassInfo is niets.</value>
-  </data>
   <data name="SerializableObjectLayer_OptimisticLockFieldInDLNotExists" xml:space="preserve">
     <value>KlasseInfo '{0}' heeft geen OptimisticLockFieldInDataLayer gedefinieerd.</value>
-    <comment>Community:Voor klasseninformatie '{0}' is geen OptimisticLockFieldInDataLayer gedefinieerd.</comment>
+    <comment>Community:Voor ClassInfo '{0}' is geen OptimisticLockFieldInDataLayer gedefinieerd.</comment>
   </data>
   <data name="InMemorySet_WrongRollbackInfo" xml:space="preserve">
     <value>Interne fout: Foutieve rollback informatie.</value>
@@ -451,7 +430,7 @@ Stel uw operatie uit totdat Session.ObjectsSaved of IXPObject.OnSaved event afge
   </data>
   <data name="ObjectLayer_XPClassInfoNotFound" xml:space="preserve">
     <value>KlasseInfo '{0}' niet gevonden.</value>
-    <comment>Community:Klasseninformatie '{0}' niet gevonden.</comment>
+    <comment>Community:ClassInfo '{0}' niet gevonden.</comment>
   </data>
   <data name="InMemory_MalformedAggregate" xml:space="preserve">
     <value>Foute aggregatie of interne XPO fout.</value>
@@ -476,7 +455,7 @@ Stel uw operatie uit totdat Session.ObjectsSaved of IXPObject.OnSaved event afge
   <data name="Collections_NotCollectionProperty" xml:space="preserve">
     <value>{0}.{1} is geen verzameling eigenschap. Deze zou aangemerkt moeten worden met de AssociationAttribute en zou van het XPBaseCollection moeten erven.
 Waarschijnlijk gebruikt u GetCollection waar u GetList zou moeten gebruiken.</value>
-    <comment>Community:{0}.{1} is geen collectie-eigenschap. Deze moet zijn gemarkeerd met AssociationAttribute en van een type zijn dat is afgeleid van XPBaseCollection. Waarschijnlijk gebruikt u GetCollection waar GetList moet worden gebruikt.</comment>
+    <comment>Community:{0}.{1} is geen verzamelingseigenschap. Deze moet zijn gemarkeerd met AssociationAttribute en van een type zijn dat is afgeleid van XPBaseCollection. Waarschijnlijk gebruikt u GetCollection waar GetList moet worden gebruikt.</comment>
   </data>
   <data name="InMemorySet_DifferentComplexSet" xml:space="preserve">
     <value>Interne fout: Kan geen rij toevoegen uit een andere complexe set.</value>
@@ -490,18 +469,9 @@ Waarschijnlijk gebruikt u GetCollection waar u GetList zou moeten gebruiken.</va
     <value>Overgang naar status '{0}' vanuit status '{2}' is verhinderd door status '{1}'.</value>
     <comment>Community:De overgang van status '{2}' naar status '{0}' is voor '{3}' niet toegestaan vanwege status '{1}'.</comment>
   </data>
-  <data name="SerializableObjectLayer_OLDoesNotImplementptISerializableObjectLayerEx" xml:space="preserve">
-    <value>Object laag implementeert niet ISerializableObjectLayerEx</value>
-  </data>
   <data name="Metadata_DuplicateMappingField" xml:space="preserve">
     <value>Dubbele mapping naar kolom '{0}' in klasse '{1}'.</value>
     <comment>Community:Dubbele toewijzing aan kolom '{0}' in klasse '{1}'.</comment>
-  </data>
-  <data name="Metadata_NonpesistentKey" xml:space="preserve">
-    <value>Niet persistente sleutel  '{0}.{1}' gevonden.</value>
-  </data>
-  <data name="CriteriaAnalizer_TopLevelAggregateNotSupported" xml:space="preserve">
-    <value>Hoogste niveau aggregaties kunnen niet gebruikt worden in condities.</value>
   </data>
   <data name="SerOLHelpers_NestedParentMapIsNull" xml:space="preserve">
     <value>Interne fout: NestedParentMap en ParentNestedMap zijn null.</value>
@@ -533,7 +503,7 @@ Waarschijnlijk gebruikt u GetCollection waar u GetList zou moeten gebruiken.</va
   </data>
   <data name="InMemorySet_InvalidTypeString" xml:space="preserve">
     <value>XML lader: Foutieve type naam.</value>
-    <comment>Community:XML-laadprogramma: Niet-geldige typenaam.</comment>
+    <comment>Community:XML-lader: Ongeldige typenaam.</comment>
   </data>
   <data name="InMemorySet_XMLException_SchemaNodeNotFound" xml:space="preserve">
     <value>XML lader: Node 'schema' niet gevonden.</value>
@@ -550,9 +520,6 @@ Waarschijnlijk gebruikt u GetCollection waar u GetList zou moeten gebruiken.</va
   <data name="InMemorySet_XMLException_NullPrimaryColumns" xml:space="preserve">
     <value>XML lader: Kan primaire sleutel '{0}' niet vinden.</value>
     <comment>Community:XML-lader: Kan primaire sleutel '{0}' niet vinden.</comment>
-  </data>
-  <data name="CriteriaAnalizer_PathNotFound" xml:space="preserve">
-    <value>Kan het pad {0}-&gt;{1} niet vinden.</value>
   </data>
   <data name="Object_PersistentOrThis" xml:space="preserve">
     <value>Eigenschap '{0}.{1}' zou persistent moeten zijn of 'this' teruggeven.</value>
@@ -614,9 +581,6 @@ Waarschijnlijk gebruikt u GetCollection waar u GetList zou moeten gebruiken.</va
     <value>Interne fout: Foutieve dictionary gegevens in index '{0}'.</value>
     <comment>Community:Interne fout: Onjuiste gegevens in de sleutel-waardeverzameling van index '{0}'.</comment>
   </data>
-  <data name="ServerModeGridSource_GroupAndAddOrRemoveIsNotAllwed" xml:space="preserve">
-    <value>Het is niet toegestaan om gelijktijdig te groeperen en items te verwijderen of toe te voegen.</value>
-  </data>
   <data name="Metadata_NullSessionProvider" xml:space="preserve">
     <value>Interne fout: Kan geen toegang krijgen tot de sessie.</value>
     <comment>Community:Interne fout: De sessie is niet toegankelijk.</comment>
@@ -653,16 +617,13 @@ Waarschijnlijk gebruikt u GetCollection waar u GetList zou moeten gebruiken.</va
     <value>XML lader: Node is niet aangemerkt als dataset.</value>
     <comment>Community:XML-lader: Knooppunt is niet gemarkeerd als een dataset.</comment>
   </data>
-  <data name="NestedSession_NotClonable" xml:space="preserve">
-    <value>Object hiërarchie kan niet gekloond worden omdat eigenschap '{0}.{1}' gewijzigd werd tijdens de operatie</value>
-  </data>
   <data name="InMemorySet_XMLException_InvalidColumnTypeDeclaration" xml:space="preserve">
     <value>XML lader: Foutieve kolom type naam.</value>
     <comment>Community:XML-lader: Ongeldige naam van het kolomtype.</comment>
   </data>
   <data name="Session_LengthsOfTheCollectionsAreDifferentInArgs" xml:space="preserve">
     <value>De lengtes van de verzamelingen zijn verschillend in het argument.</value>
-    <comment>Community:De collecties in het argument hebben verschillende lengtes.</comment>
+    <comment>Community:De verzamelingen in het argument hebben verschillende lengtes.</comment>
   </data>
   <data name="InMemorySet_XMLException_InvalidBaseAttributeValue" xml:space="preserve">
     <value>XML lader: Foutieve 'base' attribuut waarde.</value>
@@ -679,9 +640,6 @@ Waarschijnlijk gebruikt u GetCollection waar u GetList zou moeten gebruiken.</va
   <data name="Common_MethodOrOperationNotImplemented" xml:space="preserve">
     <value>De methode of operatie is niet geimplementeerd.</value>
     <comment>Community:De methode of bewerking is niet geïmplementeerd.</comment>
-  </data>
-  <data name="View_AtLeastOneFetchProperptyShouldBeDefined" xml:space="preserve">
-    <value>Minimaal één eigenschap moet opgegeven worden om op te halen.</value>
   </data>
   <data name="InMemorySet_XMLException_XScomplexTypeExpected" xml:space="preserve">
     <value>XML lader: xs:complexType wordt verwacht.</value>
@@ -721,14 +679,11 @@ Waarschijnlijk gebruikt u GetCollection waar u GetList zou moeten gebruiken.</va
   </data>
   <data name="Collections_RecurringObjectAdd" xml:space="preserve">
     <value>Terugkerende toevoeging.</value>
-    <comment>Community:Herintredende toevoeging.</comment>
+    <comment>Community:Recursieve toevoeging.</comment>
   </data>
   <data name="Object_ReferencePropertyViaCollectionAccessor" xml:space="preserve">
     <value>Een poging is gedaan om een referentie eigenschap te zetten via een verzameling accessor.</value>
-    <comment>Community:Een poging om een verwijzingseigenschap in te stellen via de collectieaccessor.</comment>
-  </data>
-  <data name="InMemory_DataSetUncommited" xml:space="preserve">
-    <value>De 'data' parameter bevat een DataSet met niet opgeslagen wijzgingen. Roep de DataSet.AcceptChange methode aan voordat u een nieuwe instanctie van de DataSetDataStore klasse aanmaakt.</value>
+    <comment>Community:Een poging om een verwijzingseigenschap in te stellen via de verzamelingsaccessor.</comment>
   </data>
   <data name="Session_UnexpectedState" xml:space="preserve">
     <value>Opgegeven SessionState.{0} wordt niet ondersteund.</value>
@@ -748,7 +703,7 @@ Waarschijnlijk gebruikt u GetCollection waar u GetList zou moeten gebruiken.</va
   </data>
   <data name="Session_AssociationListExpected" xml:space="preserve">
     <value>Verzameling of assocatie lijst wordt verwacht.</value>
-    <comment>Community:Er wordt een collectie of koppelingslijst verwacht.</comment>
+    <comment>Community:Er wordt een verzameling of koppelingslijst verwacht.</comment>
   </data>
   <data name="Loader_InternalErrorOrUnsupportedReferenceStructure" xml:space="preserve">
     <value>Interne XPO fout of niet-ondersteunde referentie structuur: Samengestelde sleutel moet geen type refereren welke kinderen heeft. Object type '{0}', gerefereerd type '{1}'.</value>
@@ -798,9 +753,6 @@ Stel uw operatie uit totdat Session.ObjectsSaved of IXPObject.OnSaved event afge
   <data name="InMemorySet_XMLException_XpathAttributeWrongFormat" xml:space="preserve">
     <value>XML lader: Het 'xpath' attribuut waarde formaat is fout.</value>
     <comment>Community:XML-lader: Het formaat van de waarde van kenmerk 'xpath' is onjuist.</comment>
-  </data>
-  <data name="CriteriaAnalizer_NullTransitionMemberInfo" xml:space="preserve">
-    <value>Overgangs MemberInfo is null.</value>
   </data>
   <data name="Session_CrossThreadFailureDetected" xml:space="preserve">
     <value>Cross-thread operatie gedetecteerd. '{0}' is geen thread-safe object, gebruikt dit object niet tegelijkertijd vanuit verschillende threads.</value>
@@ -927,7 +879,7 @@ Stel uw operatie uit totdat Session.ObjectsSaved of IXPObject.OnSaved event afge
     <comment>AI</comment>
   </data>
   <data name="Collections_WantNotDeleteFilteredAggregateCollection" xml:space="preserve">
-    <value>Het verwijderen van object '{0}' met de gedeeltelijk geladen geaggregeerde collectie '{1}' kan verweesde objecten/records veroorzaken.</value>
+    <value>Het verwijderen van object '{0}' met de gedeeltelijk geladen geaggregeerde verzameling '{1}' kan verweesde objecten/records veroorzaken.</value>
     <comment>AI</comment>
   </data>
   <data name="LinqToXpo_DuplicateJoinOperatorFound" xml:space="preserve">
@@ -955,11 +907,11 @@ Stel uw operatie uit totdat Session.ObjectsSaved of IXPObject.OnSaved event afge
     <comment>AI</comment>
   </data>
   <data name="JsonConverter_ODataType_Mismatch" xml:space="preserve">
-    <value>Niet-geldige '@odata.type'-annotatie: '{0}'.</value>
+    <value>Ongeldige '@odata.type'-annotatie: '{0}'.</value>
     <comment>AI</comment>
   </data>
   <data name="CreateCollection_InvalidCastException" xml:space="preserve">
-    <value>Niet-geldige cast-conversie van '{0}' naar '{1}' in eigenschap '{2}.{3}'.</value>
+    <value>Ongeldige cast-conversie van '{0}' naar '{1}' in eigenschap '{2}.{3}'.</value>
     <comment>AI</comment>
   </data>
   <data name="Metadata_AmbiguousClassName" xml:space="preserve">
@@ -1023,7 +975,7 @@ Stel uw operatie uit totdat Session.ObjectsSaved of IXPObject.OnSaved event afge
     <comment>AI</comment>
   </data>
   <data name="LinqToXpo_SortingIsNotSupportedForSelectManyOperation" xml:space="preserve">
-    <value>Sortering wordt niet ondersteund voor de SelectMany-bewerking op veel-op-veelcollecties.</value>
+    <value>Sortering wordt niet ondersteund voor de SelectMany-bewerking op veel-op-veel-verzamelingen.</value>
     <comment>AI</comment>
   </data>
   <data name="LinqToXpo_MethodX0ForX1IsNotSupported" xml:space="preserve">
@@ -1111,7 +1063,7 @@ Stel uw operatie uit totdat Session.ObjectsSaved of IXPObject.OnSaved event afge
     <comment>AI</comment>
   </data>
   <data name="Collections_GeneralPurposeCollectionInsteadOfRefCollection" xml:space="preserve">
-    <value>Er is een ongeldige implementatie van de gekoppelde collectie-eigenschap '{0}.{1}' gedetecteerd. De collectie moet worden gemaakt via de methode GetCollection of de constructor XPCollection(Session session, object theOwner, XPMemberInfo refProperty).</value>
+    <value>Er is een ongeldige implementatie van de gekoppelde verzamelingseigenschap '{0}.{1}' gedetecteerd. De verzameling moet worden gemaakt via de methode GetCollection of de constructor XPCollection(Session session, object theOwner, XPMemberInfo refProperty).</value>
     <comment>AI</comment>
   </data>
   <data name="LinqToXpo_TheJoinWithManyTablesSimultaneouslyInASing" xml:space="preserve">
@@ -1151,7 +1103,7 @@ Stel uw operatie uit totdat Session.ObjectsSaved of IXPObject.OnSaved event afge
     <comment>AI</comment>
   </data>
   <data name="XpoDefault_CustomGuidGenerationHandlerCannotBeNull" xml:space="preserve">
-    <value>De waarde van het veld XpoDefault.CustomGuidGenerationHandler is null. U zou een aangepaste delegate aan dit veld moeten toewijzen als u het veld XpoDefault.GuidGenerationMode instelt op 'Custom'.</value>
+    <value>De waarde van het veld XpoDefault.CustomGuidGenerationHandler is null. U moet een aangepaste delegate aan dit veld toewijzen als u het veld XpoDefault.GuidGenerationMode instelt op 'Custom'.</value>
     <comment>AI</comment>
   </data>
   <data name="PostgreSQL_LegacyGuidDetected" xml:space="preserve">

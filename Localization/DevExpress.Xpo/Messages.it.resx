@@ -80,7 +80,7 @@
   </data>
   <data name="PersistentAliasExpander_NonPersistentCriteria" xml:space="preserve">
     <value>Impossibile eseguire la query di un archivio di dati utilizzando il criterio "{0}", perché utilizza la proprietà di non persistente '{1}'.</value>
-    <comment>Community:Non è possibile interrogare un archivio dati utilizzando il criterio "{0}" che usa una proprietà non persistente '{1}'. Per ulteriori dettagli e possibili soluzioni, consultare l'articolo della Knowledge Base https://www.devexpress.com/kb=Q352044.</comment>
+    <comment>Community:Non è possibile interrogare un archivio dati utilizzando il criterio "{0}" che usa una proprietà non persistente '{1}'. Per ulteriori dettagli e possibili soluzioni, consulta l'articolo della Knowledge Base https://www.devexpress.com/kb=Q352044.</comment>
   </data>
   <data name="Metadata_AssociationInvalid_MoreThenOneAssociatedMemberFound" xml:space="preserve">
     <value>L'associazione '{0}' è ambigua tra i membri '{2}' e '{3}' della classe '{1}'.</value>
@@ -112,7 +112,7 @@
   </data>
   <data name="Session_CannotReloadPurgedObject" xml:space="preserve">
     <value>Gli oggetti richiesti non possono essere caricati, perché non presenti nell'archivio dati. Questi oggetti potrebbero essere stati già eliminati.  Se vedete questa eccezione ancora una volta con gli stessi oggetti nell'elenco, potrebbe essere danneggiata l'integrità referenziale dell'archivio dati. In questo caso, si prega di contattare l'amministratore di sistema. ({0}).</value>
-    <comment>Community:Impossibile caricare gli oggetti richiesti perché non sono presenti nell'archivio dati. Questi oggetti potrebbero essere già stati eliminati/rimossi definitivamente. Se questa eccezione si ripresenta con gli stessi oggetti nell'elenco, tenere presente che l'integrità referenziale dell'archivio dati potrebbe essere compromessa. In questo caso, contattare l'amministratore di sistema. Oggetti richiesti: {0}.</comment>
+    <comment>Community:Impossibile caricare gli oggetti richiesti perché non sono presenti nell'archivio dati. Questi oggetti potrebbero essere già stati eliminati/rimossi definitivamente. Se questa eccezione si ripresenta con gli stessi oggetti nell'elenco, tieni presente che l'integrità referenziale dell'archivio dati potrebbe essere compromessa. In questo caso, contatta l'amministratore di sistema. Oggetti richiesti: {0}.</comment>
   </data>
   <data name="Metadata_AssociationListExpected" xml:space="preserve">
     <value>Attesa una Collection o una List di associazione: '{0}.{1}'.</value>
@@ -156,7 +156,7 @@
   </data>
   <data name="Session_SessionMixing" xml:space="preserve">
     <value>L'oggetto '{0}' appartiene a un'altra sessione.</value>
-    <comment>Community:L'oggetto '{0}' appartiene a una sessione diversa. Per una soluzione, consultare https://docs.devexpress.com/eXpressAppFramework/403631/.</comment>
+    <comment>Community:L'oggetto '{0}' appartiene a una sessione diversa. Per una soluzione, consulta https://docs.devexpress.com/eXpressAppFramework/403631/.</comment>
   </data>
   <data name="ServerModeGridSource_WrongTopLevelAggregate" xml:space="preserve">
     <value>Errore del Server o errore interno XPO:Trovati più di un gruppo in una aggregazione di primo livello.</value>
@@ -164,7 +164,7 @@
   </data>
   <data name="ConnectionProvider_KeysAutogenerationNonSupportedTypeException" xml:space="preserve">
     <value>L'autogenerazione delle chiavi è supportata solo per i tipi Int32 e Guid. Tipo della classe: '{0}'.</value>
-    <comment>Community:La generazione automatica delle chiavi non è supportata per il tipo di classe '{0}'. È supportata solo per i tipi di dati numero intero a 32 bit, numero intero a 64 bit e identificatore univoco globale.</comment>
+    <comment>Community:La generazione automatica delle chiavi non è supportata per il tipo di classe '{0}'. È supportata solo per i tipi di dati Int32, Int64 e Guid.</comment>
   </data>
   <data name="InMemorySet_XMLException_TableNotDeclared" xml:space="preserve">
     <value>XML loader: La tabella '{0}' non è dichiarata.</value>
@@ -177,9 +177,6 @@
   <data name="MetaData_IncorrectPath" xml:space="preserve">
     <value>Il percorso della proprietà '{1}' non è corretto per il tipo '{0}'.</value>
     <comment>Approved</comment>
-  </data>
-  <data name="CriteriaAnalizer_PathNotFound" xml:space="preserve">
-    <value>Impossibile trovare il percorso {0}-&gt;{1}.</value>
   </data>
   <data name="InMemorySet_XMLException_ReferNotFound" xml:space="preserve">
     <value>XML loader: Impossibile trovare il riferimento a '{0}'.</value>
@@ -203,10 +200,7 @@
   </data>
   <data name="Metadata_CustomProperties_ReferenceOrCollectionInSessionStore" xml:space="preserve">
     <value>Impossibile creare il membro personalizzato '{1}' del riferimento o della Collection perché la classe '{0}' non implementa l'interfaccia '{2}'.</value>
-    <comment>Community:Impossibile creare il membro personalizzato '{1}' di tipo riferimento o Collection perché la classe '{0}' non implementa l'interfaccia '{2}'.</comment>
-  </data>
-  <data name="View_AtLeastOneFetchProperptyShouldBeDefined" xml:space="preserve">
-    <value>Almeno una proprietà deve essere definita per il recupero dei dati.</value>
+    <comment>Community:Impossibile creare il membro personalizzato '{1}' di tipo riferimento o raccolta perché la classe '{0}' non implementa l'interfaccia '{2}'.</comment>
   </data>
   <data name="InMemorySet_XMLException_XSrestrictionExpected" xml:space="preserve">
     <value>XML loader: xs:restriction mancante.</value>
@@ -215,12 +209,6 @@
   <data name="InMemorySet_XMLException_XSsimpleTypeExpected" xml:space="preserve">
     <value>XML loader: xs:simpleType mancante.</value>
     <comment>Community:Caricatore XML: È previsto xs:simpleType.</comment>
-  </data>
-  <data name="SerializableObjectLayer_OLDoesNotImplementptISerializableObjectLayerEx" xml:space="preserve">
-    <value>L' object layer non implementa ISerializableObjectLayerEx.</value>
-  </data>
-  <data name="InMemory_DataSetUncommited" xml:space="preserve">
-    <value>Il parametro 'data' contiene un DataSet con modifiche non salvate. Prima di creare una nuova istanza della classe DataSetDataStore, chiamare il metodo DataSet.AcceptChanges.</value>
   </data>
   <data name="Security_DeletingAnObjectWasProhibitedByTheRules" xml:space="preserve">
     <value>Eliminazione proibita da una regola di convalida.</value>
@@ -257,9 +245,6 @@
   <data name="Session_ObjectCannotBePurged" xml:space="preserve">
     <value>L'oggetto '{0}' con id = '{1}' non può essere eliminato. Ci sono oggetti che lo riferiscono.</value>
     <comment>Community:Impossibile rimuovere definitivamente l'oggetto '{0}' con ID = '{1}' - esistono oggetti che vi fanno riferimento.</comment>
-  </data>
-  <data name="CriteriaAnalizer_EmptyJoinOperandId" xml:space="preserve">
-    <value>JoinOperandId è vuoto.</value>
   </data>
   <data name="Session_IncompatibleIdType" xml:space="preserve">
     <value>Il tipo di id '{0}' passato è incompatibile con ' {1}.{2}' avente chiave di tipo '{3}'.</value>
@@ -299,7 +284,7 @@
   </data>
   <data name="Object_CorrectPIinUOW" xml:space="preserve">
     <value>La persistenza di interfacce non è pienamente supportata nelle sessioni (Session). Utilizzare invece le unità di lavoro (Unit Of Work).</value>
-    <comment>Community:Le interfacce persistenti non sono completamente supportate nelle sessioni. Utilizzare invece le unità di lavoro.</comment>
+    <comment>Community:Le interfacce persistenti non sono completamente supportate nelle sessioni. Utilizza invece le unità di lavoro.</comment>
   </data>
   <data name="Object_ReferencePropertyViaCollectionAccessor" xml:space="preserve">
     <value>Tentativo di impostare una proprietà di riferimento tramite la funzione di accesso della Collection. </value>
@@ -311,7 +296,7 @@
   </data>
   <data name="Session_MostProbablyYouAreTryingToInitiateAnObjectEx" xml:space="preserve">
     <value>Molto probabilmente, si sta tentando di avviare un caa operazione di caricamento oggetti, mentre l'operazione di caricamento precedente non è ancora completata. Rinviare l'operazione fino a quando viene generato l'evento di Session.ObjectsLoaded o IXPObject.OnLoaded (mentre Session.IsObjectsLoading è true). Un'altra causa di questa eccezione è che si sta tentando di lavorare contemporaneamente con la stessa sessione da thread diversi.</value>
-    <comment>Community: Molto probabilmente si sta tentando di avviare un'operazione di caricamento degli oggetti mentre la precedente operazione di caricamento degli oggetti non è ancora completata. Rimandare l'operazione finché non viene generato l'evento Session.ObjectsLoaded o IXPObject.OnLoaded (mentre Session.IsObjectsLoading è true). Un'altra causa di questa eccezione è il tentativo di lavorare contemporaneamente con la stessa sessione da thread diversi.</comment>
+    <comment>Community: Molto probabilmente si sta tentando di avviare un'operazione di caricamento degli oggetti mentre la precedente operazione di caricamento degli oggetti non è ancora completata. Rimanda l'operazione finché non viene generato l'evento Session.ObjectsLoaded o IXPObject.OnLoaded (mentre Session.IsObjectsLoading è true). Un'altra causa di questa eccezione è il tentativo di lavorare contemporaneamente con la stessa sessione da thread diversi.</comment>
   </data>
   <data name="InMemory_MalformedAggregate" xml:space="preserve">
     <value>Aggregazione non valida o errore interno XPO.</value>
@@ -371,7 +356,7 @@
   </data>
   <data name="Metadata_SuppressSuspiciousMemberInheritanceCheckError" xml:space="preserve">
     <value>Il membro ' {0}.{1}' ed il suo attributo '{2}' saranno ignorati. Il membro con lo stesso nome è già dichiarato nella classe base '{3}'. Per eliminare questa eccezione impostare DevExpress.Xpo.Metadata.ReflectionClassInfo.SuppressSuspiciousMemberInheritanceCheck a 'True'.</value>
-    <comment>Community:Il membro '{0}.{1}' e il suo attributo '{2}' vengono ignorati. Il membro con lo stesso nome è già dichiarato nella classe base '{3}'. Per sopprimere questa eccezione, impostare DevExpress.Xpo.Metadata.ReflectionClassInfo.SuppressSuspiciousMemberInheritanceCheck su True.</comment>
+    <comment>Community:Il membro '{0}.{1}' e il suo attributo '{2}' vengono ignorati. Il membro con lo stesso nome è già dichiarato nella classe base '{3}'. Per sopprimere questa eccezione, imposta DevExpress.Xpo.Metadata.ReflectionClassInfo.SuppressSuspiciousMemberInheritanceCheck su True.</comment>
   </data>
   <data name="MetaData_PropertyMissing" xml:space="preserve">
     <value>La proprietà '{0}' non esiste all'interno del tipo '{1}'.</value>
@@ -491,7 +476,7 @@
   </data>
   <data name="Session_WrongConnectionString" xml:space="preserve">
     <value>Stringa di connessione non valida: '{0}'.</value>
-    <comment>Community:Specificata una stringa di connessione non valida: '{0}'.</comment>
+    <comment>Community:Stringa di connessione specificata non valida: '{0}'.</comment>
   </data>
   <data name="InMemorySet_DifferentComplexSet" xml:space="preserve">
     <value>Errore interno: impossibile aggiungere una riga da un altro insieme complesso.</value>
@@ -509,9 +494,6 @@
     <value>XML loader: Impossibile definire il tipo di colonna.</value>
     <comment>Community:Caricatore XML: Impossibile risolvere il tipo della colonna.</comment>
   </data>
-  <data name="CriteriaAnalizer_NullJoinClassInfo" xml:space="preserve">
-    <value>JoinClassInfo è NULL.</value>
-  </data>
   <data name="Collections_RecurringObjectAdd" xml:space="preserve">
     <value>Aggiunta ricorrente.</value>
     <comment>Community:Aggiunta rientrante.</comment>
@@ -522,7 +504,7 @@
   </data>
   <data name="ThreadSafeDataLayer_DictionaryModified" xml:space="preserve">
     <value>Spiacenti, non è possibile modificare il dizionario mentre viene utilizzato dalla ThreadSafeDataLayer. Si prega di chiamare il metodo Session.CreateObjectTypeRecords dell'applicazione di installazione/amministrazione prima di utilizzare ThreadSafeDataLayer. ClassInfo modificata o creata: '{0}'.</value>
-    <comment>Community:Impossibile modificare Dictionary perché è utilizzato da ThreadSafeDataLayer. ClassInfo modificato o creato: '{0}'. Per evitare questa eccezione, seguire queste raccomandazioni: https://www.devexpress.com/kb=T901732</comment>
+    <comment>Community:Impossibile modificare Dictionary perché è utilizzato da ThreadSafeDataLayer. ClassInfo modificato o creato: '{0}'. Per evitare questa eccezione, segui queste raccomandazioni: https://www.devexpress.com/kb=T901732</comment>
   </data>
   <data name="InMemorySet_XMLException_InvalidValueAttributeValue" xml:space="preserve">
     <value>XML loader: Valore dell'attributo 'value' non corretto.</value>
@@ -538,7 +520,7 @@
   </data>
   <data name="Metadata_CantPersistGenericType" xml:space="preserve">
     <value>Impossibile salvare un tipo generico. Rimuovere l'attributo PersistentAttribute dalla definizione del tipo '{0}' e creare una classe derivata non generica.</value>
-    <comment>Community:Impossibile rendere persistente un tipo generico. Rimuovere PersistentAttribute dalla definizione del tipo '{0}' e creare invece uno o più tipi derivati persistenti non generici.</comment>
+    <comment>Community:Impossibile rendere persistente un tipo generico. Rimuovi PersistentAttribute dalla definizione del tipo '{0}' e crea invece uno o più tipi derivati persistenti non generici.</comment>
   </data>
   <data name="ServerModeGridSource_SummaryItemTypeNotSupported" xml:space="preserve">
     <value>Errore interno: Il SummaryItemType.{0} specificato non è supportato.</value>
@@ -598,7 +580,7 @@
   </data>
   <data name="Session_MostProbablyYouAreTryingToInitiateAnObject" xml:space="preserve">
     <value>Molto probabilmente, si sta tentando di avviare un caa operazione di caricamento oggetti, mentre l'operazione di salvataggio precedente non è ancora completata. Rinviare l'operazione fino a quando viene generato l'evento di Session.ObjectsSaved o IXPObject.OnSaved (mentre Session.IsObjectsSaving è true).</value>
-    <comment>Community: Molto probabilmente si sta tentando di avviare un'operazione di caricamento degli oggetti mentre la precedente operazione di salvataggio degli oggetti non è ancora completata. Rimandare l'operazione finché non viene generato l'evento Session.ObjectsSaved o IXPObject.OnSaved (mentre Session.IsObjectsSaving è true).</comment>
+    <comment>Community: Molto probabilmente si sta tentando di avviare un'operazione di caricamento degli oggetti mentre la precedente operazione di salvataggio degli oggetti non è ancora completata. Rimanda l'operazione finché non viene generato l'evento Session.ObjectsSaved o IXPObject.OnSaved (mentre Session.IsObjectsSaving è true).</comment>
   </data>
   <data name="SerializableObjectLayer_OptimisticLockFieldNotExists" xml:space="preserve">
     <value>ClassInfo '{0}' privo della definizione di  OptimisticLockField.</value>
@@ -619,9 +601,6 @@
   <data name="InMemorySet_InvalidTypeString" xml:space="preserve">
     <value>XML loader: nome del tipo non valido.</value>
     <comment>Community:Caricatore XML: Nome di tipo non valido.</comment>
-  </data>
-  <data name="Metadata_NonpesistentKey" xml:space="preserve">
-    <value>Trovata chiave non persistita '{0}.{1}'.</value>
   </data>
   <data name="InMemoryFull_TableNotFound" xml:space="preserve">
     <value>Tabella '{0}' non trovata.</value>
@@ -675,12 +654,9 @@
     <value>Impossibile assegnare il contenitore della proprietà personalizzata ad eliminazione ritardata '{0}.{1}'.</value>
     <comment>Community:Non è possibile assegnare il contenitore della proprietà personalizzata differita '{0}.{1}'.</comment>
   </data>
-  <data name="CriteriaAnalizer_NullTransitionMemberInfo" xml:space="preserve">
-    <value>Il MemberInfo transitorio è NULL.</value>
-  </data>
   <data name="Metadata_AssociationInvalid_TwoAssociationListsInAssociation" xml:space="preserve">
     <value>L'associazione '{0}' tra le Lists/Collections '{1}.{2}' e ' {3}.{4}' non è valida. Utilizzare l'attributo ManyToManyAlias o collezioni di tipo XPCollection per le relazioni molti-a-molti.</value>
-    <comment>Community:Associazione '{0}' non correttamente definita tra gli elenchi/le raccolte '{1}.{2}' e '{3}.{4}'. Usare l'attributo ManyToManyAlias o elenchi/raccolte di tipo XPCollection per le relazioni molti-a-molti.</comment>
+    <comment>Community:Associazione '{0}' non correttamente definita tra gli elenchi/le raccolte '{1}.{2}' e '{3}.{4}'. Usa l'attributo ManyToManyAlias o elenchi/raccolte di tipo XPCollection per le relazioni molti-a-molti.</comment>
   </data>
   <data name="Metadata_TypeNotFound" xml:space="preserve">
     <value>Tipo '{0}' non trovato.</value>
@@ -706,15 +682,9 @@
     <value>XML loader: xs:length mancante.</value>
     <comment>Community:Caricatore XML: È previsto xs:length.</comment>
   </data>
-  <data name="ServerModeGridSource_GroupAndAddOrRemoveIsNotAllwed" xml:space="preserve">
-    <value>Non è consentito il raggruppamento e l'aggiunta/eliminazione di elementi simultanea.</value>
-  </data>
   <data name="InMemorySet_XMLException_DataTypeAttributeNotFound" xml:space="preserve">
     <value>XML loader: Attributo 'DataType'  non trovato.</value>
     <comment>Community:Caricatore XML: Impossibile trovare l'attributo 'DataType'.</comment>
-  </data>
-  <data name="CriteriaAnalizer_ClassesAreNotAssignable" xml:space="preserve">
-    <value>Le classi '{0}' e '{1}' non sono assegnabili reciprocamente.</value>
   </data>
   <data name="Paging_CurrentPageShouldBeGreaterOrEqualZero" xml:space="preserve">
     <value>CurrentPage deve essere maggiore o uguale a 0.</value>
@@ -792,12 +762,6 @@
     <value>La proprietà '{0}' non specifica la proprietà 'ElementType' all'interno dell'attributo 'Association'.</value>
     <comment>Community:La proprietà '{0}' non specifica la proprietà 'ElementType' nel proprio attributo 'Association'.</comment>
   </data>
-  <data name="CriteriaAnalizer_TopLevelAggregateNotSupported" xml:space="preserve">
-    <value>Gli aggregati di primo livello non possono essere usati nelle condizioni.</value>
-  </data>
-  <data name="NestedSession_NotClonable" xml:space="preserve">
-    <value>La gerarchia degli oggetti non può essere duplicata perché il membro ' {0}.{1}' è stato modificato durante l'operazione.</value>
-  </data>
   <data name="Common_MethodOrOperationNotImplemented" xml:space="preserve">
     <value>Il metodo o l'operazione non sono implementate.</value>
     <comment>Community:Il metodo o l'operazione non è implementata.</comment>
@@ -808,7 +772,7 @@
   </data>
   <data name="Session_CrossThreadFailureDetected" xml:space="preserve">
     <value>Rilevata operazione cross-thread. '{0}' non è un oggetto thread-safe, si prega di evitare il suo utilizzo contemporaneo in thread diversi.</value>
-    <comment>Community:Rilevata un'operazione tra thread diversi. L'oggetto '{0}' non garantisce la thread safety; evitare di utilizzarlo contemporaneamente da thread diversi</comment>
+    <comment>Community:Rilevata un'operazione tra thread diversi. L'oggetto '{0}' non garantisce la thread safety; evita di utilizzarlo contemporaneamente da thread diversi</comment>
   </data>
   <data name="Collections_GeneralPurposeCollectionInsteadOfRefCollection" xml:space="preserve">
     <value>E' stata rilevata una implementazione non valida della proprietà collection associata ' {0}.{1}'. La collection deve essere creata tramite il metodo GetCollection o il costruttore di XPCollection (Session session, Object theOwner, XPMemberInfo refProperty).</value>
@@ -825,9 +789,6 @@
   <data name="InMemory_IsReadOnly" xml:space="preserve">
     <value>La modifica non è supportata.</value>
     <comment>Community:Scrittura non supportata.</comment>
-  </data>
-  <data name="Session_DictConstractor" xml:space="preserve">
-    <value>Quando si utilizza il costruttore di Sessione (XPDictionary dictionary), è necessario specificare un valore valido per Session.ConnectionString prima di chiamare il metodo Session.Connect.</value>
   </data>
   <data name="Collections_WantNotDeleteFilteredAggregateCollection" xml:space="preserve">
     <value>L'assegnazione di criteri ad un insieme definito come aggregato, può rende orfani dei record nel database. Ripulire la proprietà '{1}.Criteria' prima di eliminare il proprietario di un oggetto "{0}".</value>
@@ -849,9 +810,6 @@
     <value>è vietato l'impiego di aggregati 'Singoli' annidati.</value>
     <comment>Community:L'uso di aggregazioni  'Single' annidate è vietato.</comment>
   </data>
-  <data name="ConnectionProvider_TheAutoIncrementedKeyWithX0TypeIsNotSuppor" xml:space="preserve">
-    <value>AutoIncremented la chiave con ' {0} ' tipo non supportato per ' {1} '</value>
-  </data>
   <data name="Filtering_TheTypeNameArgumentOfTheX0FunctionIsNotFound" xml:space="preserve">
     <value>'Nometipo' argomento della funzione '{0}' non si trova.</value>
     <comment>Community:L'argomento 'typeName' della funzione '{0}' non è stato trovato.</comment>
@@ -866,7 +824,7 @@
   </data>
   <data name="PersistentAliasExpander_NonPersistentCriteriaThisValueMember" xml:space="preserve">
     <value>Non può interrogare un archivio di dati utilizzando il criterio "{0}" che utilizza una proprietà non persistenti '{1}'. Se usavi '{0}' come un ValueMember per una ricerca, utilizzare un vuoto ValueMember invece.</value>
-    <comment>Community:Non è possibile interrogare un archivio dati utilizzando il criterio "{0}" che usa una proprietà non persistente '{1}'. Se si utilizzava '{0}' come ValueMember per un controllo di selezione, utilizzare invece un ValueMember vuoto.</comment>
+    <comment>Community:Non è possibile interrogare un archivio dati utilizzando il criterio "{0}" che usa una proprietà non persistente '{1}'. Se si utilizzava '{0}' come ValueMember per un controllo di selezione, utilizza invece un ValueMember vuoto.</comment>
   </data>
   <data name="Security_SavingAnObjectWasProhibitedByTheRulesWProp" xml:space="preserve">
     <value>Risparmio la ' {0}.{1}' proprietà è vietato dalle regole di convalida.</value>
@@ -878,7 +836,7 @@
   </data>
   <data name="DroneDataStore_CommitNotSupported" xml:space="preserve">
     <value>Non è possibile eseguire il commit modifiche perché la connessione al database non è configurata (il provider di database di stub è attualmente utilizzato). Si prega di collegare all'archivio dati come descritto in https://help.devexpress.com/#CoreLibraries/CustomDocument2123</value>
-    <comment>Community:Impossibile confermare le modifiche perché la connessione al database non è configurata (è attualmente utilizzato il provider di database stub). Connettersi all'archivio dati come descritto all'indirizzo https://docs.devexpress.com/XPO/2123/connect-to-a-data-store</comment>
+    <comment>Community:Impossibile confermare le modifiche perché la connessione al database non è configurata (è attualmente utilizzato il provider di database stub). Connettiti all'archivio dati come descritto all'indirizzo https://docs.devexpress.com/XPO/2123/connect-to-a-data-store</comment>
   </data>
   <data name="LinqToXpo_ComplexDataSelectionIsNotSupportedPerhapsY" xml:space="preserve">
     <value>Selezione di dati complessi non è supportata. Forse si sta utilizzando una sottoquery complessa nel selettore.</value>
@@ -887,9 +845,6 @@
   <data name="LinqToXpo_CurrentExpressionWithX0IsNotSupported" xml:space="preserve">
     <value>Espressione corrente con {0} non è supportata.</value>
     <comment>Community:L'espressione corrente con {0} non è supportata.</comment>
-  </data>
-  <data name="LinqToXpo_DoesnTSupportNestedJoinsWithLevel" xml:space="preserve">
-    <value>LinqToXpo non supporta più di due join nidificati. Non impatto al conteggio del comune di join nella query.</value>
   </data>
   <data name="LinqToXpo_ExpressionX0IsNotSupported" xml:space="preserve">
     <value>L'espressione non è supportata: {0}</value>
@@ -935,9 +890,6 @@
     <value>Salta l'operazione non è supportata senza ordinamento.</value>
     <comment>Community:L'operazione Skip non è supportata senza ordinamento.</comment>
   </data>
-  <data name="LinqToXpo_SortingIsNotSupportedForSelectManyOperatio" xml:space="preserve">
-    <value>Ordinamento non è supportato per il funzionamento di SelectMany sulle raccolte di molti-a-molti.</value>
-  </data>
   <data name="LinqToXpo_SpecifiedJoinKeySelectorsNotCompatibleX0X1" xml:space="preserve">
     <value>'{0}' e selettori a chiave '{1}' join non sono compatibili.</value>
     <comment>Community:I selettori di chiave di join '{0}' e '{1}' non sono compatibili.</comment>
@@ -957,9 +909,6 @@
   <data name="LinqToXpo_TheCallExpressionXPQueryX0" xml:space="preserve">
     <value>An XPQuery è previsto come primo argomento per l'espressione di chiamata: {0}</value>
     <comment>Community:È previsto un XPQuery come primo argomento dell'espressione di chiamata: {0}</comment>
-  </data>
-  <data name="LinqToXpo_TheDeclaringTypeAssemblyNamePropertyIsEmpt" xml:space="preserve">
-    <value>DeclaringTypeAssemblyName la proprietà è vuota.</value>
   </data>
   <data name="LinqToXpo_TheDeclaringTypeNamePropertyIsEmpty" xml:space="preserve">
     <value>DeclaringTypeName la proprietà è vuota.</value>
@@ -999,7 +948,7 @@
   </data>
   <data name="Async_InternalErrorAsyncActionIsAlreadyDisposed" xml:space="preserve">
     <value>Errore interno: un'azione asincrona è già smaltita. Esso può essere causato da un problema in XPO. Si prega di contattare il team di supporto di DevExpress.</value>
-    <comment>Community:Errore interno: un'azione asincrona è già stata rilasciata. Ciò potrebbe essere causato da un problema in XPO. Contattare il team di supporto DevExpress.</comment>
+    <comment>Community:Errore interno: un'azione asincrona è già stata rilasciata. Ciò potrebbe essere causato da un problema in XPO. Contatta il team di supporto DevExpress.</comment>
   </data>
   <data name="Metadata_YouCannotApplyTheMapInheritanceParentTable" xml:space="preserve">
     <value>Non è possibile applicare l'attributo di MapInheritance con il valore del parametro ParentTable a una classe che non dispone di nessun padre persistente.</value>
@@ -1016,9 +965,6 @@
   <data name="Metadata_NullableAttributeNotApplicable" xml:space="preserve">
     <value>Attributo nullable non può applicarsi ai membri {0} di {1} classe perché membro non è persistente, viene utilizzato un alias, è molti a molti alias o ha riferimento tipo a oggetto.</value>
     <comment>Community:L'attributo Nullable non può essere applicato al membro {0} della classe {1} perché il membro non è persistente, ha un alias, ha un alias molti-a-molti o è di tipo riferimento a un oggetto.</comment>
-  </data>
-  <data name="Postgresql_LegacyGuidDetected" xml:space="preserve">
-    <value>Per evitare questa eccezione, impostare la proprietà PostgreSqlConnectionProvider.UseLegacyGuidSupport o PostgreSqlConnectionProvider.GlobalUseLegacyGuidSupport a 'true'</value>
   </data>
   <data name="ServiceCollectionExtensions_ConnectionPoolCannotBeUsed" xml:space="preserve">
     <value>Pool di connessioni non può essere utilizzato con il semplice livello di dati</value>
@@ -1038,11 +984,11 @@
   </data>
   <data name="SqlConnectionProvider_CannotCreateAColumnForTheX0FieldWithTheX1D" xml:space="preserve">
     <value>Non è possibile creare una colonna per il campo '{0}' con valore '{1}' predefinito. Si prega di specificare un altro valore predefinito per questo campo</value>
-    <comment>Community:Impossibile creare una colonna per il campo '{0}' con il valore predefinito '{1}'. Specificare un altro valore predefinito per questo campo</comment>
+    <comment>Community:Impossibile creare una colonna per il campo '{0}' con il valore predefinito '{1}'. Specifica un altro valore predefinito per questo campo</comment>
   </data>
   <data name="Async_ObjectLayerDoesNotImplementIObjectLayerAsync" xml:space="preserve">
     <value>Il tuo livello di oggetto non supporta l'interfaccia 'DevExpress.Xpo.IObjectLayerAsync'. Si prega di implementare questa interfaccia nella classe '{0}' o utilizzare un altro livello di oggetti compatibili.</value>
-    <comment>Community:Il Suo livello oggetti non supporta l'interfaccia 'DevExpress.Xpo.IObjectLayerAsync'. Implementare questa interfaccia nella classe '{0}' oppure utilizzare un altro livello oggetti compatibile.</comment>
+    <comment>Community:Il livello oggetti non supporta l'interfaccia 'DevExpress.Xpo.IObjectLayerAsync'. Implementa questa interfaccia nella classe '{0}' oppure utilizza un altro livello oggetti compatibile.</comment>
   </data>
   <data name="LinqToXpo_CachedExpressionIsIncompatible" xml:space="preserve">
     <value>Espressione incompatibile. Dovrebbe essere generato dal compilatore e contengono solo gli argomenti statici. È possibile utilizzare parametri a1, a2 e a3 del metodo CachedExpression per passare gli argomenti non static.</value>
@@ -1089,7 +1035,7 @@
     <comment>AI</comment>
   </data>
   <data name="CannotConvertWindowsTimeZoneIdToIanaTimeZoneId" xml:space="preserve">
-    <value>Impossibile convertire un ID di fuso orario Windows in un ID di fuso orario IANA. Impostare il delegato ConnectionProviderSql.MapWindowsToIanaTimeZoneId per fornire la logica di conversione.</value>
+    <value>Impossibile convertire un ID di fuso orario Windows in un ID di fuso orario IANA. Imposta il delegato ConnectionProviderSql.MapWindowsToIanaTimeZoneId per fornire la logica di conversione.</value>
     <comment>AI</comment>
   </data>
   <data name="CriteriaAnalyzer_PathNotFound" xml:space="preserve">
@@ -1101,11 +1047,11 @@
     <comment>AI</comment>
   </data>
   <data name="CollectClassInfos_CouldNotLoadAssembly" xml:space="preserve">
-    <value>Impossibile raccogliere ClassInfos dall'assembly '{0}'. ThreadSafeDataLayer potrebbe generare InvalidOperationException quando si utilizzano classi di questo assembly. Consultare InnerException per i dettagli.</value>
+    <value>Impossibile raccogliere ClassInfos dall'assembly '{0}'. ThreadSafeDataLayer potrebbe generare InvalidOperationException quando si utilizzano classi di questo assembly. Consulta InnerException per i dettagli.</value>
     <comment>AI</comment>
   </data>
   <data name="ImageValueConverter_NotPresent" xml:space="preserve">
-    <value>Impossibile trovare la classe 'System.Drawing.ImageConverter' nell'assembly 'System.Drawing.Common'. Utilizzare System.Drawing.Common 5.0 o versione successiva.</value>
+    <value>Impossibile trovare la classe 'System.Drawing.ImageConverter' nell'assembly 'System.Drawing.Common'. Utilizza System.Drawing.Common 5.0 o versione successiva.</value>
     <comment>AI</comment>
   </data>
   <data name="JsonConverter_CouldNotAssignPropertyValue" xml:space="preserve">
@@ -1177,7 +1123,7 @@
     <comment>AI</comment>
   </data>
   <data name="InMemory_DataSetUncommitted" xml:space="preserve">
-    <value>Il parametro 'data' contiene un DataSet con modifiche non ancora accettate. Chiamare il metodo DataSet.AcceptChanges prima di creare una nuova istanza della classe DataSetDataStore.</value>
+    <value>Il parametro 'data' contiene un DataSet con modifiche non ancora accettate. Chiama il metodo DataSet.AcceptChanges prima di creare una nuova istanza della classe DataSetDataStore.</value>
     <comment>AI</comment>
   </data>
   <data name="LinqToXpo_TheDeclaringTypeAssemblyNamePropertyIsEmpty" xml:space="preserve">
@@ -1193,11 +1139,11 @@
     <comment>AI</comment>
   </data>
   <data name="LinqToXpo_WithDeletedOptionNotSupported" xml:space="preserve">
-    <value>L'opzione WithDeleted non è supportata perché XPQuery è stato inizializzato con DataLayer. Per utilizzare l'opzione WithDeleted, utilizzare il costruttore XPQuery(Session) o XPQuery(Session, Boolean).</value>
+    <value>L'opzione WithDeleted non è supportata perché XPQuery è stato inizializzato con DataLayer. Per utilizzare l'opzione WithDeleted, utilizza il costruttore XPQuery(Session) o XPQuery(Session, Boolean).</value>
     <comment>AI</comment>
   </data>
   <data name="PostgreSQL_LegacyGuidDetected" xml:space="preserve">
-    <value>Per evitare questa eccezione, impostare il campo UseLegacyGuidSupport o il campo statico GlobalUseLegacyGuidSupport di DevExpress.Xpo.DB.PostgreSqlConnectionProvider su 'true'.</value>
+    <value>Per evitare questa eccezione, imposta il campo UseLegacyGuidSupport o il campo statico GlobalUseLegacyGuidSupport di DevExpress.Xpo.DB.PostgreSqlConnectionProvider su 'true'.</value>
     <comment>AI</comment>
   </data>
   <data name="CriteriaAnalyzer_TopLevelAggregateNotSupported" xml:space="preserve">
@@ -1217,19 +1163,19 @@
     <comment>AI</comment>
   </data>
   <data name="Async_CommandChannelDoesNotImplementICommandChannelAsync" xml:space="preserve">
-    <value>Il Suo canale di comando '{0}' non supporta l'interfaccia 'DevExpress.Xpo.Helpers.ICommandChannelAsync'. Implementare questa interfaccia oppure utilizzare un altro canale di comando compatibile.</value>
+    <value>Il canale di comando '{0}' non supporta l'interfaccia 'DevExpress.Xpo.Helpers.ICommandChannelAsync'. Implementa questa interfaccia oppure utilizza un altro canale di comando compatibile.</value>
     <comment>AI</comment>
   </data>
   <data name="WebApi_ICacheToCacheCommunicationCore_NotImplemented" xml:space="preserve">
-    <value>Il provider di connessione '{0}' in uso non supporta l'interfaccia 'DevExpress.Xpo.DB.ICacheToCacheCommunicationCore'. Incapsularlo in un'istanza di 'DevExpress.Xpo.DB.DataCacheRoot'. Per ulteriori dettagli, consultare il seguente argomento della guida: https://docs.devexpress.com/XPO/402182.</value>
+    <value>Il provider di connessione '{0}' in uso non supporta l'interfaccia 'DevExpress.Xpo.DB.ICacheToCacheCommunicationCore'. Incapsulalo in un'istanza di 'DevExpress.Xpo.DB.DataCacheRoot'. Per ulteriori dettagli, consulta il seguente argomento della guida: https://docs.devexpress.com/XPO/402182.</value>
     <comment>AI</comment>
   </data>
   <data name="Async_ConnectionProviderDoesNotImplementIDataStoreAsync" xml:space="preserve">
-    <value>Il Suo provider di connessione '{0}' non supporta l'interfaccia 'DevExpress.Xpo.DB.IDataStoreAsync'. Implementare questa interfaccia oppure utilizzare un altro provider di connessione compatibile.</value>
+    <value>Il provider di connessione '{0}' non supporta l'interfaccia 'DevExpress.Xpo.DB.IDataStoreAsync'. Implementa questa interfaccia oppure utilizza un altro provider di connessione compatibile.</value>
     <comment>AI</comment>
   </data>
   <data name="Async_DataLayerDoesNotImplementIDataLayerAsync" xml:space="preserve">
-    <value>Il Suo livello dati '{0}' non supporta l'interfaccia 'DevExpress.Xpo.IDataLayerAsync'. Implementare questa interfaccia oppure utilizzare un altro livello dati compatibile.</value>
+    <value>Il livello dati '{0}' non supporta l'interfaccia 'DevExpress.Xpo.IDataLayerAsync'. Implementa questa interfaccia oppure utilizza un altro livello dati compatibile.</value>
     <comment>AI</comment>
   </data>
 </root>
