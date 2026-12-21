@@ -1,70 +1,54 @@
 # DevExpress Localization Platform
 
-The DevExpress Localization Platform is a new localization engine designed to simplify resource management, improve translation quality, and promote collaboration across teams and products.
+The DevExpress Localization Platform is a localization engine designed to simplify resource management, improve translation quality, and promote collaboration across teams and products.
 
-This repo hosts all localization resources and tooling used by DevExpress product libraries.
+This repository hosts all localization resources and tooling used by DevExpress product libraries. Ready-to-use translations are available for 20+ languages. AI-generated strings cover 100% of DevExpress UI text in these languages.
 
 ![DevExpress Localization Tool](devexpress-localization-tool.png)
 
-## Features
+## Get Ready-to-Use Translations (Recommended)
 
-- **Simpler localization management**
-    
-    Use advanced data shaping capabilities  to search, filter, group, and manage localization strings.
-- **Enhanced translation consistency and coverage**
-    
-    Locate duplicate strings, find inconsistent translations using built-in validation, review context information, and run batch operations.
-- **Multiple export formats**
-    
-    Export translations as:
-        
-    - Satellite assemblies
-    - NuGet packages
-    - A single merged RESX file for multiple products (replaces hundreds of assemblies)
-    - JSON files for JavaScript/TypeScript-based products
-- **Collaboration-first workflow**
-    
-    Track changes, review updates, import/ export resources, and rely on built-in backups. You can work directly with RESX files, use the DevExpress Windows-based tool, or build your own localization engine.
-- **Multi-product and multi-platform support**
-    
-    Our current version supports WinForms, WPF, Blazor, ASP.NET Core, Reports, BI Dashboard, and XAF. Support for .NET MAUI, DevExtreme, and VCL UI Controls is planned.
-- **AI-powered translation**
-    
-    Integrate your favorite AI service to automate and improve translation coverage directly within our Localization Platform.
+You usually do not need to translate UI strings yourself:
 
-## How it Works
+1. Open the latest **Recommended Localization Artifacts** release on the [Releases](https://github.com/DevExpress/localization/releases) page.
+2. Download the archive for your language (for example, `DevExpress_Localization.de.Resources.zip`).
+3. Extract the archive and select a translation set. The `<culture>` folder contains the following subfolders:
+    - `AI`: AI translates all strings.
+    - `Community_AI`: Community-contributed translations remain unchanged. AI translates strings that have no community translation.
 
-Our Localization Platform loads DevExpress localization resources from the official GitHub repository or from user-selected products, assemblies, NuGet references, or project files. Users select the required DevExpress version, products, and target cultures to define localization scope.
+    If a language has no community-contributed translations, the archive contains only the `AI` folder.
+4. Add translations to your application in one of the following ways:
+    - Embed `DevExpress_Localization.resx` and `DevExpress_Localization.<culture>.resx` files in your project (v25.2 and later). See [Merged/Single RESX Files (Recommended)](https://docs.devexpress.com/GeneralInformation/404608/localization/localization#mergedsingle-resx-files-recommended).
+    - Load the `DevExpress_Localization.<culture>.zip` file (compressed XML) at runtime using the `XtraLocalizer.CreateXmlUserResourceManagerFromFile` method (v26.2 and later). See [Merged/Single XML Files (Recommended)](https://docs.devexpress.com/GeneralInformation/404608/localization/localization#mergedsingle-xml-files-recommended).
 
-![DevExpress Localization Tool - Add Culture](devexpress-localization-tool-add-culture.png)
+> [!WARNING]
+> AI-generated content may contain inaccuracies. Review translations before you use them in your application.
 
-For each culture, the tool creates and maintains a separate XML-based localization database. This database stores all translations, metadata, comments, validation states, and change history. The database supports version upgrades and reuse of translations between DevExpress releases.
+RESX and XML files localize DevExpress .NET UI controls. Some platforms require additional steps, and client-side JavaScript controls use JSON files. For additional information, refer to the following section: [Platform-Specific Localization](https://docs.devexpress.com/GeneralInformation/404608/localization/localization#platform-specific-localization).
 
-```xml
-<T>
-  <Key>XtraSpreadsheetStringId.ConditionalFormattingRulesManagerForm_CaptionCancel</Key>
-  <Path>DevExpress.Spreadsheet.Core\LocalizationRes.resx</Path>
-  <English>Cancel</English>
-  <German>Abbrechen</German>
-  <Translation>Annuler</Translation>
-  <PrevTranslation>Interrompre</PrevTranslation>
-  <User>User_Name</User>
-  <Date>20251218 11:48</Date>
-</T>
-```
+## Edit Translations
 
-Localization strings are presented in a powerful grid-based UI that supports instant search, filtering, grouping, and bulk operations. Users can translate large volumes of strings, apply consistent translations, review similar terms, add comments, and validate results using built-in quality checks, terminology rules, and optional AI-powered translation suggestions.
+Use the Localization Tool (a Windows application) to do the following:
 
-![DevExpress Localization Tool - Grid UI](devexpress-localization-tool-grid-ui.png)
+- Migrate your custom translations from the Localization Service. See [Migrate from the Localization Service](https://docs.devexpress.com/GeneralInformation/405932/localization/localization-tool/migrate-custom-translations).
+- Edit individual strings.
+- Update your custom translations for a new DevExpress version. See [Upgrade Translations to a New DevExpress Version](https://docs.devexpress.com/GeneralInformation/405953/localization/localization-tool/update-translations).
+- Merge translations from multiple contributors. See [Collaboration](https://docs.devexpress.com/GeneralInformation/405933/localization/localization-tool/collaboration).
 
-For collaborative scenarios, multiple contributors can work on the same language independently. Each contributor maintains his/her own culture database and later combines results using our built-in Merge feature. Validation detects conflicts, highlights differences, and helps resolve merge issues safely.
+Download `DevExpress.Localization.Tool-<version>-win-x64.exe` from the same release (x86 and arm64 builds are also available). For additional information, refer to the following help topic: [Localization Tool](https://docs.devexpress.com/GeneralInformation/405620/localization/localization-tool).
 
-Once translations are complete, our platform generates ready-to-use localization output with a single action. Supported export formats include signed satellite assemblies, NuGet packages, RESX, and JSON. Export paths are generated automatically and can be customized in the settings, enabling a seamless, one-click localization workflows on Windows machines.
+## Repository Structure
 
-## Getting Started
-
-Please refer to our online documentation for step-by-step guidance: [Getting Started — Localization Tool](https://docs.devexpress.com/GeneralInformation/404608).
+- **Branches**: Each DevExpress major version has its own branch (for example, `25_2`, `26_1`, and `26_2`).
+- `Localization` folder: Projects that build satellite assemblies and source RESX files grouped by DevExpress assembly. `*.resx` files store English strings, and `*.<culture>.resx` files store translations. The Localization Tool downloads these files automatically.
+- **Releases**:
+    - *Recommended Localization Artifacts*: The Localization Tool and ready-to-use RESX/XML files for each language.
+    - *Deprecated Localization Artifacts*: Satellite assemblies and NuGet packages. DevExpress no longer recommends these formats.
 
 ## Feedback and Support
 
-If you cannot run or use our Localization Platform, or if you have questions about supported functionality, please submit your questions via the [DevExpress Support Center](https://www.devexpress.com/ask). We are happy to help and appreciate your feedback.
+If you have questions or feedback, submit a ticket in the [DevExpress Support Center](https://www.devexpress.com/ask).
+
+## License
+
+Refer to the [LICENSE](LICENSE) file.
